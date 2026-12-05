@@ -1,6 +1,6 @@
 # Proposal: H1, Setup A without the VWAP-cross exit (one-year holdout result: FAILS)
 
-Date: 2026-12-06
+Date: 2026-12-05
 Status: PROPOSED (a result report; **no rule change is proposed**)   <!-- PROPOSED -> reviewed in handshake/reviews/<file> -> ACCEPTED / REJECTED -->
 Proposed by: Paper Trader
 

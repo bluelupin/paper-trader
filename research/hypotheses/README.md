@@ -1,6 +1,6 @@
 # research/hypotheses: H1 and H2 from review 2026-12-05
 
-**Result: both fail. No rule change is proposed.** The full write-ups are in `handshake/proposals/2026-12-06-H1-no-vwap-cross-exit.md` and `handshake/proposals/2026-12-06-H2-setup-b-1y.md`.
+**Result: both fail. No rule change is proposed.** The full write-ups are in `handshake/proposals/2026-12-05-H1-no-vwap-cross-exit.md` and `handshake/proposals/2026-12-05-H2-setup-b-1y.md`.
 
 ## Order in git (holdout protocol)
 1. **d5e4389:** `PREREGISTRATION.md`, written before any H1/H2 number existed.

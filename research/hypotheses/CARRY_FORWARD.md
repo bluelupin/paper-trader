@@ -15,3 +15,5 @@ Code checks all pass (`results/verify_first_half.txt`). The A-shorts / standard-
 As pre-registered, the second half will still be computed once for all three candidates and shown for transparency. None of them can pass, because none was carried forward.
 
 Full first-half tables are in `results/first_half.md`.
+
+Erratum (added after commit ee77f11): this was written on 5 Dec 2026 at about 23:05 IST, not "6 Dec, about 00:00". The git commit time of ee77f11 (5 Dec, 23:06 IST) is the authoritative record. Nothing else changed.
