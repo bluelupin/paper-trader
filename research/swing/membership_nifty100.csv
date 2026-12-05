@@ -1,0 +1,356 @@
+index,symbol,pr_symbol,in_date,out_date,in_source,out_source,note
+N50,ABB,ABB,<=2009-01-12,2010-09-30,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,
+N50,ACC,ACC,<=2009-01-12,2017-09-28,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,
+N50,ADANIENT,ADANIENT,2022-09-30,,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,still a member on anchor list fetched 2026-12-06,
+N50,ADANIPORTS,ADANIPORTS,2015-09-28,,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf,still a member on anchor list fetched 2026-12-06,
+N50,AMBUJACEM,AMBUJACEM,<=2009-01-12,2018-04-01,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,
+N50,APOLLOHOSP,APOLLOHOSP,2022-03-31,,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,still a member on anchor list fetched 2026-12-06,
+N50,ASIANPAINT,ASIANPAINT,2012-04-27,,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,still a member on anchor list fetched 2026-12-06,
+N50,AUROPHARMA,AUROPHARMA,2016-04-01,2018-04-01,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,
+N50,AXISBANK,AXISBANK,2009-03-27,,https://www.niftyindices.com/Press_Release/ind_prs10022009.pdf,still a member on anchor list fetched 2026-12-06,
+N50,BAJAJ-AUTO,BAJAJ-AUTO,2010-10-01,,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,still a member on anchor list fetched 2026-12-06,
+N50,BAJAJFINSV,BAJAJFINSV,2018-04-02,,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,still a member on anchor list fetched 2026-12-06,
+N50,BAJFINANCE,BAJFINANCE,2017-09-29,,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,still a member on anchor list fetched 2026-12-06,
+N50,BANKBARODA,BANKBARODA,2012-04-27,2017-09-28,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,
+N50,BEL,BEL,2024-09-30,,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,still a member on anchor list fetched 2026-12-06,
+N50,BHARTIARTL,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as BHARTIARTL
+N50,BHEL,BHEL,<=2009-01-12,2017-03-30,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,
+N50,BOSCHLTD,BOSCHLTD,2015-05-29,2018-04-01,https://www.niftyindices.com/Press_Release/ind_prs29042015.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,
+N50,BPCL,BPCL,<=2009-01-12,2025-03-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,
+N50,BRITANNIA,BRITANNIA,2019-03-29,2025-03-27,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,
+N50,BSE,BSE,2026-09-30,,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,still a member on anchor list fetched 2026-12-06,
+N50,CAIRN,CAIRN,<=2009-01-12,2016-03-31,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,no longer listed under this symbol (merged into Vedanta 2017): expect MISSING in Kite download
+N50,CIPLA,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as CIPLA
+N50,COALINDIA,COALINDIA,2011-10-10,,https://www.niftyindices.com/Press_Release/ind_prs25082011.pdf,still a member on anchor list fetched 2026-12-06,
+N50,DIVISLAB,DIVISLAB,2020-09-25,2024-09-29,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,
+N50,DLF,DLF,<=2009-01-12,2015-03-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs20022015.pdf,
+N50,DRREDDY,DRREDDY,2010-10-01,,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,still a member on anchor list fetched 2026-12-06,
+N50,EICHERMOT,EICHERMOT,2016-04-01,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,still a member on anchor list fetched 2026-12-06,
+N50,ETERNAL,ZOMATO,2025-03-28,,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,still a member on anchor list fetched 2026-12-06,press release used ZOMATO; same listed company now trades as ETERNAL
+N50,GAIL,GAIL,<=2009-01-12,2021-03-30,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,
+N50,GRASIM,GRASIM,<=2009-01-12,2010-04-07,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs24022010.pdf,
+N50,GRASIM,GRASIM,2011-03-25,2017-05-25,https://www.niftyindices.com/Press_Release/ind_prs10022011.pdf,https://www.niftyindices.com/Press_Release/ind_prs27042017.pdf,
+N50,GRASIM,GRASIM,2018-04-02,,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,still a member on anchor list fetched 2026-12-06,
+N50,HCLTECH,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as HCLTECH
+N50,HDFC,HDFC,<=2009-01-12,2023-07-12,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs04072023.pdf,no longer listed under this symbol (merged into HDFC Bank 2023): expect MISSING in Kite download
+N50,HDFCBANK,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as HDFCBANK
+N50,HDFCLIFE,HDFCLIFE,2020-07-31,,https://www.niftyindices.com/Press_Release/ind_prs02072020_1.pdf,still a member on anchor list fetched 2026-12-06,
+N50,HEROMOTOCO,HEROMOTOCO,<=2009-01-12,2025-09-29,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,
+N50,HINDALCO,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as HINDALCO
+N50,HINDPETRO,HINDPETRO,2017-09-29,2019-03-28,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,
+N50,HINDUNILVR,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as HINDUNILVR
+N50,ICICIBANK,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as ICICIBANK
+N50,IDEA,IDEA,<=2009-01-12,2010-09-30,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,
+N50,IDEA,IDEA,2015-03-27,2017-03-30,https://www.niftyindices.com/Press_Release/ind_prs20022015.pdf,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,
+N50,IDFC,IDFC,2009-10-20,2015-05-28,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,https://www.niftyindices.com/Press_Release/ind_prs29042015.pdf,no longer listed under this symbol (merged into IDFC First Bank 2024): expect MISSING in Kite download
+N50,INDIGO,INDIGO,2025-09-30,,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,still a member on anchor list fetched 2026-12-06,
+N50,INDUSINDBK,INDUSINDBK,2013-04-01,2025-09-29,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,
+N50,INDUSTOWER,INFRATEL,2016-04-01,2020-09-24,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,press release used INFRATEL; same listed company now trades as INDUSTOWER
+N50,INFY,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as INFY
+N50,IOC,IOC,2017-03-31,2022-03-30,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,
+N50,ITC,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as ITC
+N50,JINDALSTEL,JINDALSTEL,2009-06-17,2015-03-26,https://www.niftyindices.com/Press_Release/ind_prs19052009.pdf,https://www.niftyindices.com/Press_Release/ind_prs20022015.pdf,
+N50,JIOFIN,JIOFIN,2025-03-28,,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,still a member on anchor list fetched 2026-12-06,
+N50,JPASSOCIAT,JPASSOCIAT,2009-10-20,2014-03-27,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,https://www.niftyindices.com/Press_Release/ind_prs27022014.pdf,"no longer listed under this symbol (insolvency, not in NSE equity list): expect MISSING in Kite download"
+N50,JSWSTEEL,JSWSTEEL,2018-09-28,,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,still a member on anchor list fetched 2026-12-06,
+N50,KOTAKBANK,KOTAKBANK,2010-04-08,,https://www.niftyindices.com/Press_Release/ind_prs24022010.pdf,still a member on anchor list fetched 2026-12-06,
+N50,LT,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as LT
+N50,LTM,LTIM,2023-07-13,2024-09-29,https://www.niftyindices.com/Press_Release/ind_prs04072023.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,press release used LTIM; same listed company now trades as LTM
+N50,LUPIN,LUPIN,2012-09-28,2018-09-27,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,
+N50,M&M,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as M&M
+N50,MARUTI,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as MARUTI
+N50,MAXHEALTH,MAXHEALTH,2025-09-30,,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,still a member on anchor list fetched 2026-12-06,
+N50,NATIONALUM,NATIONALUM,<=2009-01-12,2009-10-19,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,
+N50,NESTLEIND,NESTLEIND,2019-09-27,,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf,still a member on anchor list fetched 2026-12-06,
+N50,NMDC,NMDC,2013-04-01,2015-09-27,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf,
+N50,NTPC,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as NTPC
+N50,ONGC,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as ONGC
+N50,PNB,PNB,<=2009-01-12,2016-03-31,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+N50,POWERGRID,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as POWERGRID
+N50,RANBAXY,RANBAXY,<=2009-01-12,2014-03-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs27022014.pdf,no longer listed under this symbol (merged into Sun Pharma 2015): expect MISSING in Kite download
+N50,RCOM,RCOM,<=2009-01-12,2012-04-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,
+N50,RELCAPITAL,RELCAPITAL,2009-01-12,2011-10-09,https://www.niftyindices.com/Press_Release/ind_prs07012009.pdf,https://www.niftyindices.com/Press_Release/ind_prs25082011.pdf,"no longer listed under this symbol (insolvency, delisted 2024): expect MISSING in Kite download"
+N50,RELIANCE,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as RELIANCE
+N50,RELINFRA,RELINFRA,<=2009-01-12,2013-09-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs27082013.pdf,
+N50,RPL,RPL,<=2009-01-12,2009-06-16,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs19052009.pdf,no longer listed under this symbol (merged into Reliance 2009): expect MISSING in Kite download
+N50,RPOWER,RPOWER,<=2009-01-12,2012-04-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,
+N50,SAIL,SAIL,<=2009-01-12,2012-09-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,
+N50,SAMMAANCAP,IBULHSGFIN,2017-03-31,2019-09-26,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf,press release used IBULHSGFIN; same listed company now trades as SAMMAANCAP
+N50,SATYAMCOMP,SATYAMCOMP,<=2009-01-12,2009-01-11,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs07012009.pdf,no longer listed under this symbol (merged into Tech Mahindra 2013): expect MISSING in Kite download
+N50,SBILIFE,SBILIFE,2020-09-25,,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,still a member on anchor list fetched 2026-12-06,
+N50,SBIN,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as SBIN
+N50,SHREECEM,SHREECEM,2020-03-19,2022-09-29,https://www.niftyindices.com/Press_Release/ind_prs16032020.pdf,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,
+N50,SHRIRAMFIN,SHRIRAMFIN,2024-03-28,,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,still a member on anchor list fetched 2026-12-06,
+N50,SIEMENS,SIEMENS,<=2009-01-12,2013-03-31,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,
+N50,STER,STER,<=2009-01-12,2012-09-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,no longer listed under this symbol (merged into Sesa Goa (now VEDL) 2013): expect MISSING in Kite download
+N50,SUNPHARMA,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as SUNPHARMA
+N50,SUZLON,SUZLON,<=2009-01-12,2011-03-24,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs10022011.pdf,
+N50,TATACOMM,TATACOMM,<=2009-01-12,2009-10-19,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,
+N50,TATACONSUM,TATACONSUM,2021-03-31,,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,still a member on anchor list fetched 2026-12-06,
+N50,TATAMTRDVR,TATAMTRDVR,2016-04-01,2017-09-28,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,no longer listed under this symbol (DVR shares cancelled 2024): expect MISSING in Kite download
+N50,TATAPOWER,TATAPOWER,<=2009-01-12,2017-09-28,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,
+N50,TATASTEEL,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as TATASTEEL
+N50,TCS,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as TCS
+N50,TECHM,TECHM,2014-03-28,,https://www.niftyindices.com/Press_Release/ind_prs27022014.pdf,still a member on anchor list fetched 2026-12-06,
+N50,TITAN,TITAN,2018-04-02,,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,still a member on anchor list fetched 2026-12-06,
+N50,TMPV,anchor list 2026-12-06,<=2009-01-12,,member before earliest sourced change,still a member on anchor list fetched 2026-12-06,press release used anchor list 2026-12-06; same listed company now trades as TMPV
+N50,TRENT,TRENT,2024-09-30,,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,still a member on anchor list fetched 2026-12-06,
+N50,ULTRACEMCO,ULTRACEMCO,2012-09-28,,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,still a member on anchor list fetched 2026-12-06,
+N50,UNITDSPR,MCDOWELL-N,2014-03-28,2014-09-18,https://www.niftyindices.com/Press_Release/ind_prs27022014.pdf,https://www.niftyindices.com/Press_Release/ind_prs20082014.pdf,press release used MCDOWELL-N; same listed company now trades as UNITDSPR
+N50,UNITECH,UNITECH,<=2009-01-12,2010-09-30,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,
+N50,UPL,UPL,2017-09-29,2024-03-27,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,
+N50,VEDL,SESAGOA,2010-10-01,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,press release used SESAGOA; same listed company now trades as VEDL
+N50,VEDL,VEDL,2017-05-26,2020-07-30,https://www.niftyindices.com/Press_Release/ind_prs27042017.pdf,https://www.niftyindices.com/Press_Release/ind_prs02072020_1.pdf,
+N50,WIPRO,WIPRO,<=2009-01-12,2013-03-31,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,
+N50,WIPRO,WIPRO,2013-09-27,2026-09-29,https://www.niftyindices.com/Press_Release/ind_prs27082013.pdf,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,
+N50,YESBANK,YESBANK,2015-03-27,2020-03-18,https://www.niftyindices.com/Press_Release/ind_prs20022015.pdf,https://www.niftyindices.com/Press_Release/ind_prs16032020.pdf,
+N50,ZEEL,ZEEL,<=2009-01-12,2009-03-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs10022009.pdf,
+N50,ZEEL,ZEEL,2014-09-19,2020-09-24,https://www.niftyindices.com/Press_Release/ind_prs20082014.pdf,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,
+NN50,ABB,ABB,2016-04-01,2019-09-26,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf,
+NN50,ABB,ABB,2023-03-31,,https://www.niftyindices.com/Press_Release/ind_prs17022023_1.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,ABBOTINDIA,ABBOTINDIA,2020-06-26,2021-09-29,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,
+NN50,ABCAPITAL,ABCAPITAL,2018-04-02,2019-03-28,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,
+NN50,ABIRLANUVO,ABIRLANUVO,<=2009-01-12,2015-10-18,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs18092015.pdf,no longer listed under this symbol (merged into Grasim 2017): expect MISSING in Kite download
+NN50,ACC,ACC,2017-09-29,2023-09-28,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,https://www.niftyindices.com/Press_Release/ind_prs17082023.pdf,
+NN50,ADANIENSOL,ADANITRANS,2020-03-19,,https://www.niftyindices.com/Press_Release/ind_prs16032020.pdf,still a member on anchor list fetched 2026-12-06,press release used ADANITRANS; same listed company now trades as ADANIENSOL
+NN50,ADANIENT,ADANIENT,2009-03-27,2015-05-28,https://www.niftyindices.com/Press_Release/ind_prs10022009.pdf,https://www.niftyindices.com/Press_Release/ind_prs29042015.pdf,
+NN50,ADANIENT,ADANIENT,2021-03-31,2022-09-29,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,
+NN50,ADANIGREEN,ADANIGREEN,2020-09-25,,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,ADANIPORTS,ADANIPORTS,<=2009-01-12,2015-09-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf,
+NN50,ADANIPOWER,ADANIPOWER,2024-03-28,,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,ALKEM,ALKEM,2020-09-25,2021-09-29,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,
+NN50,AMBUJACEM,AMBUJACEM,2018-04-02,,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,ANDHRABANK,ANDHRABANK,<=2009-01-12,2012-09-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,no longer listed under this symbol (merged into Union Bank 2020): expect MISSING in Kite download
+NN50,APOLLOHOSP,APOLLOHOSP,2012-09-28,2017-03-30,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,
+NN50,APOLLOHOSP,APOLLOHOSP,2021-03-31,2022-03-30,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,
+NN50,APOLLOTYRE,APOLLOTYRE,<=2009-01-12,2009-10-19,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,
+NN50,ASHOKLEY,ASHOKLEY,<=2009-01-12,2013-09-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs27082013.pdf,
+NN50,ASHOKLEY,ASHOKLEY,2015-09-28,2020-06-25,https://www.niftyindices.com/Press_Release/ind_prs24082015.pdf,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf,
+NN50,ASIANPAINT,ASIANPAINT,<=2009-01-12,2012-04-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,
+NN50,ATGL,ATGL,2022-09-30,2025-03-27,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,
+NN50,AUROPHARMA,AUROPHARMA,2014-09-19,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs20082014.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,AUROPHARMA,AUROPHARMA,2018-04-02,2022-03-30,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,
+NN50,AWL,AWL,2023-03-31,2024-03-27,https://www.niftyindices.com/Press_Release/ind_prs17022023_1.pdf,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,
+NN50,AXISBANK,AXISBANK,<=2009-01-12,2009-03-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs10022009.pdf,
+NN50,BAJAJ-AUTO,BAJAJ-AUTO,2009-10-20,2010-09-30,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,
+NN50,BAJAJFINSV,BAJAJFINSV,2013-04-01,2018-04-01,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,
+NN50,BAJAJHFL,BAJAJHFL,2025-03-28,2026-03-29,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,
+NN50,BAJAJHLDNG,BAJAJHLDNG,2012-09-28,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,BAJAJHLDNG,BAJAJHLDNG,2019-03-29,,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,BAJFINANCE,BAJFINANCE,2016-04-01,2017-09-28,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,
+NN50,BANDHANBNK,BANDHANBNK,2018-09-28,2023-03-30,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,https://www.niftyindices.com/Press_Release/ind_prs17022023_1.pdf,
+NN50,BANKBARODA,BANKBARODA,<=2009-01-12,2012-04-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,
+NN50,BANKBARODA,BANKBARODA,2017-09-29,2021-03-30,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,
+NN50,BANKBARODA,BANKBARODA,2021-09-30,,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,BANKINDIA,BANKINDIA,<=2009-01-12,2016-03-31,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,BEL,BEL,<=2009-01-12,2012-09-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,
+NN50,BEL,BEL,2016-04-01,2019-03-28,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,
+NN50,BEL,BEL,2022-09-30,2024-09-29,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,
+NN50,BERGEPAINT,BERGEPAINT,2019-09-27,2024-09-29,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,
+NN50,BHARATFORG,BHARATFORG,<=2009-01-12,2017-03-30,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,
+NN50,BHEL,BHEL,2017-03-31,2019-09-26,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf,
+NN50,BHEL,BHEL,2024-09-30,2025-03-27,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,
+NN50,BIOCON,BIOCON,<=2009-01-12,2013-03-31,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,
+NN50,BIOCON,BIOCON,2018-09-28,2023-03-30,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,https://www.niftyindices.com/Press_Release/ind_prs17022023_1.pdf,
+NN50,BOSCHLTD,BOSCHLTD,2011-10-10,2015-05-28,https://www.niftyindices.com/Press_Release/ind_prs25082011.pdf,https://www.niftyindices.com/Press_Release/ind_prs29042015.pdf,
+NN50,BOSCHLTD,BOSCHLTD,2018-04-02,,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,BPCL,BPCL,2025-03-28,,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,BRITANNIA,BRITANNIA,2015-05-29,2019-03-28,https://www.niftyindices.com/Press_Release/ind_prs29042015.pdf,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,
+NN50,BRITANNIA,BRITANNIA,2025-03-28,,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,CAIRN,CAIRN,2016-04-01,2016-11-14,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs17102016.pdf,no longer listed under this symbol (merged into Vedanta 2017): expect MISSING in Kite download
+NN50,CANBK,CANBK,<=2009-01-12,2016-03-31,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,CANBK,CANBK,2023-03-31,,https://www.niftyindices.com/Press_Release/ind_prs17022023_1.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,CASTROLIND,CASTROLIND,2016-04-01,2017-03-30,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,
+NN50,CGPOWER,CROMPGREAV,2009-10-20,2015-09-27,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,https://www.niftyindices.com/Press_Release/ind_prs24082015.pdf,press release used CROMPGREAV; same listed company now trades as CGPOWER
+NN50,CGPOWER,CGPOWER,2025-03-28,,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,CHENNPETRO,CHENNPETRO,<=2009-01-12,2009-10-19,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,
+NN50,CHOLAFIN,CHOLAFIN,2021-09-30,,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,COALINDIA,COALINDIA,2011-04-21,2011-10-09,https://www.niftyindices.com/Press_Release/ind_prs19042011.pdf,https://www.niftyindices.com/Press_Release/ind_prs25082011.pdf,
+NN50,COLPAL,COLPAL,2009-10-20,2024-09-29,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,
+NN50,CONCOR,CONCOR,<=2009-01-12,2021-03-30,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,
+NN50,CORPBANK,CORPBANK,<=2009-01-12,2011-03-24,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs10022011.pdf,no longer listed under this symbol (merged into Union Bank 2020): expect MISSING in Kite download
+NN50,CUMMINSIND,CUMMINSIND,<=2009-01-12,2018-09-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,
+NN50,CUMMINSIND,CUMMINSIND,2026-03-30,,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,DABUR,DABUR,2011-10-10,2025-09-29,https://www.niftyindices.com/Press_Release/ind_prs25082011.pdf,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,
+NN50,DIVISLAB,DIVISLAB,2012-04-27,2017-09-28,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,
+NN50,DIVISLAB,DIVISLAB,2019-03-29,2020-09-24,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,
+NN50,DIVISLAB,DIVISLAB,2024-09-30,,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,DLF,DLF,2016-04-01,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,DMART,DMART,2017-09-29,,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,DRREDDY,DRREDDY,<=2009-01-12,2010-09-30,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,
+NN50,EICHERMOT,EICHERMOT,2015-02-02,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs21012015.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,EMAMILTD,EMAMILTD,2016-04-01,2018-09-27,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,
+NN50,ENRIN,ENRIN,2025-09-30,,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,ETERNAL,ZOMATO,2022-03-31,2025-03-27,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,press release used ZOMATO; same listed company now trades as ETERNAL
+NN50,EXIDEIND,EXIDEIND,2010-10-07,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs01102010.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,FEDERALBNK,FEDERALBNK,2009-10-20,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,GAIL,GAIL,2021-03-31,,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,GICRE,GICRE,2018-04-02,2021-03-30,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,
+NN50,GLAND,GLAND,2021-06-30,2023-03-30,https://www.niftyindices.com/Press_Release/ind_prs15062021.pdf,https://www.niftyindices.com/Press_Release/ind_prs17022023_1.pdf,
+NN50,GLAXO,GLAXO,2009-03-27,2018-04-01,https://www.niftyindices.com/Press_Release/ind_prs10022009.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,
+NN50,GLENMARK,GLENMARK,2009-01-12,2018-04-01,https://www.niftyindices.com/Press_Release/ind_prs07012009.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,
+NN50,GMRAIRPORT,GMRINFRA,<=2009-01-12,2013-03-31,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,press release used GMRINFRA; same listed company now trades as GMRAIRPORT
+NN50,GODREJCP,GODREJCP,2012-09-28,,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,GRASIM,GRASIM,2010-10-01,2011-03-24,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,https://www.niftyindices.com/Press_Release/ind_prs10022011.pdf,
+NN50,GSKCONS,GSKCONS,2012-04-27,2018-04-01,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,no longer listed under this symbol (merged into Hindustan Unilever 2020): expect MISSING in Kite download
+NN50,HAL,HAL,2022-09-30,,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,HAVELLS,HAVELLS,2016-11-15,2026-03-29,https://www.niftyindices.com/Press_Release/ind_prs17102016.pdf,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,
+NN50,HDFCAMC,HDFCAMC,2019-03-29,2023-09-28,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,https://www.niftyindices.com/Press_Release/ind_prs17082023.pdf,
+NN50,HDFCAMC,HDFCAMC,2026-03-30,,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,HDFCLIFE,HDFCLIFE,2018-09-28,2020-07-30,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,https://www.niftyindices.com/Press_Release/ind_prs02072020_1.pdf,
+NN50,HDIL,HDIL,<=2009-01-12,2012-04-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,
+NN50,HINDPETRO,HINDPETRO,2009-06-17,2017-09-28,https://www.niftyindices.com/Press_Release/ind_prs19052009.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,
+NN50,HINDPETRO,HINDPETRO,2019-03-29,2022-03-30,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,
+NN50,HINDZINC,HINDZINC,2016-04-01,2021-03-30,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,
+NN50,HINDZINC,HINDZINC,2025-09-30,,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,HYUNDAI,HYUNDAI,2025-03-28,,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,IBREALEST,IBREALEST,2009-10-20,2011-04-20,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,https://www.niftyindices.com/Press_Release/ind_prs19042011.pdf,no longer listed under this symbol (merged into Embassy Developments 2025): expect MISSING in Kite download
+NN50,ICICIGI,ICICIGI,2018-09-28,2026-03-29,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,
+NN50,ICICILIFE,ICICIPRULI,2017-03-31,2025-09-29,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,press release used ICICIPRULI; same listed company now trades as ICICILIFE
+NN50,IDBI,IDBI,<=2009-01-12,2014-03-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs27022014.pdf,
+NN50,IDEA,IDEA,2011-10-10,2015-03-26,https://www.niftyindices.com/Press_Release/ind_prs25082011.pdf,https://www.niftyindices.com/Press_Release/ind_prs20022015.pdf,
+NN50,IDEA,IDEA,2017-03-31,2020-06-25,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf,
+NN50,IDEA,IDEA,2026-09-30,,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,IDFC,IDFC,<=2009-01-12,2009-10-19,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,no longer listed under this symbol (merged into IDFC First Bank 2024): expect MISSING in Kite download
+NN50,IFCI,IFCI,<=2009-01-12,2012-04-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,
+NN50,IGL,IGL,2020-06-26,2022-03-30,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,
+NN50,INDHOTEL,INDHOTEL,<=2009-01-12,2013-09-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs27082013.pdf,
+NN50,INDHOTEL,INDHOTEL,2025-03-28,2026-09-29,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,
+NN50,INDIGO,INDIGO,2016-09-30,2025-09-29,https://www.niftyindices.com/Press_Release/ind_prs12082016.pdf,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,
+NN50,INDUSINDBK,INDUSINDBK,2011-03-25,2013-03-31,https://www.niftyindices.com/Press_Release/ind_prs10022011.pdf,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,
+NN50,INDUSTOWER,INFRATEL,2014-03-28,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs27022014.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,press release used INFRATEL; same listed company now trades as INDUSTOWER
+NN50,INDUSTOWER,INFRATEL,2020-09-25,2023-09-28,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,https://www.niftyindices.com/Press_Release/ind_prs17082023.pdf,press release used INFRATEL; same listed company now trades as INDUSTOWER
+NN50,INGVYSYABK,INGVYSYABK,<=2009-01-12,2009-03-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs10022009.pdf,no longer listed under this symbol (merged into Kotak Mahindra Bank 2015): expect MISSING in Kite download
+NN50,INGVYSYABK,INGVYSYABK,2014-03-28,2015-02-01,https://www.niftyindices.com/Press_Release/ind_prs27022014.pdf,https://www.niftyindices.com/Press_Release/ind_prs21012015.pdf,no longer listed under this symbol (merged into Kotak Mahindra Bank 2015): expect MISSING in Kite download
+NN50,IOB,IOB,<=2009-01-12,2012-04-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,
+NN50,IOC,IOC,2015-10-19,2017-03-30,https://www.niftyindices.com/Press_Release/ind_prs18092015.pdf,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,
+NN50,IOC,IOC,2022-03-31,,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,IRCTC,IRCTC,2022-09-30,2025-03-27,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,
+NN50,IRFC,IRFC,2024-03-28,,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,JINDALSTEL,JINDALSTEL,<=2009-01-12,2009-06-16,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs19052009.pdf,
+NN50,JINDALSTEL,JINDALSTEL,2021-09-30,2022-03-30,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,
+NN50,JINDALSTEL,JINDALSTEL,2023-07-13,,https://www.niftyindices.com/Press_Release/ind_prs04072023.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,JIOFIN,JIOFIN,2024-03-28,2025-03-27,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,
+NN50,JPASSOCIAT,JPASSOCIAT,<=2009-01-12,2009-10-19,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,"no longer listed under this symbol (insolvency, not in NSE equity list): expect MISSING in Kite download"
+NN50,JSWENERGY,JSWENERGY,2024-09-30,2026-03-29,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,
+NN50,JSWSTEEL,JSWSTEEL,<=2009-01-12,2018-09-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,
+NN50,JUBLFOOD,JUBLFOOD,2021-03-31,2022-09-29,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,
+NN50,KOTAKBANK,KOTAKBANK,<=2009-01-12,2010-04-07,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs24022010.pdf,
+NN50,LICHSGFIN,LICHSGFIN,<=2009-01-12,2019-03-28,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,
+NN50,LICI,LICI,2022-08-08,2026-03-29,https://www.niftyindices.com/Press_Release/ind_prs11072022.pdf,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,
+NN50,LODHA,LODHA,2024-09-30,2026-09-29,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,
+NN50,LTF,L&TFH,2018-04-02,2020-06-25,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf,press release used L&TFH; same listed company now trades as LTF
+NN50,LTM,LTI,2020-09-25,2023-07-12,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,https://www.niftyindices.com/Press_Release/ind_prs04072023.pdf,press release used LTI; same listed company now trades as LTM
+NN50,LTM,LTIM,2024-09-30,,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,still a member on anchor list fetched 2026-12-06,press release used LTIM; same listed company now trades as LTM
+NN50,LUPIN,LUPIN,<=2009-01-12,2012-09-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,
+NN50,LUPIN,LUPIN,2018-09-28,2022-09-29,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,
+NN50,M&MFIN,M&MFIN,2013-09-27,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs27082013.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,MARICO,MARICO,2015-09-28,2024-09-29,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,
+NN50,MAZDOCK,MAZDOCK,2025-09-30,,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,MINDTREE,MINDTREE,2022-03-31,2022-09-29,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,no longer listed under this symbol (merged into LTIMindtree 2022): expect MISSING in Kite download
+NN50,MOSERBAER,MOSERBAER,<=2009-01-12,2010-04-07,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs24022010.pdf,no longer listed under this symbol (suspended): expect MISSING in Kite download
+NN50,MOTHERSON,MOTHERSUMI,2014-09-19,2021-06-29,https://www.niftyindices.com/Press_Release/ind_prs20082014.pdf,https://www.niftyindices.com/Press_Release/ind_prs15062021.pdf,press release used MOTHERSUMI; same listed company now trades as MOTHERSON
+NN50,MOTHERSON,MOTHERSON,2022-09-30,,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,MPHASIS,MPHASIS,<=2009-01-12,2014-09-18,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs20082014.pdf,
+NN50,MPHASIS,MPHASIS,2022-09-30,2023-03-30,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,https://www.niftyindices.com/Press_Release/ind_prs17022023_1.pdf,
+NN50,MRF,MRF,2015-05-29,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs29042015.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,MRF,MRF,2017-09-29,2019-09-26,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf,
+NN50,MRF,MRF,2021-03-31,2021-09-29,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,
+NN50,MRPL,MRPL,2009-03-27,2011-03-24,https://www.niftyindices.com/Press_Release/ind_prs10022009.pdf,https://www.niftyindices.com/Press_Release/ind_prs10022011.pdf,
+NN50,MUTHOOTFIN,MUTHOOTFIN,2020-06-26,2024-03-27,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,
+NN50,MUTHOOTFIN,MUTHOOTFIN,2026-03-30,,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,NAUKRI,NAUKRI,2020-06-26,2026-03-29,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,
+NN50,NHPC,NHPC,2016-04-01,2020-09-24,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,
+NN50,NHPC,NHPC,2024-09-30,2025-03-27,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,
+NN50,NIACL,NIACL,2018-09-28,2020-06-25,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf,
+NN50,NIRMA,NIRMA,<=2009-01-12,2009-03-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs10022009.pdf,no longer listed under this symbol (delisted 2012): expect MISSING in Kite download
+NN50,NMDC,NMDC,2015-09-28,2022-08-07,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf,https://www.niftyindices.com/Press_Release/ind_prs11072022.pdf,
+NN50,NYKAA,NYKAA,2022-03-31,2023-09-28,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,https://www.niftyindices.com/Press_Release/ind_prs17082023.pdf,
+NN50,OFSS,OFSS,<=2009-01-12,2021-03-30,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,
+NN50,OIL,OIL,2013-09-27,2019-03-28,https://www.niftyindices.com/Press_Release/ind_prs27082013.pdf,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,
+NN50,PAGEIND,PAGEIND,2019-03-29,2020-09-24,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,
+NN50,PAGEIND,PAGEIND,2023-03-31,2023-09-28,https://www.niftyindices.com/Press_Release/ind_prs17022023_1.pdf,https://www.niftyindices.com/Press_Release/ind_prs17082023.pdf,
+NN50,PATNI,PATNI,<=2009-01-12,2011-10-09,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs25082011.pdf,no longer listed under this symbol (delisted 2012): expect MISSING in Kite download
+NN50,PAYTM,PAYTM,2022-03-31,2023-03-30,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,https://www.niftyindices.com/Press_Release/ind_prs17022023_1.pdf,
+NN50,PEL,PEL,2016-09-30,2022-08-07,https://www.niftyindices.com/Press_Release/ind_prs12082016.pdf,https://www.niftyindices.com/Press_Release/ind_prs11072022.pdf,"no longer listed under this symbol (merged into Piramal Finance (PIRAMALFIN, new ISIN) 2025): expect MISSING in Kite download"
+NN50,PETRONET,PETRONET,2012-04-27,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,PETRONET,PETRONET,2017-03-31,2021-09-29,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,
+NN50,PFC,PFC,<=2009-01-12,2018-09-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,
+NN50,PFC,PFC,2019-09-27,2021-03-30,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,
+NN50,PFC,PFC,2024-03-28,,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,PGHH,PGHH,2016-04-01,2024-03-27,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,
+NN50,PIDILITIND,PIDILITIND,2016-04-01,,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,PIIND,PIIND,2021-09-30,2024-03-27,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,
+NN50,PNB,PNB,2016-04-01,2018-09-27,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,
+NN50,PNB,PNB,2019-09-27,2022-09-29,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,
+NN50,PNB,PNB,2023-09-29,,https://www.niftyindices.com/Press_Release/ind_prs17082023.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,POLYCAB,POLYCAB,2026-09-30,,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,POWERINDIA,POWERINDIA,2026-09-30,,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,PUNJLLOYD,PUNJLLOYD,2010-04-08,2011-10-09,https://www.niftyindices.com/Press_Release/ind_prs24022010.pdf,https://www.niftyindices.com/Press_Release/ind_prs25082011.pdf,"no longer listed under this symbol (insolvency, not in NSE equity list): expect MISSING in Kite download"
+NN50,RANBAXY,RANBAXY,2014-03-28,2014-11-27,https://www.niftyindices.com/Press_Release/ind_prs27022014.pdf,https://www.niftyindices.com/Press_Release/ind_prs18112014.pdf,no longer listed under this symbol (merged into Sun Pharma 2015): expect MISSING in Kite download
+NN50,RAYMOND,RAYMOND,<=2009-01-12,2009-10-19,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,
+NN50,RCOM,RCOM,2012-04-27,2016-09-29,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,https://www.niftyindices.com/Press_Release/ind_prs12082016.pdf,
+NN50,RECLTD,RECLTD,2010-10-01,2016-09-29,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,https://www.niftyindices.com/Press_Release/ind_prs12082016.pdf,
+NN50,RECLTD,RECLTD,2017-03-31,2018-09-27,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082018.pdf,
+NN50,RECLTD,RECLTD,2024-03-28,2026-09-29,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,
+NN50,RELCAPITAL,RELCAPITAL,<=2009-01-12,2009-01-11,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs07012009.pdf,"no longer listed under this symbol (insolvency, delisted 2024): expect MISSING in Kite download"
+NN50,RELCAPITAL,RELCAPITAL,2011-10-10,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs25082011.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,"no longer listed under this symbol (insolvency, delisted 2024): expect MISSING in Kite download"
+NN50,RELINFRA,RELINFRA,2014-11-28,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs18112014.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,RNRL,RNRL,<=2009-01-12,2010-10-06,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs01102010.pdf,no longer listed under this symbol (merged into Reliance Power 2010): expect MISSING in Kite download
+NN50,RPOWER,RPOWER,2012-04-27,2015-09-27,https://www.niftyindices.com/Press_Release/ind_prs14032012.pdf,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf,
+NN50,SAIL,SAIL,2012-09-28,2019-09-26,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf,
+NN50,SAIL,SAIL,2021-09-30,2022-09-29,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,
+NN50,SAMMAANCAP,IBULHSGFIN,2015-03-27,2017-03-30,https://www.niftyindices.com/Press_Release/ind_prs20022015.pdf,https://www.niftyindices.com/Press_Release/ind_prs16022017.pdf,press release used IBULHSGFIN; same listed company now trades as SAMMAANCAP
+NN50,SAMMAANCAP,IBULHSGFIN,2019-09-27,2020-06-25,https://www.niftyindices.com/Press_Release/ind_prs28082019.pdf,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf,press release used IBULHSGFIN; same listed company now trades as SAMMAANCAP
+NN50,SANOFI,AVENTIS,<=2009-01-12,2009-03-26,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs10022009.pdf,press release used AVENTIS; same listed company now trades as SANOFI
+NN50,SBICARD,SBICARD,2020-07-31,2024-09-29,https://www.niftyindices.com/Press_Release/ind_prs02072020_1.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,
+NN50,SBILIFE,SBILIFE,2018-04-02,2020-09-24,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,
+NN50,SHREECEM,SHREECEM,2016-04-01,2020-03-18,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs16032020.pdf,
+NN50,SHREECEM,SHREECEM,2022-09-30,2026-09-29,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,
+NN50,SHRIRAMFIN,SRTRANSFIN,2010-10-01,2020-09-24,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,press release used SRTRANSFIN; same listed company now trades as SHRIRAMFIN
+NN50,SHRIRAMFIN,SHRIRAMFIN,2023-09-29,2024-03-27,https://www.niftyindices.com/Press_Release/ind_prs17082023.pdf,https://www.niftyindices.com/Press_Release/ind_prs28022024.pdf,
+NN50,SIEMENS,SIEMENS,2013-04-01,,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,SOLARINDS,SOLARINDS,2025-09-30,,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,SRF,SRF,2022-03-31,2024-09-29,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,
+NN50,SUNDARMFIN,SUNDARMFIN,2015-09-28,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,SUNTV,SUNTV,2017-05-26,2019-03-28,https://www.niftyindices.com/Press_Release/ind_prs27042017.pdf,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,
+NN50,SWIGGY,SWIGGY,2025-03-28,2025-09-29,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,https://www.niftyindices.com/Press_Release/ind_prs22082025.pdf,
+NN50,SYNDIBANK,SYNDIBANK,<=2009-01-12,2011-10-09,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs25082011.pdf,no longer listed under this symbol (merged into Canara Bank 2020): expect MISSING in Kite download
+NN50,TATACAP,TATACAP,2026-03-30,,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,TATACHEM,TATACHEM,2010-10-07,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs01102010.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,
+NN50,TATACONSUM,TATAGLOBAL,2013-04-01,2016-03-31,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,press release used TATAGLOBAL; same listed company now trades as TATACONSUM
+NN50,TATACONSUM,TATACONSUM,2020-09-25,2021-03-30,https://www.niftyindices.com/Press_Release/ind_prs20082020.pdf,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,
+NN50,TATAPOWER,TATAPOWER,2017-09-29,2018-04-01,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,
+NN50,TATAPOWER,TATAPOWER,2022-08-08,,https://www.niftyindices.com/Press_Release/ind_prs11072022.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,TECHM,TECHM,<=2009-01-12,2014-03-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs27022014.pdf,
+NN50,TITAN,TITAN,2011-03-25,2018-04-01,https://www.niftyindices.com/Press_Release/ind_prs10022011.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,
+NN50,TMCV,TMCV,2026-03-30,,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,TORNTPHARM,TORNTPHARM,2016-04-01,2018-04-01,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022018.pdf,
+NN50,TORNTPHARM,TORNTPHARM,2020-06-26,,https://www.niftyindices.com/Press_Release/ind_prs10062020.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,TORNTPOWER,TORNTPOWER,2010-04-08,2013-03-31,https://www.niftyindices.com/Press_Release/ind_prs24022010.pdf,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,
+NN50,TRENT,TRENT,2023-09-29,2024-09-29,https://www.niftyindices.com/Press_Release/ind_prs17082023.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,
+NN50,TTML,TTML,<=2009-01-12,2010-09-30,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,
+NN50,TVSMOTOR,TVSMOTOR,2023-09-29,,https://www.niftyindices.com/Press_Release/ind_prs17082023.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,UBL,UBL,2013-04-01,2017-09-28,https://www.niftyindices.com/Press_Release/ind_prs13022013.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,
+NN50,UBL,UBL,2019-03-29,2021-09-29,https://www.niftyindices.com/Press_Release/ind_prs25022019.pdf,https://www.niftyindices.com/Press_Release/ind_prs23082021.pdf,
+NN50,ULTRACEMCO,ULTRACEMCO,<=2009-01-12,2012-09-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs16082012.pdf,
+NN50,UNIONBANK,UNIONBANK,<=2009-01-12,2015-09-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs12082015.pdf,
+NN50,UNIONBANK,UNIONBANK,2024-09-30,2025-03-27,https://www.niftyindices.com/Press_Release/ind_prs23082024.pdf,https://www.niftyindices.com/Press_Release/ind_prs21022025.pdf,
+NN50,UNIONBANK,UNIONBANK,2026-03-30,,https://www.niftyindices.com/Press_Release/ind_prs23022026.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,UNITDSPR,MCDOWELL-N,<=2009-01-12,2014-03-27,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs27022014.pdf,press release used MCDOWELL-N; same listed company now trades as UNITDSPR
+NN50,UNITDSPR,MCDOWELL-N,2015-03-27,2026-09-29,https://www.niftyindices.com/Press_Release/ind_prs20022015.pdf,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,press release used MCDOWELL-N; same listed company now trades as UNITDSPR
+NN50,UPL,UNIPHOS,2009-10-20,2017-09-28,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,https://www.niftyindices.com/Press_Release/ind_prs28082017.pdf,press release used UNIPHOS; same listed company now trades as UPL
+NN50,VAML,VAML,2026-09-30,,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,VBL,VBL,2023-03-31,,https://www.niftyindices.com/Press_Release/ind_prs17022023_1.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,VEDL,SESAGOA,2009-03-27,2010-09-30,https://www.niftyindices.com/Press_Release/ind_prs10022009.pdf,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,press release used SESAGOA; same listed company now trades as VEDL
+NN50,VEDL,VEDL,2016-04-01,2017-05-25,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs27042017.pdf,
+NN50,VEDL,VEDL,2021-03-31,,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,VIJAYABANK,VIJAYABANK,<=2009-01-12,2009-10-19,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,no longer listed under this symbol (merged into Bank of Baroda 2019): expect MISSING in Kite download
+NN50,WIPRO,WIPRO,2026-09-30,,https://www.niftyindices.com/Press_Release/ind_prs10082026.pdf,still a member on anchor list fetched 2026-12-06,
+NN50,WOCKPHARMA,WOCKPHARMA,<=2009-01-12,2009-10-19,member before earliest sourced change,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,
+NN50,YESBANK,YESBANK,2010-10-01,2015-03-26,https://www.niftyindices.com/Press_Release/ind_prs18082010.pdf,https://www.niftyindices.com/Press_Release/ind_prs20022015.pdf,
+NN50,YESBANK,YESBANK,2021-03-31,2022-03-30,https://www.niftyindices.com/Press_Release/ind_prs23022021.pdf,https://www.niftyindices.com/Press_Release/ind_prs24022022_1.pdf,
+NN50,ZEEL,ZEEL,2009-10-20,2010-10-06,https://www.niftyindices.com/Press_Release/ind_prs04092009.pdf,https://www.niftyindices.com/Press_Release/ind_prs01102010.pdf,
+NN50,ZEEL,ZEEL,2011-03-25,2014-09-18,https://www.niftyindices.com/Press_Release/ind_prs10022011.pdf,https://www.niftyindices.com/Press_Release/ind_prs20082014.pdf,
+NN50,ZYDUSLIFE,CADILAHC,2016-04-01,2022-09-29,https://www.niftyindices.com/Press_Release/ind_prs22022016_2.pdf,https://www.niftyindices.com/Press_Release/ind_prs01092022.pdf,press release used CADILAHC; same listed company now trades as ZYDUSLIFE
+NN50,ZYDUSLIFE,ZYDUSLIFE,2023-09-29,,https://www.niftyindices.com/Press_Release/ind_prs17082023.pdf,still a member on anchor list fetched 2026-12-06,
