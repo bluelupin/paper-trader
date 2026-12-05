@@ -1,0 +1,15 @@
+STRATEGY a_short (a_short = Setup A shorts only; every other signal goes to the shadow log)
+run 2026-12-05 19:52:25.178148+05:30 mode close day 2026-12-03 cut 2026-12-03 15:16:00+05:30 start equity 299159.57
+NSEI last 2026-12-03 15:15:00+05:30 25613.650390625 | NB last 2026-12-03 15:15:00+05:30 292.79998779296875 NB vwap 292.642
+filled previous ledger day 2026-12-02 ['ABCAPITAL.NS', 'APLAPOLLO.NS', 'PAYTM.NS', 'WELCORP.NS'] | news windows today []
+SIG A TRENT.NS short 2026-12-03 10:05:00+05:30 3386.0 3430.5 22
+worst intraday day P&L (realised + open mark-to-market): -784.28
+TRADE TRENT.NS short A 22 3386.0 3430.5 3297.0 exit/last 3416.9 11:05 SetupA:VWAP_CROSS -679.8 73.67 -753.47 2.13 R=-0.77 MFE_R=0.13 MAE_R=-0.73
+last bar 2026-12-03 15:15:00+05:30
+nifty dir now long 2026-12-03 15:15:00+05:30
+passed all [('CIPLA.NS', 4.31), ('ABCAPITAL.NS', 3.33), ('BEL.NS', 2.31), ('TRENT.NS', 2.13)]
+missing []
+OUT CIPLA.NS passed RV=4.31x, SHADOW ONLY (not main strategy): B short 11:10
+OUT ABCAPITAL.NS SKIP filled previous day, RV=3.33x<5
+OUT BEL.NS passed RV=2.31x, SHADOW ONLY (not main strategy): A long 11:25, B short 11:30
+OUT TRENT.NS TRADED SetupA

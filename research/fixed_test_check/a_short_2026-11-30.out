@@ -1,0 +1,21 @@
+STRATEGY a_short (a_short = Setup A shorts only; every other signal goes to the shadow log)
+run 2026-12-05 19:52:05.585494+05:30 mode close day 2026-11-30 cut 2026-11-30 15:16:00+05:30 start equity 300000.0
+NSEI last 2026-11-30 15:15:00+05:30 25971.55078125 | NB last 2026-11-30 15:15:00+05:30 296.1000061035156 NB vwap 295.059
+filled previous ledger day 2026-11-27 ['ADANIPORTS.NS', 'BSE.NS'] | news windows today []
+SIG A BPCL.NS short 2026-11-30 09:55:00+05:30 302.55 308.17 177
+SIG A KEC.NS short 2026-11-30 10:05:00+05:30 297.65 304.25 151
+worst intraday day P&L (realised + open mark-to-market): -286.06
+TRADE BPCL.NS short A 177 302.55 308.17 291.3 exit/last 303.2 13:30 SetupA:TIME_STOP_1:30 -115.05 66.21 -181.26 2.45 R=-0.18 MFE_R=0.18 MAE_R=-0.18
+TRADE KEC.NS short A 151 297.65 304.25 284.45 exit/last 295.55 15:15 SetupA:SQUARE_OFF_15:15 317.1 63.13 253.97 29.98 R=0.25 MFE_R=0.67 MAE_R=-0.14
+last bar 2026-11-30 15:15:00+05:30
+nifty dir now long 2026-11-30 15:15:00+05:30
+passed all [('KEC.NS', 29.98), ('ITCHOTELS.NS', 19.93), ('BEML.NS', 4.72), ('LUPIN.NS', 3.34), ('ADANIENT.NS', 2.65), ('BPCL.NS', 2.45), ('INDIGO.NS', 2.16), ('SBILIFE.NS', 2.06)]
+missing []
+OUT KEC.NS TRADED SetupA
+OUT ITCHOTELS.NS passed RV=19.93x, SHADOW ONLY (not main strategy): A long 10:25, B long 11:25
+OUT BEML.NS passed RV=4.72x, SHADOW ONLY (not main strategy): A long 10:25, B long 10:25
+OUT LUPIN.NS passed RV=3.34x, SHADOW ONLY (not main strategy): A long 10:25
+OUT ADANIENT.NS passed RV=2.65x, SHADOW ONLY (not main strategy): A long 10:30, B short 10:15
+OUT BPCL.NS TRADED SetupA
+OUT INDIGO.NS passed RV=2.16x, SHADOW ONLY (not main strategy): B short 10:05
+OUT SBILIFE.NS passed RV=2.06x, SHADOW ONLY (not main strategy): A long 10:30

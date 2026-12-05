@@ -29,7 +29,7 @@ PHASE2_START_EQUITY = 100000.0
 PHASE3_START_EQUITY = 300000.0
 PHASE2_START_DATE = "2026-11-04"
 PHASE3_START_DATE = "2026-11-30"
-READINESS_FILLS = 60
+READINESS_FILLS = 60  # OLD bar, replaced 5 Dec 2026 (see test_stats.py)
 PHASE_START_RE = re.compile(r"^PHASE\d+_START$")
 
 
@@ -327,7 +327,8 @@ def format_full_report(bundle: dict | None = None, ledger_path: Path | None = No
         "PHASE3_START",
     )
     lines.append("")
-    lines.append("=== Combined readiness (Phase 2 + Phase 3, same ₹1,000 risk) ===")
+    lines.append("=== OLD 60-fill readiness bar (Phase 2 + Phase 3, same ₹1,000 risk) - REPLACED 5 Dec 2026, reference only ===")
+    lines.append("The live bar is the fixed-test bar: python3 /home/box/paper-trader/research/test_stats.py")
     lines.append(f"Fills: {ready['n_filled']} of {ready['target_fills']}")
     lines.append(f"Combined net: {_inr(ready['net_pnl'], signed=True)}")
     if ready["best_day"]:
@@ -342,7 +343,7 @@ def format_full_report(bundle: dict | None = None, ledger_path: Path | None = No
         )
     still = "yes" if ready["profitable_without_best_day"] else "no"
     lines.append(f"Still profitable without best day: {still}")
-    lines.append("Target real start: 1 Jan 2027 (end-of-December review)")
+    lines.append("Old target start 1 Jan 2027 no longer applies unless the new bar (test_stats.py) is met")
     return "\n".join(lines)
 
 

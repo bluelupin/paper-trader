@@ -16,6 +16,14 @@ four 5 Dec fixes, each marked FIX-1..4 below:
          open positions are closed at that bar's close (reason DAILY_STOP) and no new entries are taken that day.
          (--no-flatten keeps the old behaviour: only new entries stop.)
   FIX-4  news windows (news_windows.json): no entry whose signal candle closes inside a window.
+
+FIXED TEST (reviewer protocol, from Mon 7 Dec 2026) - `--strategy a_short` (the default for dates >= 2026-12-07):
+  MAIN strategy = Setup A SHORTS ONLY, exactly as engine.py does them (engine.py is untouched). Same sizing, same caps
+  (3 open, 4/day, one per stock, exposure <= equity), daily stop on realised + open loss, news window.
+  Every other signal (Setup A longs, all Setup B) is NOT traded; `close` appends it to all_signals.csv with taken=False
+  (shadow log).  Each main trade is booked at 0 bps (columns pnl/R, as always) AND at 5 bps slippage per leg
+  (columns entry_5bps, exit_5bps, net_pnl_5bps, R_5bps).
+  `--strategy full` is the old behaviour and stays the default for dates before 7 Dec (reproduces the old ledger).
 """
 from __future__ import annotations
 
@@ -41,6 +49,8 @@ TZ = "Asia/Calcutta"
 N50 = "ADANIENT ADANIPORTS APOLLOHOSP ASIANPAINT AXISBANK BAJAJ-AUTO BAJFINANCE BAJAJFINSV BEL BHARTIARTL CIPLA COALINDIA DRREDDY EICHERMOT ETERNAL GRASIM HCLTECH HDFCBANK HDFCLIFE HINDALCO HINDUNILVR ICICIBANK INDIGO INFY ITC JIOFIN JSWSTEEL KOTAKBANK LT M&M MARUTI NESTLEIND NTPC ONGC POWERGRID RELIANCE SBILIFE SBIN SHRIRAMFIN SUNPHARMA TATACONSUM TMPV TATASTEEL TCS TECHM TITAN TRENT ULTRACEMCO WIPRO".split()
 PHASE3_START = "2026-11-30"
 MAX_TRADES, MAX_OPEN, DAY_STOP = 4, 3, -2000.0
+FIXED_TEST_START = "2026-12-07"  # strategy default switches to a_short on this date
+SLIP_BPS = 5.0                   # second booking: slippage per leg, adverse, applied to every fill price
 
 
 # ---------------------------------------------------------------- config / ledger helpers
@@ -95,6 +105,17 @@ def pnl_of(side, qty, entry, px):
     g = round((px - entry) * qty if side == "long" else (entry - px) * qty, 2)
     c = engine.calc_costs(side, qty, entry, px)
     return g, c, round(g - c["total"], 2)
+
+
+def pnl_slipped(side, qty, entry, exit_, bps=SLIP_BPS):
+    """Same trade booked with `bps` adverse slippage per leg (long: buy +, sell -; short: sell -, cover +),
+    full statutory costs recomputed on the slipped prices. Returns (entry_s, exit_s, gross, costs, net)."""
+    sl = bps / 1e4
+    sgn = 1 if side == "long" else -1
+    e, x = entry * (1 + sgn * sl), exit_ * (1 - sgn * sl)
+    g = (x - e) * qty * sgn
+    c = engine.calc_costs(side, qty, e, x)["total"]
+    return e, x, g, c, g - c
 
 
 def simulate_day(day, sigs, frames, rescan, eq0, news, flatten=True):
@@ -198,7 +219,7 @@ def trade_metrics(tr, frame):
     return risk, round(tr["net"] / risk, 2) if risk else None, m
 
 
-def write_ledger(day, trades, rel, frames, eq0):
+def write_ledger(day, trades, rel, frames, eq0, strategy="full"):
     led_path = ROOT / "ledger.csv"
     bak = ROOT / f"ledger.bak.{day:%Y%m%d}-closeout"
     if not bak.exists():
@@ -216,12 +237,15 @@ def write_ledger(day, trades, rel, frames, eq0):
         note = (f"{tr['exit_reason']}: filled {tr['x_time']:%H:%M} at {tr['entry']:.2f} (5m close; stop {STOP_DESC.get(tr['stop_kind'], tr['stop_kind'])}; "
                 f"{name}; RV={rel[tr['sym']]['rv']:.2f}x; Nifty-VWAP filter via NIFTYBEES.NS proxy since ^NSEI volume is zero{sd}); "
                 f"Yahoo {tr['sym']} 1m; gross {tr['gross']:+.2f} less {tr['costs']['total']:.2f} full statutory costs")
+        e5, x5, g5, c5, n5 = pnl_slipped(tr["side"], tr["qty"], tr["entry"], tr["exit"])
         rows.append({"date": day.isoformat(), "symbol": sym, "side": tr["side"], "qty": float(tr["qty"]),
                      "entry": round(tr["entry"], 2), "target": round(tr["target"], 2), "stop": round(tr["stop"], 2),
                      "exit": round(tr["exit"], 2), "exit_time": f"{pd.Timestamp(tr['exit_time']):%H:%M}",
                      "exit_reason": note, "pnl": tr["net"], "equity_after": eq,
                      "planned_risk_rs": round(risk, 2), "R": R,
-                     "MFE_R": m["MFE_R"] if m else None, "MAE_R": m["MAE_R"] if m else None})
+                     "MFE_R": m["MFE_R"] if m else None, "MAE_R": m["MAE_R"] if m else None,
+                     "strategy": strategy, "entry_5bps": round(e5, 4), "exit_5bps": round(x5, 4),
+                     "net_pnl_5bps": round(n5, 2), "R_5bps": round(n5 / risk, 2) if risk else None})
     out = pd.concat([led, pd.DataFrame(rows)], ignore_index=True)
     out.to_csv(led_path, index=False)
     print(f"WROTE {len(rows)} ledger rows for {day}; backup {bak.name}")
@@ -236,6 +260,12 @@ def main():
     ap.add_argument("--extra", help="extra symbols (no .NS) appended to universe_extra.txt for this run")
     ap.add_argument("--filled-yesterday", help="override the auto list (symbols without .NS)")
     ap.add_argument("--news-windows", default=str(HERE / "news_windows.json"))
+    ap.add_argument("--strategy", choices=["full", "a_short"],
+                    help="a_short = fixed test (Setup A shorts only); full = old rulebook. Default: a_short for dates >= "
+                         + FIXED_TEST_START + ", else full")
+    ap.add_argument("--signals-csv", help="shadow-log file to append to (default research/all_signals.csv)")
+    ap.add_argument("--write-shadow", action="store_true", help="append the day's shadow rows even without --write-ledger (replay from --raw)")
+    ap.add_argument("--no-shadow-log", action="store_true", help="with --write-ledger: do not append the day's shadow rows")
     ap.add_argument("--no-flatten", action="store_true")
     ap.add_argument("--write-ledger", action="store_true")
     ap.add_argument("--no-save", action="store_true", help="do not write raw/result pickles")
@@ -246,6 +276,7 @@ def main():
     if a.ledger_dir:
         ROOT = Path(a.ledger_dir)
     day = date.fromisoformat(a.date)
+    strategy = a.strategy or ("a_short" if day >= date.fromisoformat(FIXED_TEST_START) else "full")
     engine.DAY = day
     now = pd.Timestamp.now(tz=TZ)
     cut = now.floor("5min") if a.mode == "live" else pd.Timestamp(datetime.combine(day, time(15, 16)), tz=TZ)
@@ -290,6 +321,7 @@ def main():
     if a.filled_yesterday is not None:
         filled_y = {f"{s}.NS" for s in a.filled_yesterday.split()}
     news = load_news_windows(a.news_windows, day)
+    print("STRATEGY", strategy, "(a_short = Setup A shorts only; every other signal goes to the shadow log)" if strategy == "a_short" else "(all setups, both sides)")
     print("run", now, "mode", a.mode, "day", day, "cut", cut, "start equity", eq0)
     print("NSEI last", tn.index[-1], float(tn.iloc[-1].Close), "| NB last", nb.index[-1], float(nb.iloc[-1].Close), "NB vwap", round(float(nbv.iloc[-1]), 3))
     print("filled previous ledger day", fy_date, sorted(filled_y), "| news windows today", [(f"{x:%H:%M}", f"{y:%H:%M}", n) for x, y, n in news])
@@ -312,12 +344,21 @@ def main():
             out[s] = f"SKIP filled previous day, RV={rv['rv']:.2f}x<5"
             continue
         sa, sb = engine.setup_a_signal(s, td, tn), engine.setup_b_signal(s, td, tn)
+        shadow_only = []
+        if strategy == "a_short":  # fixed test: only Setup A shorts are traded; the rest is shadow-logged at close
+            if sa and sa["side"] != "short":
+                shadow_only.append(f"A {sa['side']} {sa['time']:%H:%M}")
+                sa = None
+            if sb:
+                shadow_only.append(f"B {sb['side']} {sb['time']:%H:%M}")
+                sb = None
         if sa:
             A.append(sa)
         if sb:
             B.append(sb)
         if not sa and not sb:
-            out[s] = f"passed RV={rv['rv']:.2f}x, no trigger"
+            out[s] = f"passed RV={rv['rv']:.2f}x, no trigger" if not shadow_only else \
+                f"passed RV={rv['rv']:.2f}x, SHADOW ONLY (not main strategy): " + ", ".join(shadow_only)
     sigs = [("A", x["time"], x) for x in A] + [("B", x["time"], x) for x in B]
     sigs.sort(key=lambda z: (z[1], z[0]))
     for k, t, x in sigs:
@@ -346,12 +387,17 @@ def main():
     for s in [s for r, s in top]:
         print("OUT", s, out.get(s))
     if not a.no_save and not a.raw:
-        pickle.dump({"trades": trades, "out": out, "rel": rel},
+        pickle.dump({"trades": trades, "out": out, "rel": rel, "strategy": strategy},
                     open(HERE / (f"replay_results_{day}.pkl" if a.mode == "close" else f"live_results_{day}-{now:%H%M}.pkl"), "wb"))
     if a.write_ledger:
         if a.mode != "close" or (a.raw and not a.ledger_dir):
             raise SystemExit("--write-ledger only with `close` on freshly fetched bars (or with --ledger-dir for a test)")
-        write_ledger(day, trades, rel, frames, eq0)
+        write_ledger(day, trades, rel, frames, eq0, strategy)
+        import test_stats
+        print("\n" + test_stats.format_bar(test_stats.bar_status()) + "\n\n" + test_stats.format_test())
+    if a.mode == "close" and ((a.write_ledger and not a.no_shadow_log) or a.write_shadow):
+        import shadow_log  # lazy: shadow_log imports all_signals, which imports this module
+        shadow_log.append_day(day, raw, trades, out, filled_y, strategy, rel, csv_path=a.signals_csv, ledger_root=ROOT)
 
 
 if __name__ == "__main__":

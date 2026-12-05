@@ -451,6 +451,117 @@ const P3_DAILY = Object.entries(
   return { label, value, display: signedRupees(value) };
 });
 
+/* ===================== FIXED TEST: Setup A shorts only (from 7 Dec 2026) =====================
+ * Close-out routine: run `python3 /home/box/paper-trader/research/test_stats.py --canvas`, append the printed
+ * rows to TEST_TRADES (ledger order, nothing else changes) and set TEST_AS_OF. Everything in the fixed-test
+ * section below (bar progress, tables, curves) is computed from these constants.
+ * TEST_BACKTEST is frozen (Setup A short first signals before 7 Dec, uncapped, from research/all_signals.csv). */
+type TestTrade = {
+  date: string; time: string; stock: string; qty: number; entry: number; exit: number; reason: string;
+  pnl0: number; r0: number; pnl5: number; r5: number; mfe: number | null; mae: number | null;
+};
+const TEST_START_EQUITY = 297005.48; // ledger equity after the 4 Dec close
+const TEST_AS_OF = "setup done 5 Dec 2026; first test day is Mon 7 Dec";
+const TEST_TRADES: TestTrade[] = [
+  // ---- close-out appends one row per filled test trade below this line ----
+];
+/** [day, R at 0 bps, R at 5 bps], oldest first. */
+const TEST_BACKTEST: [string, number, number][] = [
+  ["4 Nov", -0.116, -0.184],
+  ["5 Nov", -1.121, -1.268],
+  ["5 Nov", -0.72, -0.844],
+  ["5 Nov", -0.325, -0.371],
+  ["5 Nov", 0.974, 0.826],
+  ["5 Nov", 1.118, 1.094],
+  ["9 Nov", 0.395, 0.346],
+  ["11 Nov", -0.749, -0.828],
+  ["12 Nov", 1.815, 1.592],
+  ["12 Nov", 0.394, 0.322],
+  ["16 Nov", -0.364, -0.435],
+  ["16 Nov", -0.289, -0.347],
+  ["16 Nov", -0.081, -0.126],
+  ["16 Nov", -0.082, -0.107],
+  ["18 Nov", 1.919, 1.833],
+  ["23 Nov", 1.932, 1.876],
+  ["23 Nov", 1.941, 1.917],
+  ["23 Nov", 0.888, 0.812],
+  ["25 Nov", 0.735, 0.652],
+  ["27 Nov", -1.074, -1.149],
+  ["27 Nov", -0.121, -0.168],
+  ["27 Nov", 1.232, 1.09],
+  ["27 Nov", 1.106, 1.006],
+  ["30 Nov", -0.182, -0.236],
+  ["30 Nov", 0.255, 0.21],
+  ["1 Dec", -0.333, -0.43],
+  ["1 Dec", -0.185, -0.228],
+  ["1 Dec", -0.229, -0.282],
+  ["1 Dec", -0.222, -0.304],
+  ["1 Dec", 0.246, 0.098],
+  ["1 Dec", -0.531, -0.637],
+  ["2 Dec", -0.689, -0.753],
+  ["2 Dec", -0.922, -0.961],
+  ["2 Dec", 1.462, 1.33],
+  ["2 Dec", 0.318, 0.257],
+  ["2 Dec", 0.298, 0.22],
+  ["3 Dec", -0.77, -0.846],
+  ["4 Dec", -0.016, -0.17],
+];
+type TestRow = { day: string; r0: number; r5: number };
+const TEST_SEQ: TestRow[] = [
+  ...TEST_BACKTEST.map(([day, r0, r5]) => ({ day, r0, r5 })),
+  ...TEST_TRADES.map((t) => ({ day: t.date, r0: t.r0, r5: t.r5 })),
+];
+const BAR_MIN_TRADES = 100;
+const BAR_MIN_AVG_R = 0.1;
+const BAR_MAX_DD_R = 8;
+const BAR_DROP_DAYS = 2;
+function barEval(rows: TestRow[], key: "r0" | "r5") {
+  const vals = rows.map((x) => x[key]);
+  const total = vals.reduce((s, v) => s + v, 0);
+  const byDay: Record<string, number> = {};
+  rows.forEach((x) => {
+    byDay[x.day] = (byDay[x.day] ?? 0) + x[key];
+  });
+  const days = Object.entries(byDay).sort((a, b) => b[1] - a[1]);
+  const best = days.slice(0, BAR_DROP_DAYS);
+  const exBest = days.length > BAR_DROP_DAYS ? total - best.reduce((s, d) => s + d[1], 0) : null;
+  let cum = 0;
+  let peak = 0;
+  let dd = 0;
+  vals.forEach((v) => {
+    cum += v;
+    peak = Math.max(peak, cum);
+    dd = Math.max(dd, peak - cum);
+  });
+  return { n: vals.length, total, avg: vals.length ? total / vals.length : 0, best, exBest, dd, wins: vals.filter((v) => v > 0).length };
+}
+const BAR5 = barEval(TEST_SEQ, "r5");
+const BAR0 = barEval(TEST_SEQ, "r0");
+const BAR_OK = [
+  BAR5.n >= BAR_MIN_TRADES,
+  BAR5.avg >= BAR_MIN_AVG_R,
+  BAR5.exBest !== null && BAR5.exBest > 0,
+  BAR5.dd <= BAR_MAX_DD_R,
+];
+const BAR_MET = BAR_OK.every((x) => x);
+function cumSum(xs: number[]): number[] {
+  let s = 0;
+  return xs.map((x) => {
+    s += x;
+    return Math.round(s * 100) / 100;
+  });
+}
+const T_CUM_R0 = cumSum(TEST_TRADES.map((t) => t.r0));
+const T_CUM_R5 = cumSum(TEST_TRADES.map((t) => t.r5));
+const T_EQ0 = cumSum(TEST_TRADES.map((t) => t.pnl0)).map((v) => Math.round((TEST_START_EQUITY + v) * 100) / 100);
+const T_EQ5 = cumSum(TEST_TRADES.map((t) => t.pnl5)).map((v) => Math.round((TEST_START_EQUITY + v) * 100) / 100);
+const T_NET0 = TEST_TRADES.reduce((s, t) => s + t.pnl0, 0);
+const T_NET5 = TEST_TRADES.reduce((s, t) => s + t.pnl5, 0);
+function testLabel(i: number): string {
+  const n = TEST_TRADES.length;
+  return i === 0 || i === n - 1 || i % Math.max(1, Math.ceil(n / 5)) === 0 ? TEST_TRADES[i].date : "";
+}
+
 function rupees(n: number, paise = true): string {
   const sign = n < 0 ? "\u2212" : "";
   const abs = Math.abs(n);
@@ -530,8 +641,159 @@ export default function PaperTradingDashboard() {
     <Page
       title="Paper Trading Dashboard"
       width="wide"
-      summary={`Phase 3 (from \u20B93,00,000 on 30 Nov) is at ${rupees(P3_EQUITY)} after 5 days: ${P3_TRADES.length} trades, ${P3_WINS.length} wins, ${signedRupees(P3_NET)} net (\u22121.00%). Phase 2 stays frozen at \u20B91,01,995.34 (28 trades, +2.00%). Phase 3 in R: ${signedR(rStats(P3_R).total)} (average ${signedR(rStats(P3_R).avg)} a trade). Combined readiness: ${COMBINED_FILLS} of 60 fills. Data as of ${DATA_AS_OF}; paper trades only.`}
+      summary={`Fixed test from 7 Dec (Setup A shorts only): ${BAR5.n} of ${BAR_MIN_TRADES} trades toward the new real-money bar, average ${signedR(BAR5.avg)} a trade after 5 bps (needs +${BAR_MIN_AVG_R.toFixed(2)}R); answer stays keep paper trading until all four conditions hold. Earlier phases below are frozen. Phase 3 (from \u20B93,00,000 on 30 Nov) is at ${rupees(P3_EQUITY)} after 5 days: ${P3_TRADES.length} trades, ${P3_WINS.length} wins, ${signedRupees(P3_NET)} net (\u22121.00%). Phase 2 stays frozen at \u20B91,01,995.34 (28 trades, +2.00%). Phase 3 in R: ${signedR(rStats(P3_R).total)} (average ${signedR(rStats(P3_R).avg)} a trade). Combined readiness: ${COMBINED_FILLS} of 60 fills. Data as of ${DATA_AS_OF}; paper trades only.`}
     >
+      <Section
+        heading="Fixed test: Setup A shorts (from 7 Dec)"
+        id="fixedtest"
+        caption={`From Mon 7 Dec 2026 only Setup A shorts are traded, with no rule changes during the test. Every other signal is logged as a shadow, not traded. Every trade is shown at 0 bps and after 5 bps of slippage on each leg. Data as of ${TEST_AS_OF}.`}
+      >
+        <Callout tone={BAR_MET ? "success" : "warning"} lead={BAR_MET ? "All four conditions are met" : "Keep paper trading"}>
+          {BAR_MET
+            ? "The new real-money bar is met on paper. Going live is Ashish's decision, with the reviewer's check first."
+            : "The answer stays \"keep paper trading\", including on 31 Dec, until all four conditions below hold at the same time."}
+        </Callout>
+        <Metrics
+          metrics={[
+            {
+              value: `${BAR5.n} of ${BAR_MIN_TRADES}`,
+              label: "Setup A short trades toward the bar",
+              detail: `${TEST_BACKTEST.length} backtest + ${TEST_TRADES.length} paper`,
+            },
+            {
+              value: signedR(BAR5.avg),
+              label: "Average R per trade, after 5 bps",
+              detail: `Needs +${BAR_MIN_AVG_R.toFixed(2)}R. Before slippage: ${signedR(BAR0.avg)}`,
+              tone: BAR5.avg >= BAR_MIN_AVG_R ? "success" : "danger",
+            },
+            {
+              value: BAR5.exBest === null ? "\u2014" : signedR(BAR5.exBest),
+              label: "Total R without the best 2 days",
+              detail: `Total with all days ${signedR(BAR5.total)} after 5 bps; must stay above zero`,
+              tone: BAR5.exBest === null ? undefined : pnlTone(BAR5.exBest),
+            },
+            {
+              value: `${BAR5.dd.toFixed(2)}R`,
+              label: "Largest drawdown, after 5 bps",
+              detail: `Must be ${BAR_MAX_DD_R}R or less. Before slippage: ${BAR0.dd.toFixed(2)}R`,
+              tone: BAR5.dd <= BAR_MAX_DD_R ? undefined : "danger",
+            },
+            {
+              value: String(TEST_TRADES.length),
+              label: "Paper test trades since 7 Dec",
+              detail: `${TEST_TRADES.filter((t) => t.r5 > 0).length} won after 5 bps, ${TEST_TRADES.filter((t) => t.r0 > 0).length} before`,
+            },
+            {
+              value: signedR(T_CUM_R0.length ? T_CUM_R0[T_CUM_R0.length - 1] : 0),
+              label: "Test R so far, 0 bps",
+              detail: `${signedRupees(T_NET0)} net of charges`,
+              tone: pnlTone(T_NET0),
+            },
+            {
+              value: signedR(T_CUM_R5.length ? T_CUM_R5[T_CUM_R5.length - 1] : 0),
+              label: "Test R so far, after 5 bps",
+              detail: `${signedRupees(T_NET5)} net of charges`,
+              tone: pnlTone(T_NET5),
+            },
+          ]}
+        />
+        <UsageBar
+          total={BAR_MIN_TRADES}
+          topLeftLabel="Setup A short trades toward the 100-trade minimum"
+          topRightLabel={`${BAR5.n} of ${BAR_MIN_TRADES}`}
+          segments={[
+            { id: "backtest", value: TEST_BACKTEST.length, color: "blue" },
+            { id: "paper", value: TEST_TRADES.length, color: "green" },
+          ]}
+        />
+        <Text>Blue is the backtest (uncapped Setup A short signals on real 1-minute prices, 4 Nov to 4 Dec). Green is the paper test from 7 Dec.</Text>
+        <Checklist
+          items={[
+            {
+              text: `At least ${BAR_MIN_TRADES} Setup A short trades (backtest plus paper)`,
+              done: BAR_OK[0],
+              meta: `${BAR5.n} of ${BAR_MIN_TRADES}`,
+            },
+            {
+              text: `Average at least +${BAR_MIN_AVG_R.toFixed(2)}R per trade after 5 bps`,
+              done: BAR_OK[1],
+              meta: `${signedR(BAR5.avg)} after 5 bps; ${signedR(BAR0.avg)} before`,
+            },
+            {
+              text: "Still positive without the best 2 days",
+              done: BAR_OK[2],
+              meta: `Best days: ${BAR5.best.map((d) => `${d[0]} ${signedR(d[1])}`).join(", ")}. Without them: ${BAR5.exBest === null ? "not enough days" : signedR(BAR5.exBest)} after 5 bps (before slippage ${BAR0.exBest === null ? "not enough days" : signedR(BAR0.exBest)})`,
+            },
+            {
+              text: `Largest drawdown no more than ${BAR_MAX_DD_R}R`,
+              done: BAR_OK[3],
+              meta: `${BAR5.dd.toFixed(2)}R after 5 bps; ${BAR0.dd.toFixed(2)}R before`,
+            },
+          ]}
+        />
+        {TEST_TRADES.length > 0 ? (
+          <Grid columns={2}>
+            <LineChart
+              ceiling={Math.ceil(Math.max(1, ...T_CUM_R0, ...T_CUM_R5))}
+              floor={Math.floor(Math.min(-1, ...T_CUM_R0, ...T_CUM_R5))}
+              format={(v) => signedR(v)}
+              points={[{ label: "Start", value: 0 }, ...T_CUM_R0.map((v, i) => ({ label: testLabel(i), value: v }))]}
+              secondary={{ label: "After 5 bps", values: [0, ...T_CUM_R5] }}
+              labels={["Test R, 0 bps", "Test R, after 5 bps"]}
+            />
+            <LineChart
+              ceiling={Math.ceil(Math.max(TEST_START_EQUITY, ...T_EQ0, ...T_EQ5) / 500) * 500}
+              floor={Math.floor(Math.min(TEST_START_EQUITY, ...T_EQ0, ...T_EQ5) / 500) * 500}
+              format={(v) => rupees(v, false)}
+              points={[{ label: "Start", value: TEST_START_EQUITY }, ...T_EQ0.map((v, i) => ({ label: testLabel(i), value: v }))]}
+              secondary={{ label: "After 5 bps", values: [TEST_START_EQUITY, ...T_EQ5] }}
+              labels={["Test equity, 0 bps", "Test equity, after 5 bps"]}
+            />
+          </Grid>
+        ) : null}
+        {TEST_TRADES.length > 0 ? (
+          <Table
+            columns={["Date", "Time", "Stock", "Shares", "Entry", "Exit", "How it ended", "Net P&L, 0 bps", "R, 0 bps", "Net P&L, 5 bps", "R, 5 bps", "Best move", "Worst move"]}
+            align={["start", "start", "start", "end", "end", "end", "start", "end", "end", "end", "end", "end", "end"]}
+            rows={[...TEST_TRADES].reverse().map((t) => [
+              t.date,
+              t.time,
+              t.stock,
+              String(t.qty),
+              rupees(t.entry),
+              rupees(t.exit),
+              t.reason,
+              { text: signedRupees(t.pnl0), tone: pnlTone(t.pnl0) },
+              { text: signedR(t.r0), tone: pnlTone(t.r0) },
+              { text: signedRupees(t.pnl5), tone: pnlTone(t.pnl5) },
+              { text: signedR(t.r5), tone: pnlTone(t.r5) },
+              rOrBlank(t.mfe),
+              rOrBlank(t.mae),
+            ])}
+          />
+        ) : null}
+        <Properties
+          items={[
+            {
+              label: "What is traded",
+              value: "Setup A shorts only, exactly as the rules did them before 7 Dec: breakout below the 9:15\u20139:45 range between 9:50 and 11:30, Nifty below its average price, a stock at least twice as busy as usual. No range-width filter, no time cut. Risk \u20B91,000 a trade, position up to \u20B91,00,000, at most 3 open and 4 a day, daily stop at \u2212\u20B92,000 counting open trades.",
+            },
+            {
+              label: "What is only logged",
+              value: "Setup A buys and every Setup B signal go into the shadow log (taken = false) every day, so the full picture keeps building without trading it.",
+            },
+            {
+              label: "Two ways of booking",
+              value: "Every trade is recorded at real prices (0 bps) and again with 5 bps of slippage on each of the two fills, the way a real order would likely fill. The bar uses the 5 bps numbers.",
+            },
+            {
+              label: "No changes during the test",
+              value: "Ideas go into proposals in the repo and are reviewed weekly. Only items the reviewer marks ACCEPT are applied, on Monday mornings.",
+            },
+          ]}
+        />
+      </Section>
+
       <Section heading="Where things stand" id="stand" caption={`Live: the \u20B93,00,000 December pool (Phase 3). Data as of ${DATA_AS_OF}.`}>
         <Metrics
           metrics={[
@@ -549,7 +811,7 @@ export default function PaperTradingDashboard() {
             },
             {
               value: `${COMBINED_FILLS} of 60`,
-              label: "Trades toward real-money check",
+              label: "Old 60-trade check (replaced 5 Dec)",
               detail: "November and December together",
             },
             {
@@ -1003,7 +1265,7 @@ export default function PaperTradingDashboard() {
       </Section>
 
       <Section
-        heading="Ready for real money?"
+        heading="Old readiness bar (replaced 5 Dec 2026)"
         id="readiness"
         caption="The bar we set before trading real money, reviewed at the end of December for a 1 Jan 2027 start: 60 filled trades across Phase 2 and Phase 3, losses stayed inside their stops, a net profit after costs, and still a profit after taking out the single best day. The checklist is recorded status as of 4 Dec 2026 close; these items cannot be ticked on the page."
       >
@@ -1044,6 +1306,11 @@ export default function PaperTradingDashboard() {
       <Section heading="Rules in force" id="rules">
         <Properties
           items={[
+            {
+              label: "Fixed test from 7 Dec",
+              value:
+                "Only Setup A shorts are traded; Setup A buys and every Setup B signal are logged, not traded. The setup rules listed below stay as written. No rule changes during the test. Real-money bar: 100 Setup A short trades, average +0.10R or better after 5 bps, still positive without the best 2 days, drawdown 8R or less.",
+            },
             {
               label: "Hours",
               value:

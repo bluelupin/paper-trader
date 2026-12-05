@@ -1,0 +1,16 @@
+STRATEGY a_short (a_short = Setup A shorts only; every other signal goes to the shadow log)
+run 2026-12-05 19:52:32.839434+05:30 mode close day 2026-12-04 cut 2026-12-04 15:16:00+05:30 start equity 297947.03
+NSEI last 2026-12-04 15:15:00+05:30 25741.5 | NB last 2026-12-04 15:15:00+05:30 294.1099853515625 NB vwap 293.31
+filled previous ledger day 2026-12-03 ['BEL.NS', 'CIPLA.NS', 'TRENT.NS'] | news windows today []
+SIG A DRREDDY.NS short 2026-12-04 10:00:00+05:30 1388.3 1397.35 72
+worst intraday day P&L (realised + open mark-to-market): -212.26
+TRADE DRREDDY.NS short A 72 1388.3 1397.35 1370.2 exit/last 1387.3 13:35 SetupA:VWAP_CROSS 72.0 82.67 -10.67 2.07 R=-0.02 MFE_R=1.18 MAE_R=-0.33
+last bar 2026-12-04 15:15:00+05:30
+nifty dir now long 2026-12-04 15:15:00+05:30
+passed all [('HINDUNILVR.NS', 5.43), ('HCLTECH.NS', 3.04), ('KAYNES.NS', 2.86), ('TECHM.NS', 2.29), ('DRREDDY.NS', 2.07)]
+missing []
+OUT HINDUNILVR.NS passed RV=5.43x, SHADOW ONLY (not main strategy): A long 11:20
+OUT HCLTECH.NS passed RV=3.04x, SHADOW ONLY (not main strategy): A long 10:20, B long 10:10
+OUT KAYNES.NS passed RV=2.86x, no trigger
+OUT TECHM.NS passed RV=2.29x, SHADOW ONLY (not main strategy): A long 10:20, B long 10:10
+OUT DRREDDY.NS TRADED SetupA

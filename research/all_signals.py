@@ -114,28 +114,89 @@ def ledger_fills():
     return led
 
 
+def signals_for_day(D, nb_raw, ns_raw, items, filled_y):
+    """Every Setup A / Setup B signal for one day, ignoring all caps (frozen engine functions).
+
+    items[sym] = dict(day=<that day's 1m bars (<=15:15)>, hist=<all bars up to D for the relative-volume baseline>,
+                      n=<bar count>, file=<label of the bar source>, source=<universe source label>)
+    nb_raw / ns_raw = NIFTYBEES.NS / ^NSEI frames containing day D.
+    Returns the list of row dicts (the ledger-match columns are left blank).  Used by main() below (history) and by
+    session.py close (daily shadow log), so both come from the same code.
+    """
+    rows = []
+    engine.DAY = D
+    nb, tn = engine.prep_day(nb_raw, D), engine.prep_day(ns_raw, D)
+    nbv = engine.vwap_series(nb)
+
+    def nifty_dir(last1, nb=nb, nbv=nbv):  # identical to session.py's definition
+        x = nb[nb.index <= last1]
+        if x.empty:
+            return None
+        c, v = float(x.iloc[-1]["Close"]), float(nbv.loc[x.index[-1]])
+        return "long" if c > v else "short" if c < v else None
+
+    engine.nifty_dir = nifty_dir
+    for s in sorted(items):
+        it = items[s]
+        td = engine.prep_day(it["day"], D)
+        if td.empty:
+            continue
+        df = it["hist"]
+        rv = engine.relative_volume(df, D)
+        if not rv["passed"]:
+            continue
+        blocked = (s in filled_y) and rv["rv"] < 5
+        sigs = []
+        sa = engine.setup_a_signal(s, td, tn)
+        if sa:
+            sigs.append((sa, 1))
+        sb = engine.setup_b_signal(s, td, tn)
+        seq = 1
+        while sb:
+            sigs.append((sb, seq))
+            ex = engine.simulate_exit(sb, td)
+            seq += 1
+            sb = engine.setup_b_signal(s, td, tn, not_before=pd.Timestamp(ex["exit_time"]) + pd.Timedelta(minutes=1))
+        has = {x["setup"] for x, q in sigs}
+        hi, lo, mid = engine.opening_range(td)
+        for x, q in sigs:
+            ex = engine.simulate_exit(x, td)
+            qty, side = x["qty"], x["side"]
+            risk = rmetrics.planned_risk(qty, x["entry"], x["stop"])
+            n0, g0, c0 = net_pnl(side, qty, x["entry"], ex["exit"])
+            n5, g5, c5 = net_pnl(side, qty, x["entry"], ex["exit"], SLIP)
+            xt = pd.Timestamp(ex["exit_time"])
+            kind = rmetrics.reason_kind(ex["exit_reason"])
+            m = rmetrics.excursions(side, x["entry"], x["stop"], x["target"], td, x["time"], xt, kind, ex["exit"])
+            last1 = engine.last_bar_in_bucket(td, x["label"])
+            still_open = kind == "SQUARE_OFF" and td.index[-1].time() < time(15, 15)
+            rows.append(dict(
+                date=D.isoformat(), phase=3 if D >= PHASE3_START else 2, symbol=s[:-3], setup=x["setup"], side=side,
+                signal_seq=q, signal_time=x["time"].strftime("%H:%M"), entry=round(x["entry"], 2), stop=round(x["stop"], 2),
+                target=round(x["target"], 2), exit_price=round(ex["exit"], 2), exit_time=xt.strftime("%H:%M"),
+                exit_reason=ex["exit_reason"].split(":", 1)[1], qty=qty, planned_risk_rs=round(risk, 2),
+                gross_pnl_0bps=round(g0, 2), costs_0bps=round(c0, 2), net_pnl_0bps=round(n0, 2),
+                net_pnl_5bps=round(n5, 2),
+                R_net_0bps=round(n0 / risk, 3), R_net_5bps=round(n5 / risk, 3),
+                MFE_R=m["MFE_R"] if m else None, MAE_R=m["MAE_R"] if m else None,
+                or_width_pct=round((hi - lo) / mid * 100, 3), rel_volume=round(rv["rv"], 2),
+                nifty_side=nifty_dir(last1), stop_kind=x["stop_kind"], rel_baseline_sessions=rv["n_baseline"],
+                prev_day_rule_blocked=bool(blocked), also_other_setup_same_day=len(has) > 1,
+                universe_source=it["source"], bar_file=it["file"], day_open_at_end=bool(still_open),
+                taken_in_ledger="", ledger_csv_row="", ledger_match=""))
+    return rows
+
+
 def main():
     best, extras_by_day = build_store()
     days = sorted({d for (s, d) in best if s == "NIFTYBEES.NS" and START <= d <= END})
     led = ledger_fills()
     rows, missing, uni_rows = [], [], []
     for D in days:
-        engine.DAY = D
         nbf, nsf = best.get(("NIFTYBEES.NS", D)), best.get(("^NSEI", D))
         if nbf is None or nsf is None:
             missing.append(dict(date=D, symbol="NIFTYBEES.NS/^NSEI", issue="Nifty proxy bars missing - day skipped"))
             continue
-        nb, tn = engine.prep_day(nbf["df"], D), engine.prep_day(nsf["df"], D)
-        nbv = engine.vwap_series(nb)
-
-        def nifty_dir(last1, nb=nb, nbv=nbv):  # identical to session.py's definition
-            x = nb[nb.index <= last1]
-            if x.empty:
-                return None
-            c, v = float(x.iloc[-1]["Close"]), float(nbv.loc[x.index[-1]])
-            return "long" if c > v else "short" if c < v else None
-
-        engine.nifty_dir = nifty_dir
         eq0, filled_y, fy_date = session.ledger_context(D)
         extras = {s for s in extras_by_day.get(D, set())}  # symbols fetched that day (close-out + live pickles)
         n50 = {x + ".NS" for x in session.N50}
@@ -146,65 +207,18 @@ def main():
             toks = set(re.findall(r"\b[A-Z][A-Z&\-]{2,}\b", open(pp).read()))
             plan_named = {t + ".NS" for t in toks if (t + ".NS") in known and (t + ".NS") not in SKIP}
         universe = sorted(n50 | extras | plan_named)
+        items = {}
         for s in universe:
-            src = "+".join(k for k, v in (("N50", s in n50), ("day-pickle", s in extras), ("plan-named", s in plan_named)) if v)
+            srcl = "+".join(k for k, v in (("N50", s in n50), ("day-pickle", s in extras), ("plan-named", s in plan_named)) if v)
             b = best.get((s, D))
-            uni_rows.append(dict(date=D, symbol=s, source=src, bars=b["n"] if b else 0, bar_file=b["file"] if b else ""))
+            uni_rows.append(dict(date=D, symbol=s, source=srcl, bars=b["n"] if b else 0, bar_file=b["file"] if b else ""))
             if b is None:
-                missing.append(dict(date=D, symbol=s, issue=f"no cached bars on this day ({src})"))
-        src_of = {u["symbol"]: u["source"] for u in uni_rows if u["date"] == D}
-        for s in universe:
-            b = best.get((s, D))
-            if b is None:
+                missing.append(dict(date=D, symbol=s, issue=f"no cached bars on this day ({srcl})"))
                 continue
             if b["n"] < MIN_BARS:
                 missing.append(dict(date=D, symbol=s, issue=f"incomplete day: {b['n']} of 361 bars (09:15-15:15)"))
-            td = engine.prep_day(b["df"], D)
-            if td.empty:
-                continue
-            df = merged_frame(best, s, D)
-            rv = engine.relative_volume(df, D)
-            if not rv["passed"]:
-                continue
-            blocked = (s in filled_y) and rv["rv"] < 5
-            sigs = []
-            sa = engine.setup_a_signal(s, td, tn)
-            if sa:
-                sigs.append((sa, 1))
-            sb = engine.setup_b_signal(s, td, tn)
-            seq = 1
-            while sb:
-                sigs.append((sb, seq))
-                ex = engine.simulate_exit(sb, td)
-                seq += 1
-                sb = engine.setup_b_signal(s, td, tn, not_before=pd.Timestamp(ex["exit_time"]) + pd.Timedelta(minutes=1))
-            has = {x["setup"] for x, q in sigs}
-            hi, lo, mid = engine.opening_range(td)
-            for x, q in sigs:
-                ex = engine.simulate_exit(x, td)
-                qty, side = x["qty"], x["side"]
-                risk = rmetrics.planned_risk(qty, x["entry"], x["stop"])
-                n0, g0, c0 = net_pnl(side, qty, x["entry"], ex["exit"])
-                n5, g5, c5 = net_pnl(side, qty, x["entry"], ex["exit"], SLIP)
-                xt = pd.Timestamp(ex["exit_time"])
-                kind = rmetrics.reason_kind(ex["exit_reason"])
-                m = rmetrics.excursions(side, x["entry"], x["stop"], x["target"], td, x["time"], xt, kind, ex["exit"])
-                last1 = engine.last_bar_in_bucket(td, x["label"])
-                still_open = kind == "SQUARE_OFF" and td.index[-1].time() < time(15, 15)
-                rows.append(dict(
-                    date=D.isoformat(), phase=3 if D >= PHASE3_START else 2, symbol=s[:-3], setup=x["setup"], side=side,
-                    signal_seq=q, signal_time=x["time"].strftime("%H:%M"), entry=round(x["entry"], 2), stop=round(x["stop"], 2),
-                    target=round(x["target"], 2), exit_price=round(ex["exit"], 2), exit_time=xt.strftime("%H:%M"),
-                    exit_reason=ex["exit_reason"].split(":", 1)[1], qty=qty, planned_risk_rs=round(risk, 2),
-                    gross_pnl_0bps=round(g0, 2), costs_0bps=round(c0, 2), net_pnl_0bps=round(n0, 2),
-                    net_pnl_5bps=round(n5, 2),
-                    R_net_0bps=round(n0 / risk, 3), R_net_5bps=round(n5 / risk, 3),
-                    MFE_R=m["MFE_R"] if m else None, MAE_R=m["MAE_R"] if m else None,
-                    or_width_pct=round((hi - lo) / mid * 100, 3), rel_volume=round(rv["rv"], 2),
-                    nifty_side=nifty_dir(last1), stop_kind=x["stop_kind"], rel_baseline_sessions=rv["n_baseline"],
-                    prev_day_rule_blocked=bool(blocked), also_other_setup_same_day=len(has) > 1,
-                    universe_source=src_of[s], bar_file=b["file"], day_open_at_end=bool(still_open),
-                    taken_in_ledger="", ledger_csv_row="", ledger_match=""))
+            items[s] = dict(day=b["df"], hist=merged_frame(best, s, D), n=b["n"], file=b["file"], source=srcl)
+        rows += signals_for_day(D, nbf["df"], nsf["df"], items, filled_y)
     df = pd.DataFrame(rows)
     df["taken_in_ledger"] = False
     df["ledger_csv_row"] = pd.Series([None] * len(df), dtype="object")
