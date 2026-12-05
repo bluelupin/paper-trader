@@ -1,0 +1,40 @@
+date,symbol,why
+2026-01-28,MARUTI,SIGNAL but cap (SetupA short @14841.00 10:25)
+2026-02-02,SUNPHARMA,SIGNAL but cap (SetupA short @1601.10 11:10)
+2026-02-03,WIPRO,SIGNAL but cap (SetupA short @246.40 10:10)
+2026-02-03,M&M,SIGNAL but cap (SetupA short @3543.80 10:15)
+2026-02-03,TMPV,SIGNAL but cap (SetupA short @366.60 10:15)
+2026-03-04,SHRIRAMFIN,SIGNAL but cap (SetupA short @995.00 09:55)
+2026-03-04,TITAN,SIGNAL but cap (SetupA short @4115.00 09:55)
+2026-03-04,APOLLOHOSP,SIGNAL but cap (SetupA short @7563.00 10:00)
+2026-03-04,BAJFINANCE,SIGNAL but cap (SetupA short @942.60 10:00)
+2026-03-04,HINDALCO,SIGNAL but cap (SetupA short @919.00 10:00)
+2026-03-04,LT,SIGNAL but cap (SetupA short @3765.30 10:00)
+2026-03-04,TATASTEEL,SIGNAL but cap (SetupA short @199.20 10:00)
+2026-03-04,ULTRACEMCO,SIGNAL but cap (SetupA short @11743.00 10:00)
+2026-03-04,HDFCLIFE,SIGNAL but cap (SetupA short @688.35 11:30)
+2026-03-04,SBILIFE,SIGNAL but cap (SetupA short @1945.20 11:30)
+2026-03-04,TMPV,SIGNAL but cap (SetupA short @354.90 11:30)
+2026-03-04,TRENT,SIGNAL but cap (SetupA short @2494.40 11:30)
+2026-03-04,BEL,SIGNAL but cap (SetupA short @449.40 11:35)
+2026-03-04,MARUTI,SIGNAL but cap (SetupA short @13902.00 11:35)
+2026-03-09,ASIANPAINT,SIGNAL but cap (SetupA short @2165.60 10:50)
+2026-03-13,ULTRACEMCO,SIGNAL but cap (SetupA short @10602.00 09:55)
+2026-03-13,,DAILY STOP 11:34: realised+open P&L -2128.88 <= -2000
+2026-03-13,,  flattened COALINDIA at 459.30
+2026-03-13,,  flattened POWERGRID at 304.85
+2026-03-20,,DAILY STOP 12:54: realised+open P&L -2055.41 <= -2000
+2026-03-20,,  flattened HDFCBANK at 786.45
+2026-03-24,ASIANPAINT,SIGNAL but cap (SetupA short @2158.60 10:50)
+2026-06-02,TATACONSUM,SIGNAL but cap (SetupA short @1125.20 11:10)
+2026-06-02,,EXPOSURE size-down NESTLEIND: qty 72 -> 68 (headroom 94459)
+2026-07-09,HDFCLIFE,SIGNAL but cap (SetupA short @555.20 11:05)
+2026-09-15,NESTLEIND,SIGNAL but cap (SetupA short @1371.20 10:40)
+2026-10-01,EICHERMOT,SIGNAL but cap (SetupA short @6890.00 10:50)
+2026-10-01,JIOFIN,SIGNAL but cap (SetupA short @213.20 10:50)
+2026-10-01,MARUTI,SIGNAL but cap (SetupA short @11682.00 10:50)
+2026-10-28,BHARTIARTL,SIGNAL but cap (SetupA short @1935.00 10:25)
+2026-10-28,MARUTI,SIGNAL but cap (SetupA short @11318.00 10:30)
+2026-12-01,SBILIFE,SIGNAL but cap (SetupA short @1880.90 11:05)
+2026-12-04,DRREDDY,NEWS WINDOW deferred SetupA 10:05 (no later signal)
+2026-12-04,,NEWS WINDOW RBI MPC decision (2-4 Dec 2026) 10:00-10:15: DRREDDY SetupA signal 10:05 deferred; no later signal
