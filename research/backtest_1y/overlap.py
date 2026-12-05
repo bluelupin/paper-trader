@@ -54,23 +54,31 @@ def kite_engine(sym, D, cache={}):  # noqa: B006
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--universe", choices=["n50", "full"], default="n50",
+                    help="n50: compare with trades_uncapped.csv; full: with trades_uncapped_full.csv (Nifty 50 + universe_extra.txt)")
+    a = ap.parse_args()
+    suf = "" if a.universe == "n50" else "_full"
+    have = lambda s: os.path.exists(os.path.join(K.KDIR, s + ".csv"))  # noqa: E731
     al = pd.read_csv(os.path.join(RESEARCH, "all_signals.csv"))
     tb = al[(al.setup == "A") & (al.side == "short") & (al.signal_seq == 1)
             & ~al.prev_day_rule_blocked.astype(str).str.lower().eq("true") & (al.date < "2026-12-07")].copy()
-    ku = pd.read_csv(os.path.join(HERE, "trades_uncapped.csv"))
+    ku = pd.read_csv(os.path.join(HERE, f"trades_uncapped{suf}.csv"))
     ku = ku[(ku.date >= A0) & (ku.date <= A1)].copy()
     rows = []
     mem = K.membership()
     for _, r in tb.iterrows():
         D = pd.Timestamp(r.date).date()
         k = ku[(ku.date == r.date) & (ku.symbol == r.symbol)]
-        rv, sa, ex = kite_engine(r.symbol, D) if r.symbol in K.stock_symbols() else (None, None, None)
+        rv, sa, ex = kite_engine(r.symbol, D) if have(r.symbol) else (None, None, None)
         f = None
         if sa is not None:
             f = r.entry / sa["entry"]
         row = dict(date=r.date, symbol=r.symbol, in_TEST_BACKTEST=True, yahoo_signal=r.signal_time, yahoo_entry=r.entry,
                    yahoo_exit_time=r.exit_time, yahoo_exit_reason=r.exit_reason, yahoo_R0=r.R_net_0bps, yahoo_R5=r.R_net_5bps,
                    yahoo_rv=r.rel_volume, in_nifty50_that_day=r.symbol in K.members_on(D, mem),
+                   in_universe_that_day=r.symbol in K.universe_on(D, a.universe, mem),
                    kite_rv=round(rv["rv"], 2) if rv else None, kite_signal=sa["time"].strftime("%H:%M") if sa else None,
                    kite_side=sa["side"] if sa else None, kite_entry=round(sa["entry"], 2) if sa else None,
                    price_factor_yahoo_over_kite=round(f, 4) if f else None,
@@ -78,16 +86,18 @@ def main():
                    kite_exit_reason=ex["exit_reason"].split(":", 1)[1] if ex else None,
                    in_kite_uncapped=len(k) > 0, kite_prev_day_blocked=bool(k.prev_day_rule_blocked.iloc[0]) if len(k) else None,
                    kite_R0=float(k.R0.iloc[0]) if len(k) else None, kite_R5=float(k.R5.iloc[0]) if len(k) else None)
-        if r.symbol not in K.stock_symbols():
-            why = "symbol not in Kite download (not a Nifty 50 member in the window)"
-        elif not row["in_nifty50_that_day"]:
-            why = "not in Nifty 50 that day (date-correct universe)"
+        if not have(r.symbol):
+            why = ("symbol not in Kite download (not a Nifty 50 member in the window)" if a.universe == "n50" else
+                   "symbol not in Kite download (not in Nifty 50 or universe_extra.txt; it entered the Yahoo run from that day's pickles / plan)")
+        elif not row["in_universe_that_day"]:
+            why = "not in the backtest universe that day" + (" (date-correct Nifty 50)" if a.universe == "n50" else "")
         elif sa is None or sa["side"] != "short":  # opening range (09:15 candle) differences are the usual cause
             why = (f"Kite bars give no Setup A short (RV {row['kite_rv']}; Kite opening range is wider because its 09:15 candle is wider)"
                    if sa is None else "Kite first Setup A signal is long")
         elif row["kite_signal"] != r.signal_time:
             why = "different signal time (Kite 09:15 candle differs: wider range and different volume -> different opening range, stop or VWAP)"
-        elif row["kite_exit_reason"] == r.exit_reason and r.exit_reason.startswith("SQUARE_OFF") and r.exit_time == "15:15":
+        elif (row["kite_exit_reason"] == r.exit_reason and r.exit_reason.startswith("SQUARE_OFF") and r.exit_time == "15:15"
+              and row["kite_exit_time"] == "15:14"):
             why = "same signal and exit reason; square-off price differs (Yahoo had a 15:15 bar; Kite has none because continuous trading in F&O stocks ends at 15:15 since 3 Aug 2026, so the engine uses the 15:14 close)"
         elif row["kite_exit_reason"] == r.exit_reason and r.exit_reason.startswith("TARGET"):
             why = "same signal and exit (target, same R); Kite 1m lows touch the target earlier, so the exit time differs"
@@ -103,16 +113,20 @@ def main():
             why += f"; Kite prices back-adjusted x{f:.4f}"
         row["status"] = why
         rows.append(row)
+    yu = pd.read_csv(os.path.join(RESEARCH, "all_signals_universe.csv"))
+    yuni = set(zip(yu["date"].astype(str), yu["symbol"].str.replace(".NS", "", regex=False)))
     for _, k in ku.iterrows():
         if ((tb.date == k.date) & (tb.symbol == k.symbol)).any():
             continue
         y = al[(al.date == k.date) & (al.symbol == k.symbol) & (al.setup == "A")]
-        if k.symbol not in [s for s in session.N50] and not len(y):
+        if k.symbol not in set(session.N50) | set(K.extra_universe()) and not len(y):
             why = "not in the engine's hard-coded N50 list (Yahoo run never scanned it)"
         elif len(y) and y.prev_day_rule_blocked.astype(str).str.lower().eq("true").any():
             why = "Yahoo run had it but blocked by previous-day rule (ledger fills)"
         elif len(y):
             why = f"Yahoo run had Setup A {y.side.iloc[0]} at {y.signal_time.iloc[0]}"
+        elif (k.date, k.symbol) not in yuni:
+            why = "not in the Yahoo run's universe that day (universe_extra.txt grew over time; the stock was added later)"
         else:
             why = "Yahoo run had no Setup A signal (RV filter or bar differences)"
         if k.prev_day_rule_blocked:
@@ -120,9 +134,9 @@ def main():
         rows.append(dict(date=k.date, symbol=k.symbol, in_TEST_BACKTEST=False, in_kite_uncapped=True, kite_signal=k.signal_time,
                          kite_entry=k.entry, kite_exit_time=k.exit_time, kite_exit_reason=k.exit_reason, kite_rv=k.rel_volume,
                          kite_prev_day_blocked=bool(k.prev_day_rule_blocked), kite_R0=k.R0, kite_R5=k.R5,
-                         in_nifty50_that_day=True, status="EXTRA in Kite: " + why))
+                         group=k.get("group", "N50"), in_nifty50_that_day=k.get("group", "N50") == "N50", status="EXTRA in Kite: " + why))
     df = pd.DataFrame(rows)
-    df.to_csv(os.path.join(HERE, "overlap_check.csv"), index=False)
+    df.to_csv(os.path.join(HERE, f"overlap_check{suf}.csv"), index=False)
     print(df.status.value_counts().to_string())
     t = df[df.in_TEST_BACKTEST]
     print("TEST_BACKTEST R5 sum", round(t.yahoo_R5.sum(), 2), "| same rows in Kite R5 sum", round(t.kite_R5.sum(), 2))

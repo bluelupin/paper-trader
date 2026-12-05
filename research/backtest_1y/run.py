@@ -26,7 +26,8 @@ Bookings: R0 (0 bps), R5 (5 bps adverse slippage per leg, session.pnl_slipped), 
 stop-vs-target decided by 1-minute order).  For PORTFOLIO trades flattened by the daily stop, the realism booking keeps
 the flatten price/time and changes only the entry (next 1m open) and slippage.
 
-Run:  python3 research/backtest_1y/run.py   [--no-news]  -> writes CSVs in research/backtest_1y/
+Run:  python3 research/backtest_1y/run.py   [--no-news] [--universe n50|extra|full]  -> writes CSVs in research/backtest_1y/
+      (--universe extra / full add the suffix _extra / _full to every output file; added 5 Dec 2026 for the full live universe)
 """
 from __future__ import annotations
 
@@ -118,13 +119,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-news", action="store_true", help="portfolio view without news windows (sensitivity)")
     ap.add_argument("--tag", default="")
+    ap.add_argument("--universe", choices=["n50", "extra", "full"], default="n50",
+                    help="n50 = date-correct Nifty 50 (original run); extra = universe_extra.txt names not in that day's Nifty 50; "
+                         "full = date-correct Nifty 50 + universe_extra.txt (the live a_short universe)")
     a = ap.parse_args()
     use_news = not a.no_news
-    tag = a.tag or ("" if use_news else "_nonews")
+    tag = a.tag or (("" if a.universe == "n50" else f"_{a.universe}") + ("" if use_news else "_nonews"))
 
     mem = K.membership()
     nbB, nfB = Bars("NIFTYBEES"), Bars("NIFTY 50")
-    stock_bars = {s: Bars(s) for s in K.stock_symbols()}
+    stock_bars = {s: Bars(s) for s in (K.stock_symbols() if a.universe == "n50" else K.all_symbols())}
     days = nbB.days[10:]
     eq = START_EQUITY
     filled_prev: set[str] = set()
@@ -142,7 +146,8 @@ def main():
             return "long" if c > v else "short" if c < v else None
 
         engine.nifty_dir = nifty_dir
-        members = K.members_on(D, mem)
+        members = K.universe_on(D, a.universe, mem)
+        n50_today = set(K.members_on(D, mem))
         frames, sigs, n_pass, n_long_first = {}, [], 0, 0
         for s in members:
             raw = stock_bars[s].day(D)
@@ -172,7 +177,7 @@ def main():
             kind = rmetrics.reason_kind(ex["exit_reason"])
             m = rmetrics.excursions("short", sa["entry"], sa["stop"], sa["target"], td, sa["time"], pd.Timestamp(ex["exit_time"]), kind, ex["exit"])
             hi, lo, mid = engine.opening_range(td)
-            U.append(dict(date=D.isoformat(), symbol=s, setup="A", side="short", signal_time=sa["time"].strftime("%H:%M"),
+            U.append(dict(date=D.isoformat(), symbol=s, group="N50" if s in n50_today else "extra", setup="A", side="short", signal_time=sa["time"].strftime("%H:%M"),
                           entry=round(sa["entry"], 2), stop=round(sa["stop"], 2), target=round(sa["target"], 2), stop_kind=sa["stop_kind"],
                           qty=qty, planned_risk_rs=round(risk, 2), exit_price=round(ex["exit"], 2),
                           exit_time=pd.Timestamp(ex["exit_time"]).strftime("%H:%M"), exit_reason=ex["exit_reason"].split(":", 1)[1],
@@ -203,7 +208,7 @@ def main():
             kind = rmetrics.reason_kind(tr["exit_reason"])
             m = rmetrics.excursions("short", tr["entry"], tr["stop"], tr["target"], frames[s], tr["x_time"], pd.Timestamp(tr["exit_time"]), kind, tr["exit"])
             day_net += n0
-            P.append(dict(date=D.isoformat(), symbol=s, setup="A", side="short", signal_time=tr["time"].strftime("%H:%M"),
+            P.append(dict(date=D.isoformat(), symbol=s, group="N50" if s in n50_today else "extra", setup="A", side="short", signal_time=tr["time"].strftime("%H:%M"),
                           entry=round(tr["entry"], 2), stop=round(tr["stop"], 2), target=round(tr["target"], 2), qty=tr["qty"],
                           sized_down_from=tr["sized_from"], planned_risk_rs=round(risk, 2), exit_price=round(tr["exit"], 2),
                           exit_time=pd.Timestamp(tr["exit_time"]).strftime("%H:%M"), exit_reason=tr["exit_reason"].split(":", 1)[1],
@@ -226,6 +231,8 @@ def main():
     pd.DataFrame(U).to_csv(os.path.join(HERE, f"trades_uncapped{tag}.csv"), index=False)
     pd.DataFrame(P).to_csv(os.path.join(HERE, f"trades_portfolio{tag}.csv"), index=False)
     pd.DataFrame(SK).to_csv(os.path.join(HERE, f"portfolio_not_taken{tag}.csv"), index=False)
+    if not a.no_news:
+        pd.DataFrame(MISS).to_csv(os.path.join(HERE, f"missing_bars{tag}.csv"), index=False)
     if not tag:
         pd.DataFrame(MISS).to_csv(os.path.join(HERE, "missing_bars.csv"), index=False)
     pd.DataFrame(DAYS).to_csv(os.path.join(HERE, f"days{tag}.csv"), index=False)

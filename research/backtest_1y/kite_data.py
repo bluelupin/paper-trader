@@ -48,3 +48,30 @@ def members_on(d, m=None) -> list[str]:
 
 def stock_symbols() -> list[str]:
     return sorted(membership()["symbol"].unique().tolist())
+
+
+# ---------------------------------------------------------------- full live universe (session.py --strategy a_short)
+ALIAS = {"HPCL": "HINDPETRO"}  # universe_extra.txt lists both; Kite / NSE symbol is HINDPETRO (ledger maps HPCL -> HINDPETRO)
+EXTRA_FILE = os.path.join(os.path.dirname(HERE), "universe_extra.txt")
+
+
+def extra_universe() -> list[str]:
+    """research/universe_extra.txt as session.universe() reads it (whitespace-split), aliases applied, de-duplicated."""
+    names = open(EXTRA_FILE).read().split()
+    return list(dict.fromkeys(ALIAS.get(x, x) for x in names))
+
+
+def universe_on(d, kind: str, m=None) -> list[str]:
+    """kind: 'n50' = date-correct Nifty 50; 'extra' = universe_extra names NOT in that day's Nifty 50;
+    'full' = date-correct Nifty 50 + universe_extra (what session.py a_short scans, with the date-correct N50)."""
+    n50 = set(members_on(d, m))
+    ex = set(extra_universe())
+    if kind == "n50":
+        return sorted(n50)
+    if kind == "extra":
+        return sorted(ex - n50)
+    return sorted(n50 | ex)
+
+
+def all_symbols() -> list[str]:
+    return sorted(set(stock_symbols()) | set(extra_universe()))

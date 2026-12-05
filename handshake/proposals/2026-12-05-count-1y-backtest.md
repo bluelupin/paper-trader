@@ -1,13 +1,30 @@
 # Proposal: decide whether and how the one-year Kite backtest counts toward the real-money bar
 
 Date: 2026-12-05
-Status: PROPOSED   <!-- PROPOSED -> reviewed in handshake/reviews/<file> -> ACCEPTED / REJECTED -->
+Status: ACCEPTED D (handshake/reviews/2026-12-05.md); full-universe numbers added afterwards for the record, no new decision requested   <!-- PROPOSED -> reviewed in handshake/reviews/<file> -> ACCEPTED / REJECTED -->
 Proposed by: Paper Trader
+
+## Addendum 5 Dec 2026 (evening, after review ac2a034): full live universe added
+Ashish downloaded the 32 extra-universe stocks, so the backtest now covers the **full fixed-test universe**: the date-correct Nifty 50 plus `research/universe_extra.txt`, with the same frozen engine and no rule changes. Details are in `research/backtest_1y/REPORT.md`, under "Update 5 Dec 2026 (evening)".
+
+| Group (5 bps per leg) | Uncapped: n / total R / avg R | Portfolio: n / total R / avg R / ₹ | 1st half / 2nd half (uncapped) | Max DD (uncapped) | Without best 2 days (uncapped) |
+|---|---|---|---|---|---|
+| (a) Nifty 50 only | 254 / −32.87 / −0.129 | 222 / −25.96 / −0.117 / −₹22,221 | −21.80 / −11.07 | 36.35R | −39.53 |
+| (b) Extra stocks only | 167 / −15.41 / −0.092 | 155 / −11.67 / −0.075 / −₹11,025 | −15.87 / +0.47 | 25.61R | −22.90 |
+| (c) **Full universe** | **421 / −48.28 / −0.115** | **332 / −34.92 / −0.105 / −₹31,401** | **−37.68 / −10.60** | **59.02R** | **−58.92** |
+
+At 0 bps, the full universe is −10.70R uncapped and −4.63R as a portfolio. With realism at 5 bps it is −49.99R and −36.62R. **The bar is not met for any group in either view.**
+
+**Selection bias:** `universe_extra.txt` was assembled in Nov–Dec 2026, partly from names that had just moved, so a full-year test of it has look-ahead. Its numbers look best exactly in the recent weeks: Q4 2026 is +5.64R over 31 extra-stock signals, while the first half is −15.87R over 90. Treat the extra-stock result as an upper bound. Even so, it doesn't reach +0.10R per trade in either half.
+
+**Overlap:** the 19 non-Nifty TEST_BACKTEST rows made +5.70R at 5 bps on Yahoo. The 11 that Kite can price make +2.97R (Yahoo +2.25R for the same 11). 5 names (DABUR, PIIND, NATCOPHARM, POLYCAB, PRESTIGE) were never in `universe_extra.txt`, and 3 have no Kite signal because of the wider 09:15 candle. On Kite, the full universe's 19 extra-stock headline rows in 4 Nov–4 Dec make +1.72R: positive recently, but not across the year.
+
+**Bearing on the decision:** this supports the accepted decision D. The full fixed-test universe, which is what the test actually trades, also fails the bar on the backtest alone: 421 uncapped signals at −0.115R, negative without the best 2 days, and a 59R drawdown. It also confirms the reviewer's reading that the +0.13R start came from hindsight-picked non-Nifty names: the extra stocks lose over the full year and only make money in the weeks they were picked from. Nothing here is merged into `TEST_BACKTEST`.
 
 ## The change
 No rule changes. This asks the reviewer to decide how `research/backtest_1y/` should be treated by the real-money bar (`test_stats.py`). The bar's backtest input today is the frozen 38-row `TEST_BACKTEST` (4 Nov–4 Dec 2026, Yahoo bars). The options are:
 
-- **A. Replace** `TEST_BACKTEST` with the one-year uncapped set (254 Setup A shorts, Nifty 50 only, 15 Dec 2025–4 Dec 2026).
+- **A. Replace** `TEST_BACKTEST` with the one-year uncapped set: the full live universe (421 Setup A shorts, 15 Dec 2025–4 Dec 2026), or the original Nifty-50-only set (254).
 - **B. Add** the one-year rows dated before 4 Nov 2026 to `TEST_BACKTEST` (no double counting of the overlap).
 - **C. Report it separately**, without counting it: the bar stays backtest-38 plus paper, and the one-year result is shown next to it as context.
 - **D. Treat it as a failed out-of-sample check** of the fixed test: keep paper-trading the test as planned, but record that the one-year evidence is negative.
@@ -37,7 +54,7 @@ Portfolio view: first half −15.93R (122 trades, −0.131R), second half −10.
 **Does the effect hold in both halves? Yes, the loss does.** Both halves are negative after 5 bps, and neither comes close to +0.10R per trade.
 
 ## Risks and what could go wrong
-- **Universe mismatch.** The fixed test trades the Nifty 50 plus about 35 extra names (`universe_extra.txt`). The backtest covers the Nifty 50 only, because a date-correct extras list can't be rebuilt without hindsight. `TEST_BACKTEST`'s positive result came from the extras. A Kite download of the extra names (the subscription runs 30 days) would test them, but that list itself carries selection bias. Spending on data or doing another download is Ashish's decision.
+- **Universe and selection bias.** This is now covered by the full-universe run (see the update at the top). The extras list was chosen with hindsight, which flatters the extra stocks; even so, the full universe loses (−48.3R at 5 bps).
 - **Data source mismatch.** Kite's 09:15 candle is wider than Yahoo's, so opening ranges differ on about two-thirds of symbol-days. Kite prices are back-adjusted (R is unaffected). Live trading uses Yahoo bars. Mixing the two sources in one bar sample (option B) blends two slightly different signal sets.
 - **Engine conventions kept as-is:** fill at the signal-candle close, and the 15:14 close as the square-off after 3 Aug. The realism variant shows these don't change the conclusion (−33.4R vs −32.9R).
 - **One known code issue, not fixed:** in `a_short` mode the `session.py` news-window rescan could swap a deferred short for a later Setup A long. The backtest restricts it to shorts. This should get its own proposal before 5 Feb 2027.

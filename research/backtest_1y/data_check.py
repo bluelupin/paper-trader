@@ -25,9 +25,9 @@ import kite_data as K  # noqa: E402
 TZ = K.TZ
 
 
-def session_ends():
+def session_ends(syms=None):
     rows = []
-    for s in K.stock_symbols() + ["NIFTYBEES", "NIFTY 50"]:
+    for s in (syms or K.stock_symbols() + ["NIFTYBEES", "NIFTY 50"]):
         df = K.load(s)
         g = df.groupby(df.index.date)
         last = g.apply(lambda x: x.index[-1].strftime("%H:%M"))
@@ -60,8 +60,8 @@ def yahoo_store():
     return best
 
 
-def compare(best):
-    stocks = set(K.stock_symbols()) | {"NIFTYBEES"}
+def compare(best, syms=None):
+    stocks = set(syms) if syms else set(K.stock_symbols()) | {"NIFTYBEES"}
     rows = []
     shift_tot = {sh: [0, 0] for sh in (-2, -1, 0, 1, 2)}
     for (s, d), y in sorted(best.items()):
@@ -109,9 +109,9 @@ def compare(best):
     return pd.DataFrame(rows), shifts
 
 
-def gaps_and_volume():
+def gaps_and_volume(syms=None):
     rows = []
-    for s in K.stock_symbols():
+    for s in (syms or K.stock_symbols()):
         df = K.load(s)
         g = df.groupby(df.index.date)
         o, c = g["Open"].first(), g["Close"].last()
@@ -130,7 +130,34 @@ def gaps_and_volume():
     return pd.DataFrame(rows)
 
 
+def main_extra():
+    """Same checks for the universe_extra.txt names that are not in the Nifty 50 file (second Kite batch)."""
+    syms = [s for s in K.extra_universe() if s not in K.stock_symbols()]
+    se = session_ends(syms)
+    se.to_csv(os.path.join(HERE, "data_check_session_end_extra.csv"), index=False)
+    print(se.to_string())
+    best = yahoo_store()
+    cmp_, shifts = compare(best, syms)
+    cmp_.to_csv(os.path.join(HERE, "data_check_kite_vs_yahoo_extra.csv"), index=False)
+    shifts.to_csv(os.path.join(HERE, "data_check_label_offset_extra.csv"), index=False)
+    print(shifts.to_string())
+    c = cmp_.dropna(subset=["common"])
+    tot = c["common"].sum()
+    print("symbol-days", len(c), "symbols", c["symbol"].nunique(), "common minutes", int(tot))
+    for col in ["close_match_5bp", "ohlc_match_5bp", "close_match_5bp_after_factor", "ohlc_match_5bp_after_factor"]:
+        print(col, round(float((c[col] * c["common"]).sum() / tot), 4))
+    adj = c[c["kite_back_adjusted"]]
+    print("back-adjusted:", adj.groupby("symbol")["date"].agg(["min", "max", "count"]).to_dict("index"),
+          adj.groupby("symbol")["yahoo_over_kite_price_factor"].median().to_dict())
+    print("vol window ratio p10/p50/p90", c["vol_0916_0945_yahoo_over_kite"].quantile([.1, .5, .9]).round(4).tolist())
+    gv = gaps_and_volume(syms)
+    gv.to_csv(os.path.join(HERE, "data_check_gaps_volume_extra.csv"), index=False)
+    print(gv[gv["gap_pct"].abs() >= 7].to_string())
+
+
 def main():
+    if "--extra" in sys.argv:
+        return main_extra()
     se = session_ends()
     se.to_csv(os.path.join(HERE, "data_check_session_end.csv"), index=False)
     print(se.to_string())

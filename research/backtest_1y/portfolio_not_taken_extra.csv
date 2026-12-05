@@ -1,0 +1,21 @@
+date,symbol,why
+2026-01-21,ASHOKLEY,SIGNAL but cap (SetupA short @178.42 10:40)
+2026-01-21,ADANIGREEN,SIGNAL but cap (SetupA short @877.00 10:45)
+2026-01-21,COFORGE,SIGNAL but cap (SetupA short @1611.00 10:45)
+2026-01-21,IGIL,SIGNAL but cap (SetupA short @293.00 11:25)
+2026-03-04,NMDC,SIGNAL but cap (SetupA short @77.63 10:00)
+2026-03-04,ASHOKLEY,SIGNAL but daily stop (SetupA short @199.53 11:30)
+2026-03-04,,DAILY STOP 10:28: realised+open P&L -2011.78 <= -2000
+2026-03-04,,  flattened IOC at 172.21
+2026-03-04,,  flattened AMBUJACEM at 475.70
+2026-03-04,,  flattened LUPIN at 2282.70
+2026-05-06,HEROMOTOCO,SIGNAL but cap (SetupA short @5087.00 10:55)
+2026-05-06,POONAWALLA,SIGNAL but cap (SetupA short @446.70 11:05)
+2026-05-06,,DAILY STOP 14:22: realised+open P&L -2113.18 <= -2000
+2026-05-06,,  flattened PNB at 106.44
+2026-05-29,MCX,SIGNAL but cap (SetupA short @3004.50 10:45)
+2026-08-05,,NEWS WINDOW RBI MPC decision (3-5 Aug 2026) 10:00-10:15: BSE SetupA signal 10:10 deferred; next signal 10:20
+2026-09-15,LICI,SIGNAL but cap (SetupA short @396.00 11:05)
+2026-09-30,,EXPOSURE size-down ASHOKLEY: qty 650 -> 619 (headroom 95177)
+2026-12-02,ABB,SIGNAL but cap (SetupA short @7287.00 11:15)
+2026-12-02,BPCL,SIGNAL but cap (SetupA short @292.65 11:25)
