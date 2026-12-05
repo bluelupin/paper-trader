@@ -131,3 +131,8 @@ Bar: ≥30–40 filled trades, losses inside stops, positive after costs. Phase 
   1. News-window rule (from Mon 7 Dec 2026): on days with a scheduled market-moving announcement during market hours (RBI policy, Union Budget), take no new entries from the announcement time until 15 minutes after it. Reason: all three 4 Dec signals at 10:00–10:10 lost after the RBI whipsaw.
   2. 4-trade cap stays (Ashish's request of 27 Nov) but is now on watch: if slots 3–4 are net negative again for week 2 (7–11 Dec), raise reverting to 2 trades/day with Ashish at the 11 Dec review.
   3. VWAP-cross exit stays for now; re-test the 2-candle VWAP exit on all Phase 2 + Phase 3 fills at the 11 Dec review (Phase 2 test alone did not justify switching).
+
+## 2026-12-05 (process note, no trading rule changed)
+- Four code gaps fixed: no F&O-ban skip; open exposure capped at equity (size down); daily stop counts open losses (flatten at -2,000); RBI/Budget 15-minute entry block coded in research/news_windows.json. Details and the replay check are in PHASES.md.
+- Every ledger row now carries R (profit or loss divided by the money we planned to risk), plus how far the trade ran in our favour (MFE) and against us (MAE). Plain reading: on 48 trades with bars, only 1 hit its stop; 3 of 34 losers were ever 1R ahead; no winner went more than 0.43R against us before winning.
+

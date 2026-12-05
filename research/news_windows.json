@@ -1,0 +1,31 @@
+{
+  "_format": "Each entry in `windows` blocks NEW entries from `time` (IST, HH:MM) until `time` + `minutes` on `date` (YYYY-MM-DD). A signal inside the window is deferred: the setup is re-scanned and only a signal whose candle closes at or after the window end can be taken. Open trades are not touched. Add an entry the evening before, with a source link. The rule applies from `effective_from` (set in PHASES.md, 4 Dec weekly review).",
+  "effective_from": "2026-12-07",
+  "default_minutes": 15,
+  "windows": [
+    {
+      "date": "2027-02-05",
+      "event": "RBI Monetary Policy Committee decision (last day of the 3-5 Feb 2027 meeting)",
+      "time": "10:00",
+      "minutes": 15,
+      "source": "Date: RBI press release 2026-03-23, MPC meeting schedule 2026-27 (https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62422). Time 10:00 IST is the usual policy-statement time (4 Dec 2026 was announced the same way); confirm on the day."
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-04",
+      "event": "RBI MPC decision (repo rate +50 bps to 6%)",
+      "time": "10:00",
+      "minutes": 15,
+      "note": "Before effective_from; not applied to the ledger. Used only for the what-if replay (session.py --news-windows with this entry)."
+    }
+  ],
+  "pending_verification": [
+    {
+      "date": "2027-02-01",
+      "event": "Union Budget 2027-28 speech",
+      "time": "11:00",
+      "note": "Widely expected on Mon 1 Feb 2027 at about 11:00 IST, but the date is not officially notified yet (the Budget Session is announced in January). Add to `windows` once the government notifies it."
+    }
+  ]
+}

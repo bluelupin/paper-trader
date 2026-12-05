@@ -346,5 +346,41 @@ def format_full_report(bundle: dict | None = None, ledger_path: Path | None = No
     return "\n".join(lines)
 
 
+def r_summary(ledger_path: Path | None = None) -> dict:
+    """R-multiples by phase (R = net P&L / planned risk; MFE_R/MAE_R from 1-minute bars). Blank cells are skipped."""
+    df = pd.read_csv(ledger_path or LEDGER)
+    if "R" not in df.columns:
+        return {}
+    df = df[~df["symbol"].map(_is_phase_start) & df["R"].notna()].copy()
+    for c in ["R", "MFE_R", "MAE_R", "pnl", "planned_risk_rs"]:
+        df[c] = pd.to_numeric(df[c], errors="coerce")
+    d = df["date"].astype(str)
+    out = {}
+    for name, m in (("Phase 1", d < PHASE2_START_DATE), ("Phase 2", (d >= PHASE2_START_DATE) & (d < PHASE3_START_DATE)),
+                    ("Phase 3", d >= PHASE3_START_DATE)):
+        x = df[m]
+        if x.empty:
+            continue
+        w, l = x[x["R"] > 0], x[x["R"] <= 0]
+        out[name] = {"n": len(x), "total_R": round(x["R"].sum(), 2), "avg_R": round(x["R"].mean(), 2),
+                     "avg_win_R": round(w["R"].mean(), 2) if len(w) else None,
+                     "avg_loss_R": round(l["R"].mean(), 2) if len(l) else None,
+                     "avg_MFE_R": round(x["MFE_R"].mean(), 2), "avg_MAE_R": round(x["MAE_R"].mean(), 2),
+                     "n_mfe": int(x["MFE_R"].notna().sum())}
+    return out
+
+
+def format_r_report(ledger_path: Path | None = None) -> str:
+    rs = r_summary(ledger_path)
+    if not rs:
+        return ""
+    lines = ["", "", "=== Results in R (net P&L / planned risk; 1R = qty x stop distance) ==="]
+    for k, v in rs.items():
+        lines.append(f"{k}: {v['n']} fills, total {v['total_R']:+.2f}R, avg {v['avg_R']:+.2f}R "
+                     f"(win {v['avg_win_R']}, loss {v['avg_loss_R']}); avg best move {v['avg_MFE_R']:+.2f}R, "
+                     f"avg worst move {v['avg_MAE_R']:+.2f}R ({v['n_mfe']} with bars)")
+    return "\n".join(lines)
+
+
 if __name__ == "__main__":
-    print(format_full_report())
+    print(format_full_report() + format_r_report())
