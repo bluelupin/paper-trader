@@ -1,0 +1,9 @@
+PASS A0 uncapped reproduces backtest_1y full-universe rows 2026-06-12..2026-12-04  [189 vs 189 rows]
+PASS A0 portfolio reproduces backtest_1y full-universe rows 2026-06-12..2026-12-04  [153 vs 153 rows]
+PASS C2 has exactly A0's signals  [189 vs 189]
+PASS C1 shorts == C2 signals
+PASS no VWAP_CROSS exit in C1/C2 (engine or realism)
+PASS every non-VWAP-cross A0 trade keeps the identical exit in C2  [116/116]
+PASS former VWAP-cross trades exit at the same time or later in C2
+PASS C3 rows are all Setup B  [449 rows, sides {'long': 268, 'short': 181}]
+ALL CHECKS PASS
