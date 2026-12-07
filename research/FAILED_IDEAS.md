@@ -1,0 +1,15 @@
+# Failed ideas log
+
+Created 7 Dec 2026 from `handshake/reviews/2026-12-06.md` (addendum item 1, ACCEPT). One line per tested-and-failed idea.
+
+**Rule:** check this file before writing any new proposal. A variant of a logged idea must say how it differs from the logged version and why that difference should matter.
+
+R = net P&L after full statutory costs / planned risk (₹1,000 per trade). "5 bps" = 5 bps adverse slippage per leg, costs recomputed on slipped prices.
+
+| Idea | Exact definition (file / commit) | Test | Result in R at 5 bps | Date | Review |
+|---|---|---|---|---|---|
+| Intraday Setup A, both sides | 9:15-9:45 range breakout, 9:50-11:30, VWAP + relative-strength + Nifty-VWAP side, 2x volume; 2R target, 4% stop cap, 5-min VWAP-cross exit, 1:30 time stop, 15:15 square-off. `research/engine.py` `setup_a_signal` / `simulate_exit` (frozen at `713bf44`) | All-signals replay, Yahoo 1-min, 4 Nov - 4 Dec 2026, first signals, no caps (`research/all_signals.csv`, `178930d`); longs vs shorts split | 91 signals, -6.49R, -0.071R each (longs 53, -11.30R, -0.213R; shorts 38, +4.81R, +0.126R) | 2026-12-05 | `handshake/reviews/2026-12-06.md` item 3 (no edge after costs) |
+| Intraday Setup A shorts only (fixed-test candidate) | Same as above, short side only (`session.py --strategy a_short`, `56b2051`) | One-year Kite 1-min backtest, 15 Dec 2025 - 4 Dec 2026, full live universe, portfolio caps on ₹3,00,000 (`research/backtest_1y/`, `974ad50`, `87fa582`) | 332 trades, -34.92R, -0.105R each (1st half -28.38R / 179, 2nd half -6.55R / 153); uncapped 421 signals, -48.28R. The +0.126R in the 21-day replay did not hold | 2026-12-05 | `handshake/reviews/2026-12-05.md` (D), `handshake/reviews/2026-12-06.md` items 3-4 |
+| Intraday Setup B (VWAP pullback) | Pullback to VWAP 10:00-12:30, stop at dip extreme (min 0.4%), same exits as Setup A. `engine.setup_b_signal` unchanged | 21-day all-signals replay (`178930d`); then H2 below on the one-year data | 72 signals, -21.16R, -0.294R each (21-day replay); one-year: see H2 | 2026-12-05 | `handshake/reviews/2026-12-06.md` items 2-3 |
+| H1: Setup A without the VWAP-cross exit (C1 both sides, C2 shorts only) | Exits only stop, 2R target, 1:30 time stop, 15:15 square-off. Pre-registered `research/hypotheses/PREREGISTRATION.md` (`d5e4389`), run `research/hypotheses/run_h.py` | One-year Kite 1-min, development half then holdout half computed once (`ee77f11`, `5327bb9`); portfolio view | Holdout: C1 291 trades, -20.94R, -0.072R each; C2 152 trades, -3.05R, -0.020R each (development: C1 -0.190R, C2 -0.147R) | 2026-12-05 | `handshake/reviews/2026-12-06.md` item 1 (REJECT) |
+| H2: Setup B on one-year data | `engine.setup_b_signal` + `simulate_exit` unchanged, both sides (`run_h.py --cand C3`) | Same protocol as H1 (`d5e4389`, `ee77f11`, `5327bb9`); portfolio view | Holdout: 336 trades, -127.31R, -0.379R each (development 303 trades, -0.337R; whole year 639, -229.45R) | 2026-12-05 | `handshake/reviews/2026-12-06.md` item 2 (REJECT) |
