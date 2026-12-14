@@ -1,3 +1,6 @@
 data/
 __pycache__/
 *.pyc
+
+# raw Kite data (never commit)
+kite_daily/

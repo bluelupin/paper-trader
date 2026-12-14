@@ -103,3 +103,14 @@ In forward paper trading the desk enforces these. In live trading Ashish also se
 3. **Stale data:** no new entries if price data is stale (latest bar older than 2 bars, or missing).
 4. **Fill check:** any fill more than **0.5% from plan** is logged and escalated.
 No strategy is in forward paper trading today, so nothing is enforced in code yet; the forward-test code must implement these before its first day.
+
+
+## Review 2026-12-11 recorded (Mon 14 Dec 2026; `handshake/reviews/2026-12-11.md`)
+Recorded by the Monday reviewer-decisions run on 14 Dec 2026. No rule or code changes.
+- **Decisions:** none. No proposals were filed in the week, so there was nothing to ACCEPT, REJECT or DEFER.
+- **Checks:** all pass (changes applied only with an ACCEPT; intraday ledger has no rows for 7-11 Dec, equity unchanged at ₹2,97,005.48; `FAILED_IDEAS.md` matches the record).
+- **Downloader (`tools/kite_download/kite_download_daily.py`, `11082ce`):** the reviewer read the code and says it is OK for Ashish to run (read-only Kite endpoints only). Running it is Ashish's step; the desk does not touch Kite.
+- **Cosmetic edit, applied (the review allowed it):** header of `handshake/proposals/2026-12-05-news-window-rescan-shorts-only.md` now reads "ACCEPTED, not applied (intraday ended)".
+- **Repo hygiene:** `kite_daily/` added to `.gitignore` so raw Kite price data can't be committed (review: "Keep it out of the repo").
+- **Carried forward for swing development:** before any S1-S3 development run, report how many Nifty 100 member-days are affected by symbols the downloader logs as MISSING, and treat that as survivorship bias in the results.
+- **Waiting on:** (1) Ashish runs the daily download (`tools/kite_download/README_daily.md`); the Kite subscription ends in about 3 weeks. (2) The desk then reports the MISSING count, runs development on data before 1 Dec 2023 only, commits, then runs the holdout once.

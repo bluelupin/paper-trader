@@ -1,7 +1,7 @@
 # Proposal: news-window re-scan must return Setup A shorts only in the fixed test
 
 Date: 2026-12-05
-Status: PROPOSED   <!-- PROPOSED -> reviewed in handshake/reviews/<file> -> ACCEPTED / REJECTED -->
+Status: ACCEPTED, not applied (intraday ended; see handshake/reviews/2026-12-06.md and 2026-12-11.md)   <!-- PROPOSED -> reviewed in handshake/reviews/<file> -> ACCEPTED / REJECTED -->
 Proposed by: Paper Trader
 **Deadline: before the RBI MPC decision on Fri 5 Feb 2027 (10:00 IST)**, the first news window in `research/news_windows.json`. Ideally it goes into the review on Fri 29 Jan 2027 so it can be applied on Mon 1 Feb.
 
