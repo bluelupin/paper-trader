@@ -114,3 +114,10 @@ Recorded by the Monday reviewer-decisions run on 14 Dec 2026. No rule or code ch
 - **Repo hygiene:** `kite_daily/` added to `.gitignore` so raw Kite price data can't be committed (review: "Keep it out of the repo").
 - **Carried forward for swing development:** before any S1-S3 development run, report how many Nifty 100 member-days are affected by symbols the downloader logs as MISSING, and treat that as survivorship bias in the results.
 - **Waiting on:** (1) Ashish runs the daily download (`tools/kite_download/README_daily.md`); the Kite subscription ends in about 3 weeks. (2) The desk then reports the MISSING count, runs development on data before 1 Dec 2023 only, commits, then runs the holdout once.
+
+
+## Review 2026-12-18 recorded (Mon 21 Dec 2026; `handshake/reviews/2026-12-18.md`)
+Recorded by the Monday reviewer-decisions run on 21 Dec 2026. No rule or code changes.
+- **Decisions:** none. No proposals were filed, so there was nothing to ACCEPT, REJECT or DEFER.
+- **Checks:** all pass (changes applied only with an ACCEPT; `a263c38` matches the 2026-12-11 review; `engine.py` and `session.py` unchanged; no intraday ledger rows after 4 Dec, equity unchanged at ₹2,97,005.48; no results to recompute).
+- **Waiting on:** (1) Ashish runs `tools/kite_download/kite_download_daily.py`; the Kite subscription ends around the first week of January 2027. (2) The desk then reports the MISSING-symbol count, runs development on data before 1 Dec 2023 only, commits, then runs the holdout once.
