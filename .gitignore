@@ -4,3 +4,7 @@ __pycache__/
 
 # raw Kite data (never commit)
 kite_daily/
+
+# raw NSE bhavcopy data (never commit)
+nse_daily/
+nse_daily_sample/

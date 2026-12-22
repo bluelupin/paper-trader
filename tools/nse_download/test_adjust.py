@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""Unit tests for NSE bhavcopy parsing and corporate-action adjustment logic."""
+from __future__ import annotations
+
+import io
+import unittest
+import zipfile
+from datetime import date
+
+from adjust_and_validate import ParsedAction, compute_adj_factor, parse_action_subject
+from common import (
+    MANUAL_ACTIONS,
+    RENAME_MAP,
+    bhavcopy_url,
+    parse_bhavcopy_zip,
+    parse_ind_close_all_csv,
+)
+
+
+def _zip_csv(name: str, text: str) -> bytes:
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as zf:
+        zf.writestr(name, text)
+    return buf.getvalue()
+
+
+class TestNSEPipeline(unittest.TestCase):
+    def test_bhavcopy_urls(self):
+        self.assertIn("cm05JUL2024bhav.csv.zip", bhavcopy_url(date(2024, 7, 5)))
+        self.assertIn("BhavCopy_NSE_CM_0_0_0_20240708_F_0000.csv.zip", bhavcopy_url(date(2024, 7, 8)))
+
+    def test_parse_old_and_udiff_bhavcopy(self):
+        old_csv = (
+            "SYMBOL,SERIES,OPEN,HIGH,LOW,CLOSE,LAST,PREVCLOSE,TOTTRDQTY,TOTTRDVAL,TIMESTAMP,ISIN\n"
+            "RELIANCE,EQ,1000,1010,990,1005,1005,995,50000,50000000,20-DEC-2019,INE002A01018\n"
+            "RELIANCE,BE,1000,1010,990,1005,1005,995,100,100000,20-DEC-2019,INE002A01018\n"
+        )
+        rows = parse_bhavcopy_zip(_zip_csv("cm20DEC2019bhav.csv", old_csv), date(2019, 12, 20))
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["raw_symbol"], "RELIANCE")
+        self.assertEqual(rows[0]["close"], 1005.0)
+
+        udiff_csv = (
+            "TradDt,TckrSymb,SctySrs,OpnPric,HghPric,LwPric,ClsPric,PrvsClsgPric,TtlTradgVol,ISIN\n"
+            "2024-07-08,ETERNAL,EQ,200,210,195,205,201,100000,INE758T01015\n"
+        )
+        urows = parse_bhavcopy_zip(_zip_csv("udiff.csv", udiff_csv), date(2024, 7, 8))
+        self.assertEqual(len(urows), 1)
+        self.assertEqual(urows[0]["raw_symbol"], "ETERNAL")
+        self.assertEqual(urows[0]["close"], 205.0)
+
+    def test_parse_ind_close_all_names(self):
+        csv_2012 = (
+            "Index Name,Index Date,Open Index Value,High Index Value,Low Index Value,Closing Index Value,Volume\n"
+            "S&P CNX Nifty,01-03-2012,5350.0,5400.0,5320.0,5339.75,123456\n"
+        )
+        row = parse_ind_close_all_csv(csv_2012, date(2012, 3, 1))
+        self.assertIsNotNone(row)
+        self.assertEqual(row["close"], 5339.75)
+
+    def test_parse_split_bonus_demerger(self):
+        s1 = parse_action_subject("HDFC", date(2010, 8, 18), "Face Value Split From Rs.10/- To Rs.2/-")
+        self.assertEqual(len(s1), 1)
+        self.assertEqual(s1[0].kind, "split")
+        self.assertAlmostEqual(s1[0].factor, 0.2)
+
+        s2 = parse_action_subject(
+            "HDFCBANK", date(2019, 9, 19), "Face Value Split (Sub-Division) - From Rs 2 Per Share To Rs 1 Per Share"
+        )
+        self.assertAlmostEqual(s2[0].factor, 0.5)
+
+        s3 = parse_action_subject(
+            "ICICIBANK", date(2014, 12, 4), "Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share"
+        )
+        self.assertAlmostEqual(s3[0].factor, 0.2)
+
+        s4 = parse_action_subject(
+            "SBIN", date(2014, 11, 20), "Face Value Split Rs.10/- To Re.1/- Per Share"
+        )
+        self.assertAlmostEqual(s4[0].factor, 0.1)
+
+        b1 = parse_action_subject(
+            "INFY", date(2015, 6, 15), "Annual General Meeting/ Dividend - Rs 29.50/- Per Share And Bonus 1:1"
+        )
+        self.assertEqual(len(b1), 1)
+        self.assertEqual(b1[0].kind, "bonus")
+        self.assertAlmostEqual(b1[0].factor, 0.5)
+
+        b2 = parse_action_subject("ITC", date(2016, 7, 1), " Bonus 1:2")
+        self.assertAlmostEqual(b2[0].factor, 2.0 / 3.0)
+
+        d1 = parse_action_subject("RELIANCE", date(2023, 7, 20), "Demerger")
+        self.assertEqual(len(d1), 1)
+        self.assertEqual(d1[0].kind, "demerger")
+        self.assertEqual(d1[0].status, "flagged_unadjusted")
+
+    def test_cumulative_adj_factor(self):
+        acts = [
+            ParsedAction("RELIANCE", date(2017, 9, 7), "bonus", 0.5, "Bonus 1:1", "nse_api", "applied"),
+            ParsedAction("RELIANCE", date(2024, 10, 28), "bonus", 0.5, "Bonus 1:1", "nse_api", "applied"),
+        ]
+        self.assertAlmostEqual(compute_adj_factor(date(2015, 1, 1), acts), 0.25)
+        self.assertAlmostEqual(compute_adj_factor(date(2017, 9, 7), acts), 0.5)
+        self.assertAlmostEqual(compute_adj_factor(date(2024, 10, 28), acts), 1.0)
+
+    def test_manual_niftybees_and_renames(self):
+        self.assertEqual(MANUAL_ACTIONS["NIFTYBEES"][0]["ex_date"], "2019-12-19")
+        self.assertAlmostEqual(MANUAL_ACTIONS["NIFTYBEES"][0]["factor"], 0.1)
+        self.assertEqual(RENAME_MAP["ZOMATO"], "ETERNAL")
+        self.assertEqual(RENAME_MAP["TATAMOTORS"], "TMPV")
+        self.assertEqual(RENAME_MAP["LTIM"], "LTM")
+
+
+if __name__ == "__main__":
+    unittest.main()
