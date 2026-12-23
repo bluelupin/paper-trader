@@ -33,12 +33,17 @@ from common import (
     parse_nse_date,
 )
 
+# Also accepts NSE's abbreviated wording, e.g. "Fv Splt Frm Rs 10 To Re 1",
+# "Fv Rs10tors5", and "From Rs 10/- Per To Rs 2/- Per Share" (found in the full backfill audit).
 SPLIT_RE = re.compile(
-    r"(?:from\s+)?r[se]\.?\s*(\d+(?:\.\d+)?)\s*(?:/-)?\s*(?:per\s+share)?\s*(?:each\s*)?to\s+r[se]\.?\s*(\d+(?:\.\d+)?)",
+    r"(?:from|frm)?\s*r[se]\.?\s*(\d+(?:\.\d+)?)\s*(?:/-)?\s*(?:per\s+share|per)?\s*(?:each\s*)?to\s*r[se]\.?\s*(\d+(?:\.\d+)?)",
     re.IGNORECASE,
 )
-BONUS_RE = re.compile(r"bonus\s*(?:issue\s*)?(?:of\s*)?(\d+)\s*:\s*(\d+)", re.IGNORECASE)
-DEMERGER_RE = re.compile(r"\b(demerg\w*|spin[\s-]?off|scheme\s+of\s+arrangement|hiving\s+off)\b", re.IGNORECASE)
+SPLIT_WORDS = ("split", "splt", "sub-div", "subdiv", "sub div", "consol", "face value", "fv ")
+# Allows "Bonus-1:1", "Bonus - 1:2" and the abbreviation "Bon 5:1". Bonus debentures /
+# preference shares ("Bonus Debentures 6:1", "Bonus Preference Shares 21:1") do not match.
+BONUS_RE = re.compile(r"\bbon(?:us)?\s*(?:issue\s*)?(?:of\s*)?[-\s]*(\d+)\s*:\s*(\d+)", re.IGNORECASE)
+DEMERGER_RE = re.compile(r"\b(de[\s-]?merg\w*|spin[\s-]?off|scheme\s+of\s+arrangement|hiving\s+off)\b", re.IGNORECASE)
 RIGHTS_RE = re.compile(r"\brights\b", re.IGNORECASE)
 
 
@@ -62,7 +67,7 @@ def parse_action_subject(symbol: str, ex_date: date, subject: str, source: str =
     out: List[ParsedAction] = []
 
     m_split = SPLIT_RE.search(subj)
-    if m_split and any(k in subj.lower() for k in ("split", "sub-div", "subdiv", "consol", "face value")):
+    if m_split and any(k in subj.lower() for k in SPLIT_WORDS):
         old_fv = float(m_split.group(1))
         new_fv = float(m_split.group(2))
         if old_fv > 0 and new_fv > 0 and old_fv != new_fv:
@@ -126,16 +131,56 @@ def parse_action_subject(symbol: str, ex_date: date, subject: str, source: str =
     return out
 
 
+PRICE_ACTION_WORDS = re.compile(
+    r"\b(bonus|bon\s*\d|split|splt|fv\s*splt|fv\s*r[se]|sub-?div\w*|consolidat\w*|de[\s-]?merg\w*|spin[\s-]?off|scheme\s+of\s+arrangement|"
+    r"amalgamat\w*|merger|reduction\s+of\s+capital|capital\s+reduction|rights)\b",
+    re.IGNORECASE,
+)
+
+# Filled by load_corporate_actions: every NSE action row, with how it was classified.
+ACTION_ROWS: List[dict] = []
+
+
+def classify_action_row(symbol: str, ex_date: Optional[date], subject: str) -> str:
+    """Classify one NSE corporate-action row for the audit.
+
+    parsed            - produced a split/bonus/demerger/rights action
+    no_price_effect   - dividend / AGM / buyback etc. (no share-count change)
+    unparsed          - mentions a price-affecting event but the parser produced nothing
+    bad_ex_date       - ex-date missing or unreadable
+    """
+    if ex_date is None:
+        return "bad_ex_date"
+    if parse_action_subject(symbol, ex_date, subject):
+        return "parsed"
+    if PRICE_ACTION_WORDS.search(subject or ""):
+        return "unparsed"
+    return "no_price_effect"
+
+
 def load_corporate_actions(ca_dir: Path) -> Dict[str, List[ParsedAction]]:
     actions_by_sym: Dict[str, List[ParsedAction]] = defaultdict(list)
+    ACTION_ROWS.clear()
 
     if ca_dir.exists():
         for p in sorted(ca_dir.glob("*.json")):
             rec = json.loads(p.read_text(encoding="utf-8"))
             sym = rec.get("canonical_symbol") or p.stem
             seen = set()
+            seen_rows = set()
             for item in rec.get("actions", []):
                 ex_d = parse_nse_date(item.get("exDate", ""))
+                subj_raw = (item.get("subject") or "").strip()
+                row_key = (item.get("exDate", ""), subj_raw)
+                if row_key not in seen_rows:
+                    seen_rows.add(row_key)
+                    ACTION_ROWS.append({
+                        "symbol": sym,
+                        "queried_symbol": rec.get("queried_symbol", sym),
+                        "ex_date": ex_d.isoformat() if ex_d else (item.get("exDate", "") or ""),
+                        "subject": subj_raw,
+                        "classification": classify_action_row(sym, ex_d, subj_raw),
+                    })
                 if ex_d is None:
                     continue
                 subj = (item.get("subject") or "").strip()
@@ -240,6 +285,96 @@ def derive_demerger_factors_from_yahoo(
                 act.note = f"Yahoo lookup failed ({exc}); left unadjusted and flagged"
 
 
+def flag_demergers_yahoo_did_not_adjust(
+    actions_by_sym: Dict[str, List[ParsedAction]],
+    raw_bars_by_sym: Dict[str, Dict[date, dict]],
+    drop_threshold: float = 0.10,
+) -> None:
+    """A Yahoo-derived factor of ~1.0 means Yahoo's Close has the same ex-date drop as NSE,
+    i.e. Yahoo did not adjust that demerger, so the adjusted series keeps the price cliff.
+    Mark such demergers 'flagged_unadjusted' when the raw close fell by more than
+    drop_threshold from the previous traded close to the ex-date close, so the
+    +/-5 trading-day signal exclusion (review 2026-12-23 gate 3) covers them.
+    """
+    for sym, acts in actions_by_sym.items():
+        bars = raw_bars_by_sym.get(sym, {})
+        dates = sorted(bars)
+        for act in acts:
+            if act.kind != "demerger" or act.status != "applied" or act.factor is None:
+                continue
+            if abs(act.factor - 1.0) > 0.005:
+                continue
+            pre = [d for d in dates if d < act.ex_date]
+            ex = [d for d in dates if d >= act.ex_date]
+            if not pre or not ex:
+                continue
+            c_pre, c_ex = bars[pre[-1]]["close"], bars[ex[0]]["close"]
+            if c_pre <= 0:
+                continue
+            chg = c_ex / c_pre - 1.0
+            if chg < -drop_threshold:
+                act.status = "flagged_unadjusted"
+                act.note = (
+                    f"Yahoo-derived factor {act.factor:.6f}: Yahoo Close fell like NSE "
+                    f"({pre[-1]} {c_pre} -> {ex[0]} {c_ex}, {chg * 100:.1f}%), so Yahoo did not adjust "
+                    f"this demerger; price cliff remains, flagged unadjusted"
+                )
+
+
+def write_action_rows_report(rep_dir: Path) -> dict:
+    """Write every NSE corporate-action row with its classification (audit gate 3)."""
+    with open(rep_dir / "action_rows_classified.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["symbol", "queried_symbol", "ex_date", "subject", "classification"])
+        w.writeheader()
+        w.writerows(sorted(ACTION_ROWS, key=lambda r: (r["symbol"], r["ex_date"])))
+    counts: Dict[str, int] = defaultdict(int)
+    for r in ACTION_ROWS:
+        counts[r["classification"]] += 1
+    return {"rows": len(ACTION_ROWS), **dict(sorted(counts.items()))}
+
+
+def write_demerger_exclusion(
+    demergers: List[ParsedAction],
+    dates_loaded: List[date],
+    report_path: Path,
+    window: int = 5,
+) -> dict:
+    """Stock-days within +/- `window` TRADING days of an unadjusted demerger ex-date.
+
+    Review 2026-12-23 gate 3: exclude these stock-days from S1-S3 signals.
+    Trading days are counted on the downloaded NSE trading calendar. The window is
+    [ex_index - window, ex_index + window] inclusive; if the ex-date itself is not a
+    trading day in the data, the first trading day on/after it is used as the centre.
+    """
+    idx = {d: i for i, d in enumerate(dates_loaded)}
+    rows = []
+    flagged = [a for a in demergers if a.status != "applied"]
+    for a in flagged:
+        centre = idx.get(a.ex_date)
+        if centre is None:
+            later = [i for i, d in enumerate(dates_loaded) if d >= a.ex_date]
+            centre = later[0] if later else None
+        if centre is None:
+            continue
+        for i in range(max(0, centre - window), min(len(dates_loaded) - 1, centre + window) + 1):
+            rows.append({
+                "symbol": a.symbol,
+                "date": dates_loaded[i].isoformat(),
+                "demerger_ex_date": a.ex_date.isoformat(),
+                "trading_day_offset": i - centre,
+                "demerger_status": a.status,
+            })
+    with open(report_path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["symbol", "date", "demerger_ex_date", "trading_day_offset", "demerger_status"])
+        w.writeheader()
+        w.writerows(rows)
+    return {
+        "flagged_unadjusted_demergers": len(flagged),
+        "excluded_stock_days": len(rows),
+        "window": f"+/-{window} trading days, inclusive",
+    }
+
+
 def compute_adj_factor(bar_date: date, actions: List[ParsedAction]) -> float:
     """Cumulative price multiplier for bar_date from all applied actions with ex_date > bar_date."""
     f = 1.0
@@ -253,6 +388,7 @@ def load_raw_bhavcopies(
     bhav_dir: Path,
     alias_to_canon: Dict[str, str],
     keep_symbols: Optional[Set[str]] = None,
+    series: Optional[Set[str]] = None,
 ) -> Tuple[List[date], Dict[str, Dict[date, dict]]]:
     """Load all downloaded bhavcopy zips, mapping raw symbols to canonical symbols."""
     bars_by_sym: Dict[str, Dict[date, dict]] = defaultdict(dict)
@@ -268,14 +404,19 @@ def load_raw_bhavcopies(
         except ValueError:
             continue
         dates_loaded.append(d)
-        rows = parse_bhavcopy_zip(zp.read_bytes(), d, series_filter={"EQ"})
+        rows = parse_bhavcopy_zip(zp.read_bytes(), d, series_filter=series or {"EQ"})
         for r in rows:
             canon = alias_to_canon.get(r["raw_symbol"], r["raw_symbol"])
             if keep_symbols is not None and canon not in keep_symbols:
                 continue
-            # If both old and new symbol somehow appear on the same day, prefer exact canonical match
-            if d in bars_by_sym[canon] and r["raw_symbol"] != canon:
-                continue
+            if d in bars_by_sym[canon]:
+                prev = bars_by_sym[canon][d]
+                # Prefer the EQ row over a trade-for-trade (BE/BZ) row on the same day ...
+                if prev.get("series") == "EQ" and r["series"] != "EQ":
+                    continue
+                # ... and, if both old and new symbol appear on the same day, prefer the canonical match
+                if not (prev.get("series") != "EQ" and r["series"] == "EQ") and r["raw_symbol"] != canon:
+                    continue
             bars_by_sym[canon][d] = r
 
     dates_loaded.sort()
@@ -388,6 +529,7 @@ def crosscheck_yahoo(
 
     rows = []
     per_sym = {}
+    all_abs: List[float] = []
 
     for sym in symbols:
         sym_bars = adj_by_sym.get(sym, {})
@@ -435,12 +577,15 @@ def crosscheck_yahoo(
         if abs_diffs:
             abs_diffs_sorted = sorted(abs_diffs)
             med = abs_diffs_sorted[len(abs_diffs_sorted) // 2]
+            p99 = abs_diffs_sorted[min(len(abs_diffs_sorted) - 1, int(round(0.99 * (len(abs_diffs_sorted) - 1))))]
             per_sym[sym] = {
                 "n_dates": len(abs_diffs),
                 "median_abs_diff_pct": round(med, 4),
+                "p99_abs_diff_pct": round(p99, 4),
                 "max_abs_diff_pct": round(max(abs_diffs), 4),
                 "n_gt_1pct": gt_1pct,
             }
+            all_abs.extend(abs_diffs)
 
     with open(report_path, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(
@@ -450,6 +595,16 @@ def crosscheck_yahoo(
         w.writeheader()
         w.writerows(rows)
 
+    if all_abs:
+        srt = sorted(all_abs)
+        per_sym["_ALL"] = {
+            "symbols_compared": sum(1 for k, v in per_sym.items() if v.get("n_dates")),
+            "n_dates": len(srt),
+            "median_abs_diff_pct": round(srt[len(srt) // 2], 4),
+            "p99_abs_diff_pct": round(srt[min(len(srt) - 1, int(round(0.99 * (len(srt) - 1))))], 4),
+            "max_abs_diff_pct": round(srt[-1], 4),
+            "n_gt_1pct": sum(1 for x in srt if x > 1.0),
+        }
     return per_sym
 
 
@@ -461,7 +616,9 @@ def main() -> int:
     ap.add_argument("--skip-crosscheck", action="store_true", help="Skip Yahoo Finance cross-check")
     ap.add_argument(
         "--crosscheck-symbols",
-        default="RELIANCE,HDFCBANK,INFY,TCS,ICICIBANK,ITC,SBIN,NIFTYBEES",
+        default=("RELIANCE,HDFCBANK,INFY,TCS,ICICIBANK,ITC,SBIN,NIFTYBEES,LT,AXISBANK,KOTAKBANK,"
+                   "HINDUNILVR,BHARTIARTL,ASIANPAINT,MARUTI,M&M,WIPRO,HCLTECH,SUNPHARMA,TATASTEEL,"
+                   "NTPC,ONGC,BAJFINANCE,TITAN,ULTRACEMCO,ADANIENT,JSWSTEEL,POWERGRID,VEDL,DRREDDY"),
         help="Comma-separated active symbols to cross-check against Yahoo",
     )
     args = ap.parse_args()
@@ -478,6 +635,13 @@ def main() -> int:
 
     print(f"Loading raw bhavcopies from {in_dir / 'bhavcopy'}...")
     dates_loaded, raw_bars = load_raw_bhavcopies(in_dir / "bhavcopy", alias_to_canon, keep_symbols=keep_syms)
+    # EQ-only view, used for the demerger factor derivation and the Yahoo cross-check so both
+    # compare like with like. The price series itself also uses BE/BZ (trade-for-trade) rows
+    # on days when a member had no EQ row (see raw_bars_all below).
+    raw_bars_eq = raw_bars
+    _, raw_bars = load_raw_bhavcopies(
+        in_dir / "bhavcopy", alias_to_canon, keep_symbols=keep_syms, series={"EQ", "BE", "BZ"}
+    )
     print(f"  loaded {len(dates_loaded)} trading dates, {len(raw_bars)} symbols")
 
     print(f"Loading corporate actions from {in_dir / 'corp_actions'}...")
@@ -486,6 +650,8 @@ def main() -> int:
     if not args.no_yahoo_demergers:
         print("Checking demergers against Yahoo Finance...")
         derive_demerger_factors_from_yahoo(actions_by_sym, raw_bars, delisted_syms)
+
+    flag_demergers_yahoo_did_not_adjust(actions_by_sym, raw_bars)
 
     # Write actions_parsed.csv and demergers_report.csv
     all_actions = [a for sym in sorted(actions_by_sym) for a in actions_by_sym[sym]]
@@ -503,6 +669,8 @@ def main() -> int:
                 a.subject,
                 a.note,
             ])
+
+    action_row_stats = write_action_rows_report(rep_dir)
 
     demergers = [a for a in all_actions if a.kind == "demerger"]
     with open(rep_dir / "demergers_report.csv", "w", newline="", encoding="utf-8") as f:
@@ -554,6 +722,10 @@ def main() -> int:
                     f"{adj_row['adj_factor']:.6f}",
                 ])
 
+    demerger_excl_stats = write_demerger_exclusion(
+        demergers, dates_loaded, rep_dir / "demerger_exclusion_stock_days.csv"
+    )
+
     nifty_stats = build_nifty50_series(in_dir, adj_dir)
     surv_stats = audit_survivorship(dates_loaded, raw_bars, stints, delisted_syms, rep_dir / "missing_member_days.csv")
 
@@ -572,6 +744,8 @@ def main() -> int:
         "demergers_total": len(demergers),
         "demergers_applied": sum(1 for d in demergers if d.status == "applied"),
         "demergers_flagged_unadjusted": sum(1 for d in demergers if d.status != "applied"),
+        "action_rows": action_row_stats,
+        "demerger_exclusion": demerger_excl_stats,
         "nifty50_index": nifty_stats,
         "survivorship": surv_stats,
         "yahoo_crosscheck": xc_stats,

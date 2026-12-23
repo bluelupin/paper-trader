@@ -3,8 +3,12 @@
 from __future__ import annotations
 
 import io
+import sys
+from pathlib import Path
 import unittest
 import zipfile
+
+sys.path.insert(0, str(Path(__file__).parent))
 from datetime import date
 
 from adjust_and_validate import ParsedAction, compute_adj_factor, parse_action_subject
@@ -109,6 +113,42 @@ class TestNSEPipeline(unittest.TestCase):
         self.assertEqual(RENAME_MAP["ZOMATO"], "ETERNAL")
         self.assertEqual(RENAME_MAP["TATAMOTORS"], "TMPV")
         self.assertEqual(RENAME_MAP["LTIM"], "LTM")
+
+    def test_abbreviated_action_strings(self):
+        """Full-backfill audit: NSE abbreviations that the first parser missed."""
+        cases = {
+            "Fv Splt Frm Rs 10 To Re 1": ("split", 0.1),
+            "Fv Splt Frm Rs 10 To Rs 2": ("split", 0.2),
+            "Agm/Div-Rs.2/Fv Rs10tors5": ("split", 0.5),
+            "Face Valus Split (Sub-Division) - From Rs 10/- Per To Rs 2/- Per Share": ("split", 0.2),
+            "Bonus-1:1": ("bonus", 0.5),
+            "Annual General Meeting / Dividend - Rs 3/- Per Share / Bonus - 1:2": ("bonus", 2 / 3),
+            "Div-Rs.5.50 Pr Sh/Bon 5:1purpose Revised": ("bonus", 1 / 6),
+        }
+        for subj, (kind, factor) in cases.items():
+            acts = parse_action_subject("X", date(2017, 1, 4), subj)
+            hit = [a for a in acts if a.kind == kind]
+            self.assertTrue(hit, subj)
+            self.assertAlmostEqual(hit[0].factor, factor, places=5, msg=subj)
+        # Bonus debentures / preference shares are not equity bonuses.
+        for subj in ("Scheme Of Arrangement - Bonus Debentures 6:1", "Bonus Preference Shares 21:1",
+                     "Sch Of Agmt- Bonus Deb1:1"):
+            self.assertFalse([a for a in parse_action_subject("X", date(2011, 3, 17), subj) if a.kind == "bonus"], subj)
+        self.assertEqual([a.kind for a in parse_action_subject("TTML", date(2019, 7, 11), "De-Merger")], ["demerger"])
+        # Special dividends are not price actions.
+        self.assertEqual(parse_action_subject("X", date(2010, 4, 13), "Spl Div-Rs.80/- Per Share"), [])
+
+    def test_plain_http_client_no_impersonation(self):
+        """Review 2026-12-23: plain client, honest User-Agent, no browser impersonation."""
+        src = (Path(__file__).parent / "nse_download.py").read_text(encoding="utf-8")
+        self.assertNotIn("curl_cffi", src)
+        self.assertNotIn("impersonate", src)
+        self.assertNotIn("Mozilla", src)
+        import nse_download
+        self.assertEqual(nse_download.USER_AGENT, "paper-trader-nse-download/1.0")
+        sess = nse_download.NSESession(delay=0.1)
+        self.assertEqual(sess.delay, 0.3)  # minimum polite pacing
+        self.assertEqual(sess.sess.headers["User-Agent"], "paper-trader-nse-download/1.0")
 
 
 if __name__ == "__main__":

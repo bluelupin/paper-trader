@@ -22,9 +22,10 @@ import sys
 import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
-from typing import Iterable, List, Optional, Set
+from typing import Dict, Iterable, List, Optional, Set
 
-from curl_cffi import requests as cffi_requests
+import requests
+from urllib.parse import quote
 
 from common import (
     IND_CLOSE_ALL_START_DATE,
@@ -36,48 +37,59 @@ from common import (
 )
 
 
-class NSESession:
-    """Thin wrapper around curl_cffi Chrome impersonation with polite pacing and cookie warmup."""
+USER_AGENT = "paper-trader-nse-download/1.0"
 
-    def __init__(self, delay: float = 0.35, timeout: int = 25):
-        self.delay = delay
+
+class AccessRefused(RuntimeError):
+    """NSE refused a plain request (401/403). Stop; do not work around it."""
+
+
+class NSESession:
+    """Plain `requests` client with an honest User-Agent naming this tool and polite pacing.
+
+    Review 2026-12-23: no browser impersonation, no browser User-Agent, no TLS fingerprint
+    spoofing, no cookie warm-up. If NSE answers 401/403, raise AccessRefused so the run
+    stops and the refusal is reported. Transient errors (429, 5xx, timeouts) are retried
+    with backoff.
+    """
+
+    def __init__(self, delay: float = 0.5, timeout: int = 30):
+        self.delay = max(delay, 0.3)
         self.timeout = timeout
-        self.sess = cffi_requests.Session(impersonate="chrome")
-        self._warmed = False
+        self.sess = requests.Session()
+        self.sess.headers.clear()
+        self.sess.headers.update({"User-Agent": USER_AGENT})
+        self.request_log: List[dict] = []
+        self.refused: List[dict] = []
 
     def _sleep(self) -> None:
         if self.delay > 0:
-            time.sleep(self.delay * random.uniform(0.75, 1.35))
+            time.sleep(self.delay * random.uniform(1.0, 1.4))
 
-    def warmup_nse(self) -> None:
-        if self._warmed:
-            return
-        self.sess.get("https://www.nseindia.com/", timeout=self.timeout)
-        self._sleep()
-        self._warmed = True
-
-    def reset_and_warmup(self) -> None:
-        self.sess = cffi_requests.Session(impersonate="chrome")
-        self._warmed = False
-        self.warmup_nse()
-
-    def get(self, url: str, headers: Optional[dict] = None, retries: int = 3):
+    def get(self, url: str, retries: int = 4):
         last_exc = None
+        resp = None
         for attempt in range(retries):
             try:
-                resp = self.sess.get(url, headers=headers, timeout=self.timeout)
-                if resp.status_code in (401, 403) and "www.nseindia.com" in url:
-                    self.reset_and_warmup()
-                    continue
-                if resp.status_code in (429, 500, 502, 503, 504):
-                    time.sleep(1.5 * (attempt + 1))
-                    continue
-                return resp
-            except Exception as exc:
+                resp = self.sess.get(url, timeout=self.timeout)
+            except requests.RequestException as exc:
                 last_exc = exc
-                time.sleep(1.0 * (attempt + 1))
-        if last_exc is not None:
+                time.sleep(2.0 * (attempt + 1))
+                continue
+            if resp.status_code in (429, 500, 502, 503, 504):
+                time.sleep(3.0 * (attempt + 1))
+                continue
+            break
+        if resp is None:
             raise last_exc
+        self.request_log.append({"url": url, "status": resp.status_code, "bytes": len(resp.content)})
+        head = resp.content[:600].lower()
+        if resp.status_code == 200 and (b"access denied" in head or (b"<html" in head and "nseindia" in url)):
+            self.refused.append({"url": url, "status": resp.status_code, "note": "HTML block page instead of data"})
+            raise AccessRefused(f"HTML block page for {url}")
+        if resp.status_code in (401, 403):
+            self.refused.append({"url": url, "status": resp.status_code})
+            raise AccessRefused(f"HTTP {resp.status_code} for {url}")
         return resp
 
 
@@ -94,11 +106,17 @@ def append_date(path: Path, iso_date: str) -> None:
 
 
 def iter_weekdays(start: date, end: date) -> List[date]:
+    """Every calendar day from start to end, weekends included.
+
+    NSE holds occasional weekend sessions (Union Budget Saturdays, special live sessions,
+    Muhurat trading on a weekend). 21 such sessions fell on weekends in 2009-2026, and NSE
+    publishes bhavcopies for them. Non-trading days simply return 404 and are cached.
+    The name is kept for compatibility.
+    """
     days: List[date] = []
     cur = start
     while cur <= end:
-        if cur.weekday() < 5:
-            days.append(cur)
+        days.append(cur)
         cur += timedelta(days=1)
     return days
 
@@ -118,6 +136,13 @@ def find_latest_bhavcopy_date(bhav_dir: Path) -> Optional[date]:
     return latest
 
 
+RECENT_DAYS = 7  # 404s for dates within this many days of today are not cached as holidays
+
+
+def is_recent(d: date, today: Optional[date] = None) -> bool:
+    return (today or date.today()) - d <= timedelta(days=RECENT_DAYS)
+
+
 def download_bhavcopies(
     nse: NSESession,
     dates: Iterable[date],
@@ -135,7 +160,7 @@ def download_bhavcopies(
         if not force and target.exists() and target.stat().st_size > 100:
             stats["skipped_existing"] += 1
             continue
-        if iso in known_404:
+        if iso in known_404 and not is_recent(d):
             stats["skipped_404"] += 1
             continue
 
@@ -146,13 +171,20 @@ def download_bhavcopies(
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_bytes(resp.content)
                 stats["downloaded"] += 1
+            elif resp.status_code == 404 and is_recent(d):
+                # Recent date: the file may simply not be published yet. Do not cache it as a
+                # holiday; the next daily run retries it.
+                stats["recent_404_not_cached"] = stats.get("recent_404_not_cached", 0) + 1
             elif resp.status_code == 404:
-                append_date(cache_404, iso)
-                known_404.add(iso)
+                if iso not in known_404:
+                    append_date(cache_404, iso)
+                    known_404.add(iso)
                 stats["new_404"] += 1
             else:
                 print(f"[bhavcopy] {iso}: unexpected HTTP {resp.status_code} ({len(resp.content)}B)", file=sys.stderr)
                 stats["errors"] += 1
+        except AccessRefused:
+            raise
         except Exception as exc:
             print(f"[bhavcopy] {iso}: error {exc}", file=sys.stderr)
             stats["errors"] += 1
@@ -180,7 +212,7 @@ def download_indices(
         if not force and target.exists() and target.stat().st_size > 100:
             stats["skipped_existing"] += 1
             continue
-        if iso in known_404:
+        if iso in known_404 and not is_recent(d):
             stats["skipped_404"] += 1
             continue
 
@@ -191,13 +223,20 @@ def download_indices(
                 target.parent.mkdir(parents=True, exist_ok=True)
                 target.write_text(resp.text, encoding="utf-8")
                 stats["downloaded"] += 1
+            elif resp.status_code == 404 and is_recent(d):
+                # Recent date: the file may simply not be published yet. Do not cache it as a
+                # holiday; the next daily run retries it.
+                stats["recent_404_not_cached"] = stats.get("recent_404_not_cached", 0) + 1
             elif resp.status_code == 404:
-                append_date(cache_404, iso)
-                known_404.add(iso)
+                if iso not in known_404:
+                    append_date(cache_404, iso)
+                    known_404.add(iso)
                 stats["new_404"] += 1
             else:
                 print(f"[index] {iso}: unexpected HTTP {resp.status_code}", file=sys.stderr)
                 stats["errors"] += 1
+        except AccessRefused:
+            raise
         except Exception as exc:
             print(f"[index] {iso}: error {exc}", file=sys.stderr)
             stats["errors"] += 1
@@ -221,11 +260,17 @@ def download_yahoo_nifty50(start: date, end: date, out_dir: Path) -> dict:
         df.columns = [c[0] for c in df.columns]
     df = df.reset_index()
     date_col = "Date" if "Date" in df.columns else df.columns[0]
+    # Merge with the existing file by date, so an incremental run (which asks Yahoo only
+    # for the new dates) never truncates the 2009+ history.
+    csv_mod = __import__("csv")
+    merged: Dict[str, list] = {}
+    if target.exists():
+        with open(target, newline="", encoding="utf-8") as f:
+            for old_row in csv_mod.DictReader(f):
+                merged[old_row["date"]] = [old_row[k] for k in ("date", "open", "high", "low", "close", "volume", "source")]
     rows_written = 0
-    with open(target, "w", newline="", encoding="utf-8") as f:
-        w = __import__("csv").writer(f)
-        w.writerow(["date", "open", "high", "low", "close", "volume", "source"])
-        for _, r in df.iterrows():
+    fetched = []
+    for _, r in df.iterrows():
             c = r.get("Close")
             if c is None or c != c:
                 continue
@@ -235,7 +280,7 @@ def download_yahoo_nifty50(start: date, end: date, out_dir: Path) -> dict:
             h = r.get("High")
             l = r.get("Low")
             v = r.get("Volume")
-            w.writerow([
+            merged[iso] = [
                 iso,
                 f"{float(o):.2f}" if o == o else f"{float(c):.2f}",
                 f"{float(h):.2f}" if h == h else f"{float(c):.2f}",
@@ -243,9 +288,16 @@ def download_yahoo_nifty50(start: date, end: date, out_dir: Path) -> dict:
                 f"{float(c):.2f}",
                 int(float(v)) if v == v else 0,
                 "yahoo_nsei",
-            ])
+            ]
             rows_written += 1
-    return {"rows": rows_written, "path": str(target)}
+    tmp = target.with_suffix(".csv.tmp")
+    with open(tmp, "w", newline="", encoding="utf-8") as f:
+        w = csv_mod.writer(f)
+        w.writerow(["date", "open", "high", "low", "close", "volume", "source"])
+        for k in sorted(merged):
+            w.writerow(merged[k])
+    tmp.replace(target)
+    return {"rows": rows_written, "rows_in_file": len(merged), "path": str(target)}
 
 
 def download_corp_actions(
@@ -256,22 +308,18 @@ def download_corp_actions(
     to_date: date,
     out_dir: Path,
     force: bool = False,
+    refresh: bool = False,
 ) -> dict:
     ca_dir = out_dir / "corp_actions"
     ca_dir.mkdir(parents=True, exist_ok=True)
-    nse.warmup_nse()
 
-    headers = {
-        "Referer": "https://www.nseindia.com/companies-listing/corporate-filings-actions",
-        "Accept": "application/json, text/plain, */*",
-    }
     f_str = from_date.strftime("%d-%m-%Y")
     t_str = to_date.strftime("%d-%m-%Y")
 
     stats = {"downloaded": 0, "skipped_existing": 0, "empty": 0, "fallback_used": 0, "errors": 0}
     for sym in sorted(set(symbols)):
         target = ca_dir / f"{sym}.json"
-        if not force and target.exists():
+        if not force and not refresh and target.exists():
             stats["skipped_existing"] += 1
             continue
 
@@ -284,10 +332,10 @@ def download_corp_actions(
         for idx_c, cand in enumerate(candidates):
             url = (
                 "https://www.nseindia.com/api/corporates-corporateActions"
-                f"?index=equities&symbol={cand}&from_date={f_str}&to_date={t_str}"
+                f"?index=equities&symbol={quote(cand, safe='')}&from_date={f_str}&to_date={t_str}"
             )
             try:
-                resp = nse.get(url, headers=headers)
+                resp = nse.get(url)
                 if resp.status_code == 200:
                     payload = resp.json()
                     if isinstance(payload, list) and payload:
@@ -299,6 +347,8 @@ def download_corp_actions(
                 else:
                     print(f"[corp_actions] {cand}: HTTP {resp.status_code}", file=sys.stderr)
                     had_error = True
+            except AccessRefused:
+                raise
             except Exception as exc:
                 print(f"[corp_actions] {cand}: error {exc}", file=sys.stderr)
                 had_error = True
@@ -306,7 +356,17 @@ def download_corp_actions(
 
         if had_error and not combined:
             stats["errors"] += 1
-            continue
+            continue  # keep any existing file; the next run retries
+        if refresh and not combined and target.exists():
+            try:
+                prev = json.loads(target.read_text(encoding="utf-8")).get("actions", [])
+            except Exception:
+                prev = []
+            if prev:
+                # Never replace a non-empty history with an empty answer.
+                stats["refresh_kept_previous_nonempty"] = stats.get("refresh_kept_previous_nonempty", 0) + 1
+                nse._sleep()
+                continue
 
         record = {
             "canonical_symbol": sym,
@@ -316,7 +376,9 @@ def download_corp_actions(
             "fetched_at": datetime.now().isoformat(timespec="seconds"),
             "actions": combined,
         }
-        target.write_text(json.dumps(record, indent=2), encoding="utf-8")
+        tmp = target.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(record, indent=2), encoding="utf-8")
+        tmp.replace(target)
         if combined:
             stats["downloaded"] += 1
         else:
@@ -340,8 +402,13 @@ def main() -> int:
     )
     ap.add_argument("--symbols", help="Comma-separated canonical symbols for corp-actions (default: all Nifty 100 members + NIFTYBEES)")
     ap.add_argument("--membership", default=str(default_membership_path()), help="Path to membership_nifty100.csv")
-    ap.add_argument("--delay", type=float, default=0.35, help="Polite delay between requests in seconds (default: 0.35)")
+    ap.add_argument("--delay", type=float, default=0.5, help="Polite delay between requests in seconds (minimum 0.3, default: 0.5)")
     ap.add_argument("--force", action="store_true", help="Re-download existing files and retry cached 404s")
+    ap.add_argument(
+        "--refresh-corp-actions",
+        action="store_true",
+        help="Re-fetch corporate actions even if cached; replace a file only when the fetch succeeds",
+    )
     args = ap.parse_args()
 
     out_dir = Path(args.out)
@@ -397,15 +464,31 @@ def main() -> int:
         ca_start = min(start_date, date(2009, 1, 1))
         print(f"Downloading NSE corporate actions for {len(target_syms)} symbols ({ca_start} .. {end_date})...")
         summary["corp_actions"] = download_corp_actions(
-            nse, target_syms, canon_to_aliases, ca_start, end_date, out_dir, force=args.force
+            nse, target_syms, canon_to_aliases, ca_start, end_date, out_dir, force=args.force,
+            refresh=args.refresh_corp_actions,
         )
         print("  corp_actions:", summary["corp_actions"])
 
+    summary["http_client"] = "requests (plain), User-Agent " + USER_AGENT
+    summary["requests_total"] = len(nse.request_log)
+    summary["status_counts"] = {}
+    for rec in nse.request_log:
+        k = str(rec["status"])
+        summary["status_counts"][k] = summary["status_counts"].get(k, 0) + 1
     manifest = out_dir / "download_manifest.json"
     manifest.write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(f"Manifest saved to {manifest}")
-    return 0
+    errors = sum(v.get("errors", 0) for v in summary.values() if isinstance(v, dict))
+    return 1 if errors else 0
+
+
+def run() -> int:
+    try:
+        return main()
+    except AccessRefused as exc:
+        print(f"STOPPED: NSE refused a plain request: {exc}. Not working around it; report it.", file=sys.stderr)
+        return 3
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    raise SystemExit(run())

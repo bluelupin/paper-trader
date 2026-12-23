@@ -2,13 +2,13 @@
 
 This tool downloads **daily** NSE equity prices, corporate actions, and Nifty 50 index closes automatically — with **no broker login, no API key, and no manual daily token**. It replaces the manual Kite daily download (`tools/kite_download/`) for the swing-trading research in `handshake/reviews/2026-12-06.md`.
 
-Raw data stays out of the repo (`nse_daily/` is gitignored).
+Raw data stays out of the repo: it is written to `/home/box/paper-trader/data/nse_daily/`, outside the git checkout (`nse_daily/` is also gitignored).
 
 ---
 
 ## Why NSE bhavcopies instead of Kite daily
 
-1. **Fully automatic:** public read-only files on `nsearchives.nseindia.com` and `www.nseindia.com`, fetched with `curl_cffi` (Chrome impersonation). No browser login, no expiring token, ₹0 cost.
+1. **Fully automatic:** public read-only files on `nsearchives.nseindia.com` and `www.nseindia.com`, fetched with a plain Python `requests` client, an honest User-Agent (`paper-trader-nse-download/1.0`) and polite pacing (at least 0.3 s, default 0.5 s between requests). No browser impersonation (review 2026-12-23). If NSE answers 401/403 or a block page, the run stops with exit code 3 and reports the URL; it does not work around the refusal. No browser login, no expiring token, ₹0 cost.
 2. **Fixes survivorship bias:** NSE bhavcopies contain every stock that traded on that day, including all **25 delisted/merged Nifty 100 names** (HDFC, CAIRN, RANBAXY, MINDTREE, IDFC, TATAMTRDVR, etc.) that Kite marks `MISSING`.
 3. **Resumable & incremental:** skips already-downloaded files and caches market-holiday 404s so daily updates take only a few seconds.
 
@@ -47,22 +47,22 @@ NSE bhavcopy prices are **unadjusted** (even `PREVCLOSE` on a split/bonus ex-dat
 python3 tools/nse_download/nse_download.py \
   --dates 2009-01-12,2010-08-17,2010-08-18,2015-06-15,2019-12-18,2019-12-19,2023-07-19,2023-07-20,2024-07-05,2024-07-08,2026-12-18 \
   --symbols RELIANCE,HDFCBANK,INFY,HDFC,ITC,TCS,ICICIBANK,SBIN,NIFTYBEES,CAIRN,RANBAXY,MINDTREE \
-  --out nse_daily_sample
+  --out /home/box/paper-trader/data/nse_daily_sample
 
-python3 tools/nse_download/adjust_and_validate.py --in nse_daily_sample
+python3 tools/nse_download/adjust_and_validate.py --in /home/box/paper-trader/data/nse_daily_sample
 ```
 
 ### 2. Full historical backfill (2009-01-01 to present; ~25–35 minutes, resumable)
 ```bash
-python3 tools/nse_download/nse_download.py --start 2009-01-01 --end 2026-12-22 --out nse_daily
-python3 tools/nse_download/adjust_and_validate.py --in nse_daily
+python3 tools/nse_download/nse_download.py --start 2009-01-01 --end 2026-12-22 --out /home/box/paper-trader/data/nse_daily
+python3 tools/nse_download/adjust_and_validate.py --in /home/box/paper-trader/data/nse_daily
 ```
 
-### 3. Daily incremental update (after market close)
+### 3. Daily incremental update (after market close; review 2026-12-23 gate 6)
 ```bash
-python3 tools/nse_download/nse_download.py --incremental --out nse_daily
-python3 tools/nse_download/adjust_and_validate.py --in nse_daily --skip-crosscheck
+python3 tools/nse_download/daily_update.py
 ```
+Runs, in order: incremental bhavcopy/index/Yahoo download, corporate-action refresh, NIFTY 50 TRI update (`tri_download.py --incremental`), and `adjust_and_validate.py --skip-crosscheck`. Each step is retried up to 3 times (`--attempts`, `--backoff`); an NSE refusal (exit 3) is not retried. Every run appends to `/home/box/paper-trader/data/nse_daily/logs/daily_update.log`.
 
 ### 4. Unit tests
 ```bash
