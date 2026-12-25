@@ -1,20 +1,44 @@
-# Watchlist for Fri 18 Dec 2026 (updated Fri 18 Dec ~07:45 IST)
-Prices: Yahoo daily bars (Thu 17 Dec close / H / L). Volume ratio = Thu volume vs 10-day average. Direction is context only. The 30-min breakout + VWAP rules (research/techniques.md) decide after the open. No entry zones.
+# Watchlist for Thursday, 24 Dec 2026 (Overnight Update — 24 Dec 2026, ~07:45 IST)
 
-**Market backdrop (Fri overnight):** US surged (S&P +3.19%, Nasdaq +4.14%, Dow +2.21%, VIX 20.38) and Europe snapped its 5-day drop (STOXX +1.20%; ECB +25 bps, BoE held), Asia green (Nikkei +1.23%, TAIEX +1.30%). **Offsets:** US 10Y yield hit 4.99% (+9 bps), Brent spiked to ~$87.5–89.5/bbl on West Asia tanker attacks, USD/INR ~92.20–92.28, and US futures are red ahead of the **BoJ decision (~08:30 IST, +25 bps hike expected)**. GIFT Nifty 25,753 (−0.21% vs its prev close; implied open ~25,606 vs Thu close 25,660.25) — mixed/flat-to-soft start indicated; recheck after BoJ. **Key IT reversal:** Accenture reversed its +8% pre-market pop to close **−3.13% ($213.98)** on trimmed FY EPS guide; **INFY ADR flat ($11.93, +0.34%)**. **Fri F&O ban (5):** SAIL, BANDHANBNK (new), KAYNES, AMBUJACEM, MANAPPURAM.
+Rulebook reminder (adopted 5 Nov / Phase 3 from 30 Nov, `research/techniques.md`): **Direction is decided after the open by the 30-minute opening-range breakout (Setup A, priority) and VWAP rules (Setup B, probation). No pre-market entry zones.** Verify ≥2× relative volume after open.
 
-1. **BSE** (Nifty 50 / F&O) — close 3,953.00 | H 4,037.00 / L 3,923.00 | −2.11%, 1.24×. Catalyst: **Raised Sensex/Bankex options transaction fees +9.2% (₹3,250 → ₹3,550/cr, matching NSE) from 1 Jan 2027**, cut cash fees ~20% (BSE circulars 17 Dec). Core revenue tailwind after Thu drop. Direction context: up-bias. **Gap risk: high (expect gap-up; wait for 30-min range).**
-2. **PAYTM** (F&O) — close 1,660.80 | H 1,662.40 / L 1,626.00 | +0.63%, 0.72×. Catalyst: **Allahabad HC stayed ₹703.66 cr GST demand on JV First Games Technology** (Reg 30 filing 17 Dec; company notes non-consolidated / no incremental P&L impact). Direction context: up-bias, watch for gap-and-fade. **Gap risk: moderate-to-high.**
-3. **KEC** (mid cap) — close 296.60 | H 297.75 / L 291.35 | +0.73%, 0.13×. Catalyst: **Won ₹2,135 cr new orders** across T&D, Civil, Cables (YTD >₹17,000 cr; NSE filing 17 Dec). Direction context: up-bias momentum. **Gap risk: moderate (confirm volume surge after 9:15; Thu vol was very thin).**
-4. **INDIGO** (Nifty 50 / F&O) — close 5,710.00 | H 5,739.00 / L 5,616.00 | −1.55%, 1.28×. Catalyst: **Double headwind** — reports Adani Group is in airline talks with co-founder Rakesh Gangwal (source-based) + Brent crude spiking to ~$87.5–89.5/bbl. Direction context: down-bias / two-way. **Gap risk: moderate (gap-down risk).**
-5. **OIL** (F&O) — close 423.60 | H 424.35 / L 413.10 | +1.01%, 1.34×. Catalyst: **Brent crude >3% two-day rally ($87.5–89.5/bbl)** on West Asia tanker attacks + upstream PSU focus alongside ONGC Videsh/Reliance Venezuela deal. Closed near high. (ONGC 215.50, +0.46%, 0.82× is backup.) Direction context: up-bias. **Gap risk: moderate.**
-6. **INFY** (Nifty 50) — close 1,095.20 | H 1,117.50 / L 1,093.40 | −2.89%, 0.82×. Catalyst: **Accenture reversed to −3.13%** (FY EPS guide trimmed on FX) and **INFY ADR closed flat ($11.93, +0.34%)** — relief gap-up thesis is off. 3-day IT slide intact; closed near low. Direction context: two-way / down-leaning. **Gap risk: low-to-moderate.**
-7. **TCS** (Nifty 50) — close 2,495.00 | H 2,560.00 / L 2,482.00 | −2.62%, 1.04×. Catalyst: same Accenture reversal read-across as INFY. (HCLTECH 1,433.50, −1.95%, is backup IT name.) Direction context: two-way / down-leaning. **Gap risk: low-to-moderate.**
-8. **ZYDUSLIFE** (Nifty 200 / F&O) — close 1,333.50 | H 1,357.10 / L 1,238.10 | +6.41%, **5.05×**. Catalyst: Day 2 after Health Canada accepted Keytruda biosimilar for review; 52-week high. Direction context: two-way; fade risk after big move on long-dated catalyst. **Gap risk: low.**
-9. **HONASA** (mid cap) — close 558.85 | H 572.00 / L 530.00 | +5.87%, **19.10×**. Catalyst: Thu 9.78% block confirmed (Peak XV sold @ ₹512.06; Motilal Oswal MF ₹725 cr + SBI/Franklin/ICICI Pru/Mirae/MS bought). Direction context: day-2 follow-through or fade; volume will normalize from 19×. **Gap risk: low.**
-10. **PATANJALI** (F&O) — close 313.00 | H 339.90 / L 299.20 | −5.15%, **5.20×**. Catalyst: Sell-the-news after ₹965 cr buyback (max ₹400); 52-week low 299.20 intraday + heavy Graviton bulk churn (~₹265 cr each side). Direction context: two-way. **Gap risk: low.**
-11. **APLAPOLLO** (F&O) — close 1,670.00 | H 1,674.90 / L 1,584.60 | +5.05%, **3.96×**. Catalyst: BofA bulk buy + Graviton ₹302 cr churn Thu; closed at high. **Confirmed NOT in Fri F&O ban (91.16% MWPL, below 95% trigger, still close).** Direction context: up-bias momentum. **Gap risk: low.**
-12. **SIEMENS** (F&O) — close 3,807.00 | H 4,064.40 / L 3,787.10 | +1.12%, **13.6×**. Catalyst: 4th up day spiked ~8% then rejected hard (long upper wick); no filing. Direction context: two-way, fade-leaning; Livemint notes 3,790–3,800 support. **Gap risk: low.**
+**Overnight & Session Context:**
+- **Global cues mixed/supportive:** Wall Street rallied Wed (S&P 500 +0.82%, Nasdaq +1.14% on AI/tech rebound, Dow +0.65% above 50,000; VIX 15.68, −9.63%) and Europe surged (DAX +2.01%, CAC +1.63%, FTSE +1.43%). **However, US Nov Core PCE hit a 3-yr high of 3.4% YoY** (headline 3.8%, Q3 GDP 4.3%), lifting **US 10Y yield to 5.03%**. Asia is mixed on Christmas Eve (Hang Seng +1.43%, KOSPI +2.07%, Nikkei −0.77%, Taiwan −1.84%).
+- **GIFT Nifty & Open:** Trading at **25,469.00 (−53.00 / −0.21% @ 07:41 IST, giftniftytoday.com / NSE IX)**, implying a ~−54 pt negative open near **25,472** vs Wed's closing-auction-spiked Nifty 50 close of **25,526.00** (India VIX **13.07**). **NSE is closed tomorrow (Fri 25 Dec, Christmas)** — watch for thinner holiday liquidity and early profit-taking.
+- **Macro:** **Brent crude `BZ=F` down to $88.35/bbl** (-2.54%; well off Tue's $93.90), **USD/INR 92.83** (+0.09%), **US 10Y 5.03%**.
+- **NSE F&O Ban (verified 24 Dec, NSE / DalalOS — SKIP):** **AMBUJACEM, BANDHANBNK, KAYNES, MANAPPURAM, SAIL**.
+- **Watchlist changes vs Wed evening:** **Added BEL** (fresh ₹1,035 cr order win) and **IIFL** (Bombay HC stay on penalty, 1.95× Wed vol). **Dropped ETERNAL** (thin 0.74× vol, no fresh overnight catalyst) and **CIPLA** (no fresh overnight catalyst).
 
-Dropped from Thu evening: **ITC** (no catalyst found; weakest on list), **LUPIN** (no stock-specific catalyst; ZYDUSLIFE covers pharma).
-Reviewed, not added: **VOLTAMP** (₹341 cr GETCO LOI, but ₹9,468.50/sh is too large to size on ₹10k paper capital), **E2E** (2nd NVIDIA B200 cluster; thinner liquidity, −1.57% Thu), **TMPV** (routine up to ₹35k Jan 2027 price hike), **ADANIENT** (unconfirmed airline talks, 0.85× vol), **AMBUJACEM** (Orient Cement merger sanctioned, but in F&O ban), **COFORGE** (HDFC Sec Buy offset by ACN reversal), **TATASTEEL** (routine NCLT order), **SHALPAINTS** (illiquid small cap).
+*All NSE prices from Yahoo Finance (`.NS`, Wed 23 Dec 2026 daily bar).*
+
+1. **BEL** *(NEW — Nifty 50 / F&O, 10.13M 10d avg vol)* — Close **₹423.95** | Prev H **₹426.75** / L **₹418.50** | −0.48%, 0.91× 10d vol (9.22M sh).
+   - **Catalyst:** Fresh overnight order win — received additional orders worth **₹1,035 crore** since Dec 10 disclosure (LiveMint 07:21 IST, 24 Dec).
+   - **Gap risk & context (no entry zone):** **Moderate-to-high gap-up risk** at 9:15 IST on the headline. Do not chase an opening gap; wait for 30-min ORB and VWAP to confirm whether buyers hold or fade the gap.
+
+2. **BOSCHLTD** *(F&O — 1.26M 10d avg vol; ₹1,921 cr turnover Wed)* — Close **₹3,270.00** | Prev H **₹3,275.00** / L **₹2,765.00** | +19.48% adj, **5.04×** 10d avg vol (6.33M sh; 16% delivery).
+   - **Catalyst:** Post ex-date (Wed 23 Dec) for **5:1 stock split + 3:1 bonus**; surged nearly 20% on heavy speculative turnover (16% delivery).
+   - **Gap risk & context (no entry zone):** **High two-way gap risk** — sharp profit-taking gap-down or retail momentum gap-up equally possible after a +19.5% day. Strictly let 30-min ORB + VWAP decide direction.
+
+3. **INDIGO** *(InterGlobe Aviation — Nifty 50 / F&O, 0.85M 10d avg vol)* — Close **₹5,412.50** | Prev H **₹5,435.50** / L **₹5,322.00** | −1.11%, **2.75×** 10d vol (2.33M sh).
+   - **Catalyst:** **Brent crude fell further to $88.35/bbl** (down from $93.90 on Tue) on easing Iran-strike fears + US crude build — direct ATF/margin tailwind after a 6% weekly pullback.
+   - **Gap risk & context (no entry zone):** **Moderate gap-up risk** on crude relief; watch for gap-up exhaustion in thin holiday trade and require clean 30-min ORB + VWAP confirmation.
+
+4. **BPCL** *(Nifty 50 / F&O — 5.48M 10d avg vol)* — Close **₹293.55** | Prev H **₹296.15** / L **₹291.65** | −0.84%, 0.84× 10d vol (4.58M sh).
+   - **Catalyst:** Dual catalyst — **Brent crude drop to $88.35/bbl** boosts OMC marketing margins, vs overhang from Tamil Nadu's **₹3,306 cr proposed VAT penalty** (which BPCL is contesting; entire tax already deposited). *(Sector backup: **HINDPETRO** close ₹391.25.)*
+   - **Gap risk & context (no entry zone):** **Mild-to-moderate gap-up risk** on crude drop, tempered by tax dispute; let ORB + VWAP resolve direction.
+
+5. **TECHM** *(Nifty 50 / F&O — 5.05M 10d avg vol)* — Close **₹924.10** | Prev H **₹949.10** / L **₹919.65** | −2.80%, 0.78× 10d vol (3.94M sh).
+   - **Catalyst:** **#1 Nifty 50 loser** Wed as Nifty IT fell −1.28% (TCS −1.30%). Overnight US cues are sharply split: **Nasdaq rallied +1.14%** (AI rebound; **INFY ADR -1.16%**, **WIT ADR -1.42%**), while **US Core PCE hit 3.4% YoY** and **10Y yield rose to 5.03%**.
+   - **Gap risk & context (no entry zone):** **Moderate two-way gap risk** (Nasdaq +1.14% AI rally vs weak INFY −1.16% / WIT −1.42% ADRs and rate-hike overhang from hot US PCE / 5.03% 10Y). Let 30-min ORB + VWAP decide whether IT bounces or extends Wed's breakdown.
+
+6. **RVNL** *(Rail Vikas Nigam — F&O, 5.16M 10d avg vol)* — Close **₹184.08** | Prev H **₹187.00** / L **₹179.61** | +1.37%, **1.53×** 10d vol (7.89M sh).
+   - **Catalyst:** **Board meets today (Thu 24 Dec 2026)** to consider an **interim dividend** (NSE filing / Strota); volume already expanded to 1.53× Wed.
+   - **Gap risk & context (no entry zone):** **Low opening gap risk, high intraday headline-spike risk** around the board outcome. Require clean ORB + VWAP confirmation and watch volume.
+
+7. **IIFL** *(NEW — IIFL Finance, 6.93M 10d avg vol)* — Close **₹469.25** | Prev H **₹471.10** / L **₹442.05** | +5.66%, **1.95×** 10d vol (13.54M sh).
+   - **Catalyst:** Exchange filing (23 Dec, Strota) confirmed **Bombay High Court stayed proceedings** on a proposed penalty; stock surged +5.66% on 1.95× volume Wed, reversing Tue's 6×-volume drop.
+   - **Gap risk & context (no entry zone):** **Moderate two-way gap risk** after back-to-back high-volume swings; wait for 30-min ORB + VWAP to confirm continuation vs fade.
+
+8. **MAHABANK** *(Bank of Maharashtra — F&O, 50.57M 10d avg vol)* — Close **₹89.90** | Prev H **₹89.96** / L **₹84.53** | +6.55%, **1.29×** 10d vol (64.98M sh; 2.5× 50d avg; 21% delivery).
+   - **Catalyst:** Led **Nifty PSU Bank (+0.92%)** Wed with a +6.55% snapback near day's high on heavy intraday turnover (21% delivery).
+   - **Gap risk & context (no entry zone):** **Low-to-moderate gap risk**; two-way momentum/fade candidate if volume stays ≥2× after open.

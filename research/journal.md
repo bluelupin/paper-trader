@@ -1738,3 +1738,287 @@ Fri 18 Dec is a normal NSE session (next NSE holiday: Fri 25 Dec).
 
 **Watchlist changes:** Added **BSE** (options fee hike +9.2%), **PAYTM** (₹704 cr GST stay), **KEC** (₹2,135 cr orders), **OIL** (Brent >$87.5–89.5 + Venezuela upstream cue), and **INDIGO** (crude spike + Adani–Gangwal airline report). Updated **INFY** & **TCS** (ACN reversed to −3.13%, INFY ADR flat +0.34% — relief gap-up off). Updated **APLAPOLLO** (confirmed NOT in Fri F&O ban). Dropped **ITC** and **LUPIN** (no stock-specific catalyst). Gap-risk notes added in watchlist.md.
 **Gaps:** Brent differs between Yahoo (87.44) and giftniftytoday/Exa (89.42–89.48). GIFT Nifty change differs by reference close (giftniftytoday −0.21% vs MC +0.30%). Adani–Gangwal talks are source-based, not a filing. BoJ decision (~08:30 IST) still ahead; recheck GIFT Nifty and USD/JPY near 08:45–09:00 IST.
+
+
+## 2026-12-20 (Sun) evening research for Mon 21 Dec (routine run ~19:01–19:10 IST)
+Mon 21 Dec is a normal NSE session. Shortened 4-day trading week ahead: next NSE holiday is **Fri 25 Dec (Christmas)** (NSE India holiday calendar, checked 20 Dec ~19:05 IST).
+
+**Close (Fri 18 Dec, India):**
+- **Nifty 50:** 25,728.55 (+68.30 pts, +0.27%), O 25,709.60 / H 25,819.60 / L 25,543.30 (Yahoo `^NSEI` daily bar 20 Dec ~19:05 IST; aftermarkets.in & Moneycontrol Closing Bell agree).
+- **Sensex:** 83,654.40 (+67.85 pts, +0.08%), O 83,694.27 / H 83,987.30 / L 83,170.22 (Yahoo `^BSESN`; aftermarkets.in).
+- **Bank Nifty:** 63,909.60 (+0.52%), H 64,037.00 / L 63,229.00 (Yahoo `^NSEBANK`).
+- **India VIX:** 13.39 (−5.44%, −0.77 pts) (Yahoo `^INDIAVIX`; aftermarkets.in).
+- **Sectors (Yahoo daily bars 20 Dec ~19:05 IST; aftermarkets.in):** Leaders — **PSU Bank +3.13%** (9,575.10; reports govt plans to raise PSU bank FII cap from 20% to 49%), **Pharma +1.48%** (31,693.90; India–US interim trade deal secured duty-free access for Indian generics), **IT +1.35%** (32,692.70), FMCG +0.45%, Metal +0.41%, Energy +0.31%. Laggards — **Realty −1.83%** (929.70), Media −0.46% (aftermarkets.in), Auto −0.14%.
+- **Breadth (NSE, 18 Dec close; aftermarkets.in):** Nearly flat — 1,813 advances vs 1,832 declines, 104 unchanged (A/D 0.99 vs 20-day median 0.89). By size: Large 63/36, Mid 95/54, Small 1,151/1,545. 102 new 52-week highs vs 239 new 52-week lows.
+
+**FII / DII Flows (Provisional, Fri 18 Dec, NSE+BSE; aftermarkets.in / exchange data):**
+- **FIIs:** Net buyers **+₹4,126.17 cr** (Buy ₹34,773.36 cr / Sell ₹30,647.19 cr) — 5th straight session of net buying.
+- **DIIs:** Net sellers **−₹150.79 cr** (Buy ₹22,763.41 cr / Sell ₹22,914.20 cr). Combined net ~+₹3,975 cr.
+- **Passive Rebalancing (Fri 18 Dec close, effective Mon 21 Dec):** Sensex & FTSE rebalancing drove ~$1.77B gross passive flows across 44 stocks: **SHRIRAMFIN** replaced **TRENT** in Sensex (~$391M inflow vs ~$329M outflow; vol 8.35× and 14.68×), **BHARTIARTL** weight cut (~$46M outflow; vol 3.26×), FTSE additions included Vedanta Aluminium Metal (~$320M inflow) and SBI Funds Management (~$36M) (market reports 18 Dec).
+
+**Top Gainers & Losers (Liquid Nifty 50 / F&O, Fri 18 Dec; Yahoo daily bars ~19:05 IST):**
+- **Gainers:** BSE +9.21% (4,317.10, 5.39× — options fee hike), NATCOPHARM +5.56% (881.65, 7.91×), WELCORP +4.69% (2,333.30, 1.70×), SUNPHARMA +4.62% (2,170.80, 3.17×, 52W high), CIPLA +4.54% (1,589.50, 2.82×, 52W high), BANKBARODA +4.07% (303.00, 1.35×), LUPIN +3.76% (2,285.00, 2.71×), PNB +3.36% (148.70), ALKEM +3.31% (5,392.50, 3.90×), INDUSINDBK +3.02% (1,015.45, 2.36×).
+- **Losers:** WAAREEENER −8.28% (2,119.00, 13.37× — 52W low after PM Surya Ghar pause + JM Financial report on DCR solar module price collapse), ITCHOTELS −2.40% (199.94), PRESTIGE −2.31% (1,659.70), INDIGO −2.24% (5,582.00, 2.71× — Adani–Gangwal airline talks report), BDL −1.99% (1,114.40), BHARTIARTL −1.75% (2,002.40, 3.26×), DLF −1.74% (793.00, 2.75×), AXISBANK −1.70% (1,405.40).
+
+**Global Cues (Fri 18 Dec close):**
+- **US:** Broad rally — S&P 500 7,301.33 (+1.46%), Nasdaq 24,888.18 (+1.92%, +7.7% over 3 sessions), Dow 49,574.63 (+1.23%) (Yahoo daily bars ~19:05 IST; CNBC / Reuters 18 Dec).
+- **BoJ:** Hiked 25 bps to 1.50% (31-year high, 7–2 vote) on Fri 18 Dec as expected, signalling more tightening ahead; Nikkei 225 closed 60,482.35 (+1.20%) (Reuters 18 Dec; Yahoo `^N225`).
+- **Commodities & FX:** Brent crude source divergence — Yahoo `BZ=F` 18 Dec close **$87.80 (−2.07%)**, while Reuters/wire cited Brent settlement **$90.02 (+6.19% on the week)** on Iranian tanker attacks (recheck in morning overnight cues). Gold `GC=F` $3,677.90 (−1.52%). USD/INR **92.31** (Yahoo `INR=X`, 20 Dec).
+
+**After-Hours & Weekend News (Fri 18 Dec evening – Sun 20 Dec evening IST; CNBC TV18 20 Dec 17:46 IST, Moneycontrol, SEBI filings):**
+- **INDUSINDBK / KOTAKBANK:** RBI approved Kotak Mahindra Bank's proposal to acquire an aggregate holding of up to 9.99% of paid-up share capital or voting rights in IndusInd Bank (18 Dec; valid 1 year).
+- **DRREDDY:** USFDA issued a Complete Response Letter (CRL) on 18 Dec (SEBI filing 19 Dec) for abatacept biosimilar DRL_AB (IV infusion, biosimilar to BMS's Orencia); Bachupally EIR was still pending. Management previously valued abatacept at "hundreds of millions of dollars."
+- **PATANJALI:** Buyback committee put the ₹965 cr open-market buyback (max ₹400/sh) on hold on 18 Dec, two days after approval, citing sharp stock decline and SEBI Reg 15 minimum utilisation rules; terms to be revisited later.
+- **INDIGO:** Board approved agreements with CFM International (19–20 Dec) to buy 1,000+ LEAP-1A engines for 510 A320neo aircraft and set up a Bengaluru MRO facility (largest single LEAP order ever). Follows Fri's drop on Reuters report of Adani–Gangwal airline talks (IndiGo denied involvement/awareness).
+- **LUPIN:** Agreed to sell Brazilian subsidiary MedQuímica to Biolab & Co for $40M (expected close by June 30, 2027).
+- **AUROPHARMA:** Completed 70% acquisition of US supplements company Lightning Intermediate I LLC for $115.5M (EV $165M) on 18 Dec.
+- **Other / thinner or non-F&O:** Aditya Birla Real Estate (ABREL) ₹5,300 cr Noida project via Birla Estates JDA (thin vol ~89k/day); Gland Pharma USFDA EIR (thin vol ~216k/day); Bank of Maharashtra ₹92 cr cyber fraud; RailTel ₹316 cr order; Vedanta Aluminium board meet Tue 22 Dec for buyback + FTSE passive inflow.
+
+**NSE F&O Ban List (Mon 21 Dec; PhoenixScreener / Quantsapp, NSE close 18 Dec):**
+- **5 stocks in ban:** SAIL (109.71% MWPL), BANDHANBNK (94.11%), AMBUJACEM (91.79%), KAYNES (91.17%), MANAPPURAM (89.32%). No entries, no exits. Closest to ban: LICHSGFIN (93.90%), APLAPOLLO (90.33%).
+
+**Results, Corporate Actions & Macro Events (Mon 21 Dec & Week of 21–25 Dec):**
+- **Results / Corporate actions Mon 21 Dec:** No Nifty 50 / F&O earnings or ex-dividend/bonus/split actions on Mon 21 Dec. Upcoming: **GAIL** ₹5 interim dividend (ex-date Tue 22 Dec), **Bosch** 3:1 bonus & ₹10→₹2 split (ex-date Wed 23 Dec).
+- **IPOs Mon 21 Dec:** Carlsberg India, APPL Containers, Hotel Polo Towers, Ujin Pharma, Harit Industries (SME) close; Eco Fuel Systems opens.
+- **Macro:** India Nov core industries output (Mon 21 Dec, prior 10.9% YoY) & RBI ₹1 lakh cr 28-day repo auction (Mon 21 Dec). RBI Dec 2–4 MPC minutes already published Fri 18 Dec. US Q3 GDP & PCE inflation Wed 23 Dec; US early close Thu 24 Dec; NSE & US closed Fri 25 Dec (Christmas).
+
+**Ledger / Lessons Check:** Phase 3 rules (adopted 30 Nov; ledger last logged 4 Dec at ₹2,97,005.48) — Setup A (30m ORB) takes priority over Setup B (on probation); 2× relative volume filter is critical; avoid F&O-banned and thin-volume names; no pre-market entry zones — direction decided after 9:45 AM IST by 30-min breakout and VWAP.
+**Gaps:** Brent crude discrepancy ($87.80 Yahoo `BZ=F` vs $90.02 Reuters wire) and Monday morning GIFT Nifty / Asia open to be verified in the ~07:45 IST overnight cues run.
+
+## 2026-12-21 (Mon) overnight cues update (routine run ~07:35–07:45 IST)
+Mon 21 Dec is a normal NSE session (shortened 4-day week; next NSE holiday: Fri 25 Dec, Christmas).
+
+**US close (Fri 18 Dec; Yahoo daily bars + giftniftytoday.com 07:35 IST):** Broad Wall Street rally to end the week. **S&P 500 7,301.33 (+1.46%)**, **Nasdaq Composite 24,888.18 (+1.92%)**, **Dow Jones 49,574.63 (+1.23%)**. **CBOE VIX 17.39 (−14.67%)**.
+- **US Futures (Mon ~07:35 IST; giftniftytoday.com):** Flat to mildly softer ahead of the holiday-shortened week — S&P 500 futures 7,362.75 (−0.13%), Nasdaq 100 futures 28,070.50 (−0.17%), Dow futures 49,949.00 (−0.11%).
+- **Indian ADRs (Fri 18 Dec close; Yahoo):** **INFY $12.01 (+0.67%)**, **WIT $2.10 (+1.45%)**, **HDB $28.64 (−0.21%)**, **IBN $36.87 (−0.59%)**.
+
+**Europe close (Fri 18 Dec; Yahoo daily bars + Newsquawk):** Second straight broad gain led by tech (+1.9%) and energy (+1.7%). **FTSE 100 10,684.84 (+0.84%)**, **DAX 40 25,464.88 (+1.15%; Newsquawk 25,479, +1.21%)**, **CAC 40 8,154.31 (+0.99%)**, **Euro Stoxx 50 6,120.59 (+1.15%)**.
+
+**GIFT Nifty (Mon 21 Dec ~07:30–07:35 IST):** **25,816.50 (−0.03%)** on giftniftytoday.com @ 07:35 IST, implying a **flat Nifty 50 open near 25,721 (−8 pts vs Fri close 25,728.55)**. LiveMint (07:30 IST) quoted GIFT Nifty around **25,800–25,805 (+15.5 pts)**, pointing to a flat-to-mildly-positive start.
+
+**Asia open (Mon 21 Dec ~07:20–07:35 IST; Yahoo + giftniftytoday.com):** Broadly positive across Asia tracking Wall Street — **Nikkei 225 61,064.59 (+0.96%)**, **Hang Seng 22,171.94 (+0.75%)**, **KOSPI 5,188.66 (+0.74%)**, **Shanghai Composite 3,630.43 (+0.30%)**, **Taiwan Weighted 39,131.30 (+1.81%)**, **ASX 200 8,852.20 (+0.73%)**, **Straits Times 4,756.18 (+1.08%)**.
+
+**Crude, Rupee, US Bond Yields (Mon 21 Dec ~06:38–07:35 IST):**
+- **Crude:** Surged in early Asian trade as Iran stepped up tanker attacks (now targeting ship-to-ship transfers) and Houthis struck targets in Saudi Arabia (CNBC-TV18 06:38 IST). **Brent $90.62–$90.64 (+0.67%)** (giftniftytoday.com / CNBC-TV18; contract-month divergence: Yahoo `BZ=F` shows $88.36, −1.84% @ 07:25 IST); **WTI $81.30–$81.60 (+0.06% to +0.43%)** (Jan contract expiring Mon at $81.58). Negative cue for OMCs/aviation; positive for upstream (OIL, ONGC).
+- **Rupee (USD/INR):** Closed ~**92.38** on Fri 18 Dec (range 92.31–92.43, ~11 paise weaker on dollar firmness and debt outflows; Moneycontrol); trading **92.30–92.31** early Mon (Yahoo `INR=X` 92.295 @ 07:14 IST; giftniftytoday.com 92.31 @ 07:35 IST). **DXY 106.28 (−0.01%)**, **USD/JPY 161.70 (−0.05%)**.
+- **US 10Y Treasury Yield:** Closed **4.98%** on Fri 18 Dec (Yahoo `^TNX` 4.979%, +0.16%; US Treasury / Advisor Perspectives); **4.983% (+0.08%)** on giftniftytoday.com @ 07:35 IST — elevated near 5%, capping global rate-sensitive appetite.
+
+**Overnight / Weekend India News (checked ~07:35–07:40 IST; Moneycontrol, LiveMint, Hindu BusinessLine):**
+- **BPCL (fresh negative):** Tamil Nadu Commercial Taxes Dept issued 5 show-cause notices imposing penalties totalling **₹3,306.03 cr** (FY21–FY25 MS/HSD sales to other oil cos; written objections due 29 Dec) — compounded by Brent near $91. Fri close 297.20 (+0.64%, 2.16× vol, closed at day high).
+- **Alembic Pharmaceuticals (APLLTD; fresh positive):** USFDA final approval for **Vortioxetine Hydrobromide** tablets (generic Trintellix; **$1,395M** IQVIA US market for 12M ended Sep 2026; eligible for **180-day shared exclusivity**) + final approval for **Riociguat** tablets (generic Adempas). Fri close 1,121.00 (−0.42%, 0.87× vol; 10d avg 640k).
+- **Cohance Lifesciences (COHANCE; fresh negative):** USFDA classified Jaggaiahpet API facility (AP) as **Official Action Indicated (OAI)**; US sales from the site were <2% of FY26 consolidated revenue. Fri close 565.05 (−0.06%, 0.34× vol; 10d avg 2.23M).
+- **Previously logged Sun evening (confirmed in Mon morning press):** **INDUSINDBK / KOTAKBANK** (RBI cleared Kotak up to 9.99% stake in IndusInd); **DRREDDY** (USFDA CRL for abatacept biosimilar DRL_AB); **INDIGO** (1,000+ CFM LEAP-1A engine order + Bengaluru MRO; denied involvement in Adani–Gangwal talks — now also faces Brent ~$91 headwind); **PATANJALI** (₹965 cr buyback deferred/on hold); **LUPIN** ($40M MedQuímica Brazil sale); **AUROPHARMA** ($115.5M + $7M milestone for 70% of Lightning Intermediate I LLC); **GLAND** (USFDA EIR/VAI for Dundigal).
+- **Other corporate filings:** **Brigade Enterprises** Karnataka GST demand cut from ₹123 cr to ₹2.8 lakh (Fri close 579.35, thin avg vol ~264k); **Belrise Industries** to acquire Spain's Audeline Investments for €90.8M (aerospace/defence entry); **GE Shipping** contracted secondhand MR tanker (49,999 DWT); **United Drilling Tools** CFO resigned + 6-month ONGC ban (excludes 98% of supplies).
+- **Fri 18 Dec Bulk/Block Deals (NSE+BSE, ~178–185 deals, ~₹4,490 cr; Moneycontrol / FlashFinance):** **Lenskart** — Steadview Capital sold 1.15 cr sh (0.66%) at ₹710 (₹817.9 cr) to 13 institutions (ABSL, UTI, SBI, Axis, HDFC, Kotak MFs, Goldman Sachs, etc.; Fri close 729.30, 4.05× vol); **Five-Star Business Finance** — Peak XV exited 51.49L sh (1.74%) at ₹340.12 (₹175.15 cr), HDFC MF bought 40L sh; **Parag Milk Foods** — IFC sold 55L sh at ₹362 (₹199.1 cr), Kotak AMC bought 51.77L sh (₹187.4 cr); **Atomberg** — Fidelity bought 81.39L sh at ₹173.83 (₹141.5 cr); **Sambhv Steel Tubes** — Mahindra Manulife Small Cap bought 15L sh at ₹184 (₹27.6 cr).
+- **Regulatory:** **SEBI board meets tomorrow (Tue 22 Dec)** — expected to discuss halving SME IPO minimum lot to ₹1 lakh and easing/scrapping additional FPI disclosure rules (LiveMint / Hindu BusinessLine).
+- **NSE F&O Ban List (Mon 21 Dec; Quantsapp / Tietiy):** Unchanged 5 stocks — **SAIL** (109.71% MWPL), **BANDHANBNK** (94.11%), **AMBUJACEM** (91.79%), **KAYNES** (91.17%), **MANAPPURAM** (89.32%). Closest to ban: LICHSGFIN (93.90%), APLAPOLLO (90.33%).
+- **Results:** No major Nifty 50 / liquid F&O quarterly results scheduled today.
+
+**Watchlist changes:** Added **BPCL** (₹3,306 cr TN tax penalty SCNs + Brent ~$91 OMC squeeze), **OIL** (Brent surging toward $91 on Iran/Houthi escalation; closed at Fri high), **APLLTD** (USFDA final approval for $1.4B generic Trintellix w/ 180-day shared exclusivity + Riociguat), and **COHANCE** (USFDA OAI at Jaggaiahpet API plant). Retained all 9 fresh Sun-evening names (none stale) and added explicit gap-risk notes across the list.
+**Gaps:** Brent differs between CNBC-TV18/giftniftytoday ($90.62–$90.64) and Yahoo `BZ=F` ($88.36, contract-month difference). GIFT Nifty change differs slightly by reference close (giftniftytoday 25,816.50 / −0.03% vs LiveMint 25,805 / +15.5 pts). Recheck GIFT Nifty and Brent near 08:45–09:00 IST.
+---
+
+## 2026-12-21 (Monday) — Evening Research (for Tue 22 Dec 2026 NSE session)
+Updated: Mon 21 Dec 2026, ~19:15 IST | Tue 22 Dec is a regular NSE session (next holiday: Fri 25 Dec, Christmas).
+
+- **Market Close (Yahoo Finance NSE daily bars / Bajaj Broking & CNBC-TV18, 21 Dec ~16:00–18:50 IST):**
+  - **Nifty 50:** 25,562.55 (**−166.00 / −0.65%**; H 25,761.15 / L 25,532.85 — closed near day low, 1-month closing low, below 25,600).
+  - **Sensex:** 83,277.82 (**−376.58 / −0.45%**) per Bajaj Broking / CNBC-TV18 *(note: Yahoo `^BSESN` printed 83,165.62 / −0.58%, H 83,802.17 / L 83,109.14)*.
+  - **Nifty Bank:** 62,906.95 (**−1,002.65 / −1.57%**; H 63,918.45 / L 62,876.50), slipping below 63,000.
+  - **India VIX:** 13.61 (+1.68%; H 14.17 / L 13.23).
+  - **Broader market & breadth:** Nifty 50 breadth weak — **13 Adv / 37 Dec** (Yahoo Finance NSE closes; CNBC-TV18 noted ~40/50 red on headline close). **Nifty Midcap 100** −1.29% to 61,653.45 (83/100 red); **Nifty Smallcap 100** −0.91% to 19,822.50; 220 stocks hit 52-week lows (Bajaj Broking).
+  - **Sectors (Yahoo Finance NSE / HDFC Sky, 21 Dec 16:59 IST):** Broad selloff; **Nifty PSU Bank −4.30%** (9,163.15 — sharpest single-day fall in ~9 months on reports the 20%→49% PSU bank FDI hike may be referred to a parliamentary standing committee, Maharashtra MFI stress worries, and cybersecurity incidents at Bank of Maharashtra & Bank of India, both −6.5%), **Metal −1.61%**, **Pharma −1.47%** (Dr Reddy's USFDA CRL), **FMCG −1.11%**, **Energy −0.70%**, **Infra −0.58%**, **Auto −0.54%**, **Realty −0.07%**. Sole gainers: **Nifty IT +0.15%** (INFY +1.47%, WIPRO +1.50%) and **Defence +1.4%** (HAL +3.61% on Tejas Mk1A IAF induction reports; MAZDOCK +2.92%, BDL +2.26%).
+  - **Macro / Commodities (Yahoo Finance, 21 Dec ~19:00 IST):** Brent `BZ=F` $88.24 (−1.98%; spot/front-month reported near $90.60 intraday by HDFC Sky); USD/INR `INR=X` 92.36 (+0.07%).
+- **FII / DII Provisional Flows (Mon 21 Dec, CNBC-TV18 at 18:48 IST):**
+  - **FIIs:** Net sellers **₹9,429.67 crore** (reversing last week's buying streak; Fri 18 Dec was +₹4,126.17 cr). Heavily skewed by **GQG Partners' ~$1 bn (~₹10,682 cr) block sale in Adani Enterprises** (4.94 cr shares / ~3.5% equity; ET / Business Standard, 21 Dec).
+  - **DIIs:** Net buyers **₹7,654.64 crore** (Fri 18 Dec was −₹150.79 cr).
+- **Top Liquid Movers & Unusual Volume (Yahoo Finance NSE daily bars, 21 Dec):**
+  - *Gainers:* **APLLTD** +5.16% (1,178.80, 2.85× vol — USFDA generic Trintellix approval), **HAL** +3.61% (5,762.50, 5.51× vol — Tejas Mk1A induction), **MAZDOCK** +2.92% (1,904.00, 2.48× vol), **BDL** +2.26% (1,139.60, 1.54× vol), **TITAN** +1.70% (4,742.00, 1.22× vol), **BEL** +1.66% (426.15), **WIPRO** +1.50% (189.60), **INFY** +1.47% (1,115.00).
+  - *Losers:* **IIFL** −12.40% (458.30, 11.23× vol — ₹9,292 cr IT dept penalty notice), **LGEINDIA** −6.78% (1,664.60, 6.16× vol — copper rebound margin fears; biggest fall since Oct 2025 IPO), **WAAREEENER** −5.62% (2,000.00, 3.65× vol — PM Surya Ghar portal halt + JM Financial overcapacity downgrade), **BLUESTARCO** −5.09% (1,689.60, 1.82× vol), **LUPIN** −5.09% (2,168.70, 1.56× vol), **PNB** −5.03% (141.22), **ADANIENT** −5.03% (2,265.80, **47.82×** vol — 77.94M shares on GQG block deal), **BANKBARODA** −4.64% (288.95), **SUZLON** −4.42% (31.98, 2.01× vol), **DRREDDY** −4.24% (1,327.00, 3.13× vol — USFDA CRL for Abatacept biosimilar), **CANBK** −4.15% (124.17), **CIPLA** −4.02% (1,525.60).
+- **After-Hours News & Filings (21 Dec, Strota 18:58 IST / CNBC Awaaz 18:35 IST):**
+  - **IIFL Finance:** **Bombay High Court stayed the Income Tax department's penalty proceedings** until the tribunal decides on merits (major reversal catalyst after −12.4% intraday plunge).
+  - **Lupin:** Received **USFDA approval for Vortioxetine tablets (5/10/15/20 mg)** with eligibility for **180-day shared generic exclusivity**.
+  - **HCLTech:** Multi-year partnership extension with a Swedish commercial vehicle giant for AMS & AI-led SRE transformation.
+  - **ABB India:** Won ₹271 cr Indian Railways traction technologies order.
+  - **BEML:** Won ₹284.17 cr Ministry of Defence order for HMV 8×8 vehicles.
+  - **Shree Renuka Sugars:** Reported ransomware attack on its IT systems.
+  - **Capri Global Capital:** Raised ₹3,500 cr via QIP (−9.33% today).
+- **Corporate Actions & Results Due Tomorrow (Tue 22 Dec; Strota 18:58 IST):**
+  - **GAIL (India):** Ex-dividend **₹5/share** interim dividend tomorrow (22 Dec).
+  - No major Nifty 50 / liquid F&O quarterly earnings scheduled tomorrow.
+- **Upcoming Macro & Regulatory Events:**
+  - **SEBI Board Meeting tomorrow (Tue 22 Dec):** Expected to consider halving SME IPO minimum lot size to ₹1 lakh and easing/scrapping additional FPI disclosure rules (Hindu BusinessLine / Business Standard). Not a scheduled RBI/Budget intraday timestamp block, but monitor headlines for capital-market/brokerage & FPI-sensitive stocks.
+  - **US Macro (Helious calendar, week of 21 Dec):** Tue 22 Dec — ADP Employment 4-wk avg (8:15 AM ET), 20Y Bond & 5Y TIPS auctions (1:00 PM ET); major US data **Wed 23 Dec** (GDP & Core PCE at 8:30 AM ET / 19:00 IST).
+- **NSE F&O Ban List (Quantsapp, 18 Dec EOD file applied 21 Dec — Tue 22 Dec EOD update pending):** 5 stocks in ban — **SAIL** (109.71%), **BANDHANBNK** (94.11%), **AMBUJACEM** (91.79%), **KAYNES** (91.17%), **MANAPPURAM** (89.32%). Possible entrants: LICHSGFIN (93.90%), APLAPOLLO (90.33%). Recheck Tue 22 Dec ban list in the morning pre-market pass before 09:00 IST.
+- **Ledger & Lessons Check (`ledger.csv` / `research/lessons.md`):**
+  - Latest ledger closes (through 4 Dec) show equity at ₹2,97,005.48; Setup B on probation (18 trades, +₹39.66, decision at 20); slots 3–4 dragged P&L (−₹1,874.66 vs −₹1,119.86 in slots 1–2); longs 0/4 in latest week vs shorts winning on clean 2× RV breakdowns. Keep strict 2× opening-range relative volume filter, avoid chasing gap-stretched opens (especially **IIFL** / **LUPIN** on after-hours positive news), and skip F&O-ban names.
+
+## 2026-12-22 (Tue) overnight cues update (routine run ~07:36–07:45 IST)
+Tue 22 Dec is a normal NSE session (shortened 4-day week; next NSE holiday: Fri 25 Dec, Christmas). **Nifty 50 weekly F&O expiry today** (CNBC-TV18, 07:35 IST) and **SEBI Board meets today** (agenda: exchange/MII CEO tenure limits, proposed withdrawal of additional FPI disclosure rules, SME IPO framework review, IPO proceeds monitoring, AIF norms — Moneycontrol).
+
+**US close (Mon 21 Dec; Yahoo daily bars + AP News / ET Now):** Fourth straight gain (strongest 4-session run since Apr 2025) on holiday-thinned volumes (US closed Fri 25 Dec for Christmas). **S&P 500 7,349.16 (+0.66%)**, **Nasdaq Composite 25,017.28 (+0.52%)**, **Dow Jones 49,799.83 (+0.45%, +225.20 pts)**. **CBOE VIX 17.00 (−2.24%)**.
+- **US Futures (Tue ~07:36 IST; giftniftytoday.com):** Mildly positive — S&P 500 futures **7,423.75 (+0.12%)**, Nasdaq 100 futures **28,204.25 (+0.09%)**, Dow futures **50,288.00 (+0.16%)**.
+- **Indian ADRs (Mon 21 Dec close; Yahoo):** **INFY $12.13** (vs Fri $12.01, +1.00%), **WIT $2.12** (vs Fri $2.10, +0.95%), **HDB $28.56** (vs Fri $28.64, −0.28%), **IBN $36.69** (vs Fri $36.87, −0.49%) — mildly supportive for IT, soft for private banks.
+
+**Europe close (Mon 21 Dec; Yahoo daily bars + Morningstar):** Broadly higher following Wall Street. **FTSE 100 10,753.45 (+0.64%)**, **DAX 40 25,786.97 (+1.26%)**, **CAC 40 8,221.56 (+0.82%)**, **Euro Stoxx 50 6,160.26**.
+
+**GIFT Nifty (Tue 22 Dec ~06:55–07:36 IST):** **25,634.50 (−14.50 / −0.06% vs prev close 25,649.00; open 25,649.00, high 25,688.50, low 25,622.50)** on giftniftytoday.com @ 07:36 IST, implying a **flat Nifty 50 open near 25,547 (−15 pts vs Mon close 25,562.55)**. Earlier ET Now (06:55 IST) quoted 25,645 (+0.24%) and CNBC-TV18 (07:35 IST) flagged GIFT Nifty +40 pts vs spot reference — overall signalling a flat-to-muted start near the 25,500–25,550 support zone.
+
+**Asia open (Tue 22 Dec ~06:55–07:36 IST; NDTV Profit, ET Now, giftniftytoday.com, Yahoo):** Mixed after opening softer. **Nikkei 225** opened −0.23% to −0.35% (61,223.41, NDTV Profit) and recovered to **61,574.10 (+0.22%)** by 07:36 IST (giftniftytoday.com); **KOSPI −1.42% (5,215.19)** (NDTV Profit); **Hang Seng 22,277.08 (+0.28%)** (giftniftytoday.com); **ASX 200 8,896.00 (+0.23%)** (NDTV Profit); **Shanghai Composite 3,626.55 (+0.12%)** (Yahoo 07:21 IST).
+
+**Crude, Rupee, US Bond Yields (Tue 22 Dec ~06:55–07:36 IST):**
+- **Crude:** Elevated near $90–$91/bbl on escalating Strait of Hormuz / Middle East ship attacks (CNBC / CEOEconomy). **Brent $90.22 (−0.43%)** on giftniftytoday.com @ 07:36 IST (**$90.60** on ET Now @ 06:55 IST; Yahoo `BZ=F` contract $88.22); **WTI $81.31–$81.61** (Yahoo `CL=F` $81.31 / ET Now $81.61). Headwind for OMCs, aviation, paints; tailwind for upstream (ONGC, OIL).
+- **Rupee (USD/INR):** Closed **92.38 (−6 paise)** on Mon 21 Dec (ET Now); trading **92.36–92.37** early Tue (Yahoo `INR=X` 92.36 / giftniftytoday.com 92.37 @ 07:36 IST). **DXY 106.19 (+0.04%)** (ET Now 06:55 IST).
+- **US 10Y Treasury Yield:** Closed back above the 5% mark at **5.01%** on Mon 21 Dec (Yahoo `^TNX` 5.010%, +3.1 bps from Fri's 4.979%; CNBC 21 Dec) amid oil near $91 and holiday-thinned liquidity.
+
+**NSE F&O Ban List (Tue 22 Dec; Phoenix Screener / Moneycontrol):** Unchanged (5 stocks): **SAIL** (108.9% MWPL), **BANDHANBNK** (93.0%), **AMBUJACEM** (90.9%), **KAYNES** (89.3%), **MANAPPURAM** (89.1%). Near limit: LICHSGFIN (91.9%), APLAPOLLO (90.6%), IDEA (85.9%), PATANJALI (85.8%).
+
+**Overnight India News & Catalysts (checked ~07:35–07:45 IST; Moneycontrol 07:12 IST, ETMarkets 06:00 IST, CNBC-TV18 07:35 IST, NDTV Profit):**
+- **LAURUSLABS (fresh positive):** Jefferies upgraded to **Buy from Hold** and hiked TP **+60% to ₹3,350 from ₹2,100**, projecting 32% CDMO revenue CAGR over FY27–29 (rising to 50% of revenue by FY29), peptide commercialization over 12–18 months, and hiking FY27–29 EPS by 9–39% (NDTV Profit / CNBC-TV18). Mon close 2,690.60 (−1.07%, 0.60× vol).
+- **IIFL (mixed / two-way):** Following Mon's −12.40% plunge on the IT show-cause notice and after-hours **Bombay High Court stay** on penalty proceedings, the company approved allotment of **₹250 cr** secured NCDs (Series D40, 21 Dec), while CNBC-TV18 (07:35 IST) flagged a **JPMorgan downgrade** on IIFL Finance — setting up a sharp tug-of-war at open.
+- **BEML (fresh positive):** Received **₹284.17 cr order from the Ministry of Defence** for supply of HMV 8x8 vehicles (SEBI Reg 30 filing; Moneycontrol / ET), adding to Mon's sole green defence sector theme. Mon close 2,393.20 (−1.01%, 0.38× vol).
+- **LUPIN (confirmed positive):** After-hours USFDA ANDA approval for **Vortioxetine tablets** (5/10/15/20 mg; generic Trintellix) with eligibility for **180-day shared generic exclusivity** (Moneycontrol / ET).
+- **ADANIENT (bulk deal details):** NSE bulk deal data confirmed GQG Partners offloaded **3.07 cr shares (2.27% stake) for ₹6,702 cr** at a weighted avg of **₹2,183.57/sh** (Goldman Sachs GQG Int'l Opp Fund 2.22 cr shares / ₹4,838 cr; GQG EM Equity Fund 85.39L shares / ₹1,865 cr) (ET / Moneycontrol).
+- **NAZARA (promoter bulk deals):** Promoter Nitish Mittersain sold **60L shares (1.56%) for ₹225 cr** and Mitter Infotech LLP exited its entire **33.23L shares (0.86%) for ₹124.63 cr**, both at **₹375/sh** (total ~₹350 cr; BSE bulk data). Mon close 393.20 (+6.34% on **55.5×** vol, 31.80M shares).
+- **BANKINDIA (fresh negative):** Disclosed an **unauthorised access attempt** on the mobile app of subsidiary Bank of India (Uganda); Uganda mobile-banking DMZ temporarily suspended and investigation launched; bank says no material impact on domestic operations (Moneycontrol / ET). Already fell −6.51% on Mon to 160.80 (day low 160.61).
+- **Welspun Group (WELCORP, WELSPUNLIV, WELENT — fresh negative/watch):** Disclosed a cybersecurity incident impacting a segregated file server at group GCC entity Welspun Transformation Services (WTSL); main servers unaffected and no operational disruption reported (Moneycontrol / ET).
+- **Shree Renuka Sugars (RENUKA — fresh negative):** Disclosed a **ransomware attack**; assessing impact (Moneycontrol).
+- **Other corporate / brokerage notes:** **Sudarshan Chemical** board meets Thu 24 Dec to consider equity share buyback (Moneycontrol); **GE Shipping** contracted a newly built Suezmax tanker for H2 FY29 delivery (Moneycontrol); **Oberoi Realty** buying remaining stakes in JVs Homexchange (₹2.65 cr) and Moveup Real Estate (₹3) (ET); **GAIL** trades ex-dividend (₹5/sh) today; **Goldman Sachs** maintained Buy on Azad Engineering (TP ₹3,125) on $160.7M GE Steam Power extension (NDTV Profit).
+---
+
+## 2026-12-22 (Tuesday) — Evening Research (for Wed 23 Dec 2026 NSE session)
+Updated: Tue 22 Dec 2026, ~19:10 IST | Wed 23 Dec is a regular NSE session (next NSE holiday: Fri 25 Dec, Christmas).
+
+- **Market Close (Yahoo Finance NSE daily bars / BusinessToday & Moneycontrol, 22 Dec ~16:08–17:09 IST):**
+  - **Nifty 50:** 25,465.20 (**−97.35 / −0.38%**; H 25,609.55 / L 25,247.85) — second straight loss and close below 25,500, though recovered **+217 pts** off the intraday low (25,247.85) on weekly expiry day.
+  - **Sensex:** 82,831.56 (**−446.26 / −0.54%**; intraday low 82,152.71, down 1,125 pts before paring losses; BusinessToday 17:09 IST).
+  - **Nifty Bank:** 62,739.00 (**−167.95 / −0.27%**; H 63,053.55 / L 61,822.90; 6 Adv / 8 Dec).
+  - **India VIX:** 13.38 (−1.78%; H 13.90 / L 13.21).
+  - **Broader market & breadth:** Strongly bearish breadth despite the index rebound — **Nifty 50: 15 Adv / 35 Dec**; **Nifty 500: 121 Adv / 379 Dec** (A/D 0.32); **All-NSE: ~1,032 Adv / 2,632 Dec** (A/D ~0.39). **Nifty Midcap 100** −0.63%, **Nifty Smallcap 100** −1.15%.
+  - **Sectors (Moneycontrol / market close wrap, 22 Dec):** Gainers: **Pharma +0.75%**, **Healthcare +0.62%**, **IT +0.09%**, **PSU Bank +0.01%**. Losers: **Media −2.40%**, **Chemicals −1.80%**, **Financial Services −0.66%**, **FMCG −0.55%**, **Auto −0.46%** (1 Adv / 14 Dec), **Energy / Private Bank / Infra / Realty ~−0.5%**.
+  - **Macro / Commodities (Yahoo Finance, 22 Dec ~19:05 IST):** Brent `BZ=F` **$91.28** (+0.74%; H $92.02 / L $88.13 — elevated above $91/bbl weighing on sentiment); USD/INR `INR=X` **92.79** (+0.53% — rupee weakness); US 10Y `^TNX` **5.01%** (21 Dec close).
+- **FII / DII Provisional Flows (Tue 22 Dec, NSE+BSE+MSEI combined cash; Strota / NSE provisional):**
+  - **FIIs:** Net sellers **₹2,534.31 crore** (bought ₹11,542.58 cr, sold ₹14,076.89 cr; NSE-only −₹2,388.77 cr). Second straight selling session.
+  - **DIIs:** Net buyers **₹3,331.44 crore** (bought ₹15,436.64 cr, sold ₹12,105.20 cr; NSE-only +₹3,175.61 cr), cushioning the intraday selloff.
+- **Top Liquid Movers & Unusual Volume (Yahoo Finance NSE daily bars, 22 Dec):**
+  - *Nifty 50 gainers:* **TITAN** +1.22% (4,800.00, 1.24× vol), **JSWSTEEL** +1.13% (1,315.20, 0.74×), **TCS** +0.77% (2,533.00, 0.54×), **POWERGRID** +0.66% (268.45, 0.60×), **ULTRACEMCO** +0.46% (11,844.00, 0.54×).
+  - *Nifty 50 losers:* **ASIANPAINT** −2.55% (2,485.00, 0.78×), **SBILIFE** −2.42% (1,747.90, 1.11×), **SHRIRAMFIN** −1.92% (866.90, 0.59×), **TATACONSUM** −1.80% (1,134.10, 0.94×), **BAJFINANCE** −1.59% (1,067.70, 0.68×).
+  - *F&O gainers:* **LAURUSLABS** +6.30% (2,860.00, **3.01×** vol — Jefferies upgrade to Buy, TP ₹3,350; closed at day high), **DIVISLAB** +2.57% (12,924.00, 1.33×), **INOXWIND** +2.50% (49.56, 1.04×), **KALYANKJIL** +2.43% (701.00, 1.03×), **BEML** +2.08% (2,442.90, 1.68× — MoD order follow-through), **NHPC** +1.93% (77.10, 1.39×), **SYRMA** +1.64% (1,690.20, 0.86× — ₹711 cr block deal at ₹1,614 bought by SBI MF).
+  - *F&O losers:* **ANGELONE** −4.81% (378.30, 0.86× — promoter 3–4% / ₹1,000–1,400 cr block-sale overhang), **SRF** −4.42% (2,525.00, **1.99×**), **MAHABANK** −3.95% (84.37, 0.82×), **PIIND** −3.93% (1,270.00, 0.44×), **ADANIGREEN** −3.73% (1,053.90, 1.39×), **COLPAL** −3.62% (1,624.00, 1.84×), **LICHSGFIN** −3.59% (529.80, 0.84× — long unwinding), **MANAPPURAM** −3.20% (239.00, 0.81×), **IIFL** −3.10% (444.10, **6.01×** vol — 27.09M shares, JPMorgan downgrade vs HC stay), **SUZLON** −3.00% (31.02, **2.04×** vol — 101.46M shares), **APARINDS** −2.78% (15,200.00, **3.38×** vol).
+- **After-Hours News, Regulatory & Bulk/Block Deals (22 Dec, Exchange filings / Strota / Moneycontrol):**
+  - **SEBI Board Meeting (22 Dec):** Scrapped the **Additional Disclosure Requirements (ADR/ADF) framework for FPIs** entirely (structural positive for foreign flows); overhauled SME IPO norms (min application cut ₹2L→₹1L, min lot 1 share, ₹3 cr 3-yr avg operating profit); tightened MII governance (MD tenure cap 8 yrs/MII, 12 yrs total; PID age 70); mandatory monitoring agency for all issuances; uniform 75% AIF consent threshold; registered vault managers for gold/silver ETFs.
+  - **Vedanta Aluminium (VAML):** Board approved **₹3,400 cr share buyback at ₹425/sh** (23.55% premium to 22 Dec close ₹343.85; up to 8 cr shares / 2.05% equity via tender offer; record date **29 Dec 2026**; funded from free reserves, no debt).
+  - **Grasim Industries (GRASIM; filed 17:23 IST):** Subsidiary Aditya Birla Renewables completed 100% acquisition of **Solenergi Power (Sprng Energy)** from Shell for **₹17,200 cr** enterprise value (creating a 9.3 GWp renewable platform).
+  - **Larsen & Toubro (LT; filed 17:16 IST):** Acquiring Mitsubishi's remaining 49% stakes in two power-equipment JVs (**L&T-MHI Power Boilers** and **L&T-MHI Power Turbine Generators**) for **₹661.50 cr**.
+  - **NBCC (filed 17:05 IST):** Received fresh work orders worth **₹206.70 cr**.
+  - **Lupin (LUPIN):** Subsidiary Novel Labs received USFDA approval for **fluocinolone acetonide body oil** (second USFDA nod in two days). **Alembic Pharma (APLLTD):** Confirmed USFDA approval for Vortioxetine tablets (249th ANDA).
+  - **Jio Financial Services (JIOFIN):** Infused **₹100 cr** (matched by Allianz Europe for ₹200 cr total) into 50:50 JV Allianz Jio Reinsurance; stock traded **2.16×** volume (20.88M shares).
+  - **NSE Block Deals (22 Dec):** **SYRMA** — SBI Mutual Fund bought 44.03L shares (~₹711 cr) at ₹1,614/sh from Modern Die Casting LLP and individual promoters.
+  - **Other smaller order wins (non-F&O):** Indo-Tech Transformers & Atlanta Electricals (₹296.54 cr AP TRANSCO orders each), Shalimar Paints (₹154.4 cr orders).
+- **Results, Corporate Actions & Macro Events (Wed 23 Dec & Week Ahead):**
+  - **Board meetings / results Wed 23 Dec:** **IOC** board meets to consider **FY27 interim dividend** (prior Dec 2025 payout ₹5/sh). Small-cap Q3 results: Ansal Properties, Integris Medtech, Swara Baby Products (no Nifty 50 / F&O earnings).
+  - **Ex-dates Wed 23 Dec:** **BOSCHLTD** goes ex-date for **3:1 bonus AND 5:1 stock split (₹10→₹2)** (20× mechanical adjustment from ₹54,735 — excluded from watchlist); **BAMBINO** ex-dividend ₹1.60/sh; **Intelligent Supply Chain InvIT** ex-dividend ₹3.34/unit.
+  - **US Macro Wed 23 Dec (19:00 IST / 08:30 AM ET — after NSE close, may keep global positioning cautious):** US Nov PCE inflation (headline est ~3.7% YoY, core ~3.3% YoY), Q3 GDP 3rd estimate (est 4.3%), weekly initial jobless claims (est 190K, moved up for holiday), Nov durable goods orders; New Home Sales at 20:30 IST. US markets close early Thu 24 Dec (1 PM ET); NSE & US shut Fri 25 Dec (Christmas).
+  - **NSE F&O Ban (Wed 23 Dec):** Official `fo_secban_23122026.csv` not yet published / returned 403 at ~19:05 IST. Carry-over from 21 Dec close: **SAIL, BANDHANBNK, AMBUJACEM, KAYNES, MANAPPURAM** (with **LICHSGFIN** and **APLAPOLLO** near 95% threshold). Recheck in tomorrow's 07:45 IST pass.
+- **Ledger / Lessons Check:** Phase 3 rules (adopted 30 Nov; `ledger.csv` last logged 4 Dec at ₹2,97,269.15 equity, 36 trades logged). Key takeaways from `lessons.md`: Setup A (30-min ORB) takes priority over Setup B (on probation); **≥2× relative volume** filter is critical to avoid choppy low-vol fakes; wide opening ranges (>4–5%) swallow moves (watch IIFL / VAML gaps closely); skip F&O-banned and mechanical ex-date stocks (BOSCHLTD). Direction is decided strictly after the 9:45 AM IST 30-min ORB and VWAP rules — no pre-market entry zones.
+- **Gaps:** Official NSE F&O ban CSV for 23 Dec (`fo_secban_23122026.csv`) and overnight US/Asia/GIFT Nifty reaction to SEBI's FPI ADR repeal to be verified in the ~07:45 IST morning run.
+
+## 2026-12-23 (Wed) overnight cues update (routine run ~07:41–07:46 IST)
+Wed 23 Dec is a normal NSE session (shortened 4-day week; next NSE holiday: Fri 25 Dec, Christmas). Major US macro tonight (**US GDP & Core PCE at 19:00 IST**).
+
+**US close (Tue 22 Dec; Yahoo Finance + AP News / CNBC):** Snapped a 4-day winning streak as chip stocks sold off on new export restrictions. **S&P 500 7,318.07 (−0.42%, −31.09 pts)**, **Nasdaq Composite 24,745.98 (−1.08%, −271.30 pts)**, **Dow Jones 49,781.23 (−0.04%, −18.60 pts)**. **CBOE VIX 17.35 (+2.06%)**.
+- **US Futures (Wed ~07:32–07:42 IST; Yahoo / giftniftytoday.com):** Soft — S&P 500 futures **7,373.75–7,374.50 (−0.12% to −0.13%)**, Nasdaq 100 futures **27,732.25–27,737.00 (−0.28% to −0.30%)**, Dow futures **50,173–50,174 (0.00%)**.
+- **Indian ADRs (Tue 22 Dec close; Yahoo):** **INFY $12.11 (−0.16%)**, **WIT $2.11 (−0.47%)**, **HDB $28.27 (−1.02%)**, **IBN $36.81 (+0.33%)** — mild headwind for HDFC Bank and IT.
+
+**Europe close (Tue 22 Dec; Yahoo Finance + AP News / Morningstar):** Closed higher across major benchmarks. **FTSE 100 10,802.32 (+0.45%)**, **DAX 40 25,939.93 (+0.59%)**, **CAC 40 8,267.09 (+0.55%)**, **Stoxx 600 650.54 (+0.53%)**.
+
+**GIFT Nifty (Wed 23 Dec ~07:42 IST; giftniftytoday.com / NSE IX Live):** **25,475.00 (−87.00 / −0.34% vs prev close 25,562.00; open 25,545.50, high 25,562.00, low 25,467.00)**, implying a **negative Nifty 50 open near 25,379 (−87 pts vs Tue close 25,465.20)** — softened from earlier morning prints (25,505–25,528 at 06:35–07:27 IST on ET Now / Moneycontrol).
+
+**Asia open (Wed 23 Dec ~07:22–07:42 IST; Yahoo Finance / giftniftytoday.com):** Divergent — tech-heavy Japan & Korea weak on US chip sell-off while Hong Kong & Australia gain. **Nikkei 225 60,481.81 (−1.56% Yahoo vs prev 61,438.76; 60,508.92 / −0.83% giftniftytoday.com)**, **KOSPI 5,218.06 (−1.37% Yahoo)**, **Shanghai Composite 3,598.84 (−0.70% Yahoo)**, **Hang Seng 22,631.35 (+1.88% Yahoo; 22,637.99 / +1.83% giftniftytoday.com)**, **ASX 200 8,956.10 (+0.91% Yahoo)**.
+
+**Crude, Rupee, US Bond Yields (Wed 23 Dec ~07:32–07:42 IST):**
+- **Crude:** Elevated above $90/bbl after Tuesday's ~4% surge; slightly off highs early Wed. **Brent $93.41 (−0.52%)** on giftniftytoday.com @ 07:42 IST (Yahoo `BZ=F` contract $90.98, −3.11% vs prev $93.90 @ 07:32 IST); **WTI $84.16 (−0.21%)** on Yahoo `CL=F`. Ongoing margin headwind for OMCs, aviation, paints; tailwind for upstream (ONGC, OIL).
+- **Rupee (USD/INR):** Weakened ~42 paise on Tue 22 Dec to ~92.78–92.79; trading **92.78** on Yahoo `INR=X` @ 07:32 IST (**92.68** on giftniftytoday.com @ 07:42 IST). **DXY 106.19 (+0.03%)**.
+- **US 10Y Treasury Yield:** Steady above 5% at **5.01%** (Yahoo `^TNX` 5.010%, +0.02% on Tue 22 Dec close), keeping pressure on rate-sensitive names ahead of tonight's US GDP/PCE.
+
+**NSE F&O Ban List (Wed 23 Dec; Quantsapp / NSE EOD file of 22 Dec 19:01 IST):** Confirmed unchanged (5 stocks): **SAIL** (107.50% MWPL, day 9), **BANDHANBNK** (90.63%, day 4), **AMBUJACEM** (90.19%, day 15), **MANAPPURAM** (88.53%, day 10), **KAYNES** (88.19%, day 13). Closest to entering: **APLAPOLLO** (91.60%), **LICHSGFIN** (89.86%).
+
+**Overnight India News & Catalysts (checked ~07:41–07:46 IST; LiveMint, Moneycontrol, CNBC-TV18, ET, NDTV Profit):**
+- **SEBI Board Meeting (Tue 22 Dec evening — regulatory):** (1) Scrapped **FPI Additional Disclosure Requirements (ADR/ADF)** (structural positive); (2) Overhauled **SME IPO rules** (min application halved to ₹1L from ₹2L, single-share trading allowed, min allottees raised to 200–500, m-cap eligibility thresholds, scrapped mandatory market-making & 100% underwriting); (3) **Capped MII (exchange/clearing/depository) MD tenure** at 8 years in a single MII / 12 years across MIIs (existing MDs up to 15 yrs transitional; PID age limit cut from 75 to 70) — puts **BSE** in focus.
+- **MARUTI (fresh negative):** BSE filing disclosed a Dec 12 fire at supplier Krishna Maruti's Gurugram facility disrupted component supplies and may reduce FY27 production by **up to 35,000 units** (~1.2% of annual capacity; Gujarat plant unaffected). Tue close 13,625.00 (−0.10%, 0.92× vol).
+- **NBCC (upgraded fresh positive):** In addition to the ₹206.70 cr work orders logged Tue evening, won a major **₹1,867.69 cr PMC contract** from ANIIDCO for trunk infrastructure on Great Nicobar Island (5% PMC fee). Tue close 71.35 (−0.72%, 0.69× vol).
+- **BEL (fresh positive):** Signed **₹440 cr Defence Ministry contract** to supply two indigenously developed Shakti Electronic Warfare systems for the Indian Navy. Tue close 426.00 (−0.04%, 0.87× vol).
+- **BLS International (BLS — fresh dilution/negative):** Board approved **₹975 cr preferential fundraise** (₹645 cr convertible warrants + ₹330 cr OCDs) at **₹242/sh** (12.8% discount to Tue close 277.44 after a −5.77% slide; promoter Diwakar Aggarwal investing ₹160 cr).
+- **SYRMA (Tue 22 Dec block deal):** **SBI Mutual Fund** bought **44.03L shares for ₹711 cr at ₹1,614/sh** via block deals as promoter group entities and other investors sold (Tue close 1,690.20, +1.64%, 0.86× vol). Other Tue bulk deals (~₹406 cr across 107 deals) included Norwest selling ₹77.3 cr of Amagi Media.
+- **ANGELONE (clarification):** Sold off −4.81% Tue on media reports of a 3–4% promoter stake sale (₹1,000–1,400 cr), but **no exchange filing or executed block deal** has appeared as of Wed morning (one outlet issued a correction) — sets up either a relief bounce or fresh block prints at open.
+- **Confirmed from Tue evening:** **VAML** (Vedanta Aluminium — ₹3,400 cr tender-offer buyback at ₹425/sh, +23.55% premium, record date 29 Dec); **GRASIM** (₹17,200 cr Sprng Energy acquisition from Shell); **LT** (₹661.50 cr buyout of Mitsubishi's 49% in two power JVs); **JIOFIN** (₹100 cr + Allianz ₹100 cr into Allianz Jio Reinsurance JV); **LUPIN** (second USFDA nod via Novel Labs for fluocinolone acetonide body oil); **IOC** (board meets today for FY27 interim dividend).
+- **Other filings / corporate actions:** **CANFINHOME** (₹8.50 interim dividend; thin 0.14M avg vol), **Ion Exchange** (₹199 cr Adani Power order), **Indo Tech Transformers** (₹296 cr LoI). **Excluded:** **BOSCHLTD** goes ex-date today for 3:1 bonus + 5:1 split (mechanical 20× price reset).
+
+## 2026-12-23 (Wed) evening market research — preparing for Thu 24 Dec 2026 (routine run ~18:58–19:05 IST)
+Thu 24 Dec 2026 is a normal NSE trading session (shortened holiday week; **NSE is closed Fri 25 Dec for Christmas**; US equity markets close early Thu 24 Dec at 1:00 PM ET / 23:30 IST).
+
+- **Market Close (Wed 23 Dec 2026; NSE daily index file via MarketDly, Angel One, Yahoo Finance, verified ~19:00 IST):**
+  - **Nifty 50:** **25,526.00 (+60.80 / +0.24%)** — opened 25,409.60, low 25,312.40, closed at exact intraday high **25,526.00** (snapping a 2-session losing streak; 27 advances / 23 declines in Nifty 50).
+  - **Sensex:** **82,815.05** (Yahoo `^BSESN`; day range 82,347.31–83,070.55).
+  - **Nifty Bank:** **62,990.50 (+251.50 / +0.40%)** (day range 62,251.20–63,028.00).
+  - **Broader markets:** Nifty Midcap 100 **61,446.25 (+0.30%)**, Nifty Smallcap 250 **17,970.70 (+0.87%)**, Nifty Next 50 **72,252.95 (+0.59%)**.
+  - **India VIX:** **13.07 (−0.31 / −2.28%)**.
+  - **Market Breadth (NSE EQ series via MarketDly bhavcopy):** **1,510 advanced / 1,261 declined / 50 unchanged** (2,821 EQ stocks; 1.2:1 positive breadth; EQ turnover ₹95,457 cr). Across all 3,758 NSE traded stocks (Angel One): 1,968 adv / 1,662 dec / 128 unch. F&O breadth (Phoenix Screener): **128 of 218 F&O stocks up**, 86 down.
+  - **Sectors (MarketDly / NSE):** Broad green except IT and Consumer Durables. Leaders: **Nifty Realty (+1.02% to 933.90)**, **Nifty Auto (+0.97% to 28,382.90)**, **Nifty PSU Bank (+0.92% to 9,247.90)**, Media (+0.84%), FMCG (+0.62%), Pharma (+0.60%), Financial Services (+0.45%), Oil & Gas (+0.32%), Energy (+0.21%), Metal (+0.13%). Laggards: **Nifty IT (−1.28% to 32,353.10; 9 of 10 red)**, **Nifty Consumer Durables (−0.25% to 37,725.10)**.
+
+- **FII / DII Cash Flows (Provisional, Wed 23 Dec 2026; NSE via DalalOS & MarketDly, ~19:00 IST):**
+  - **FII / FPI Net:** **+₹14.33 cr** (Buy ₹10,367.89 cr / Sell ₹10,353.56 cr) — virtually flat after two heavy selling days (Tue −₹2,534.31 cr, Mon −₹9,429.67 cr).
+  - **DII Net:** **+₹160.50 cr** (Buy ₹12,905.22 cr / Sell ₹12,744.72 cr) — sharply lighter holiday-week participation vs Tue +₹3,331.44 cr.
+
+- **Top Nifty 50 & F&O Movers (Wed 23 Dec 2026; Angel One, Phoenix Screener, Yahoo `.NS`):**
+  - **Nifty 50 Gainers:** **CIPLA** ₹1,564.50 (+3.38%, 1.46× 10d vol, closed at day high), **ETERNAL** ₹410.50 (+3.15%, 21.32M sh), **TATACONSUM** ₹1,159.70 (+2.26%), **BAJFINANCE** ₹1,087.00 (+1.81%), **DRREDDY** ₹1,345.00 (+1.80%).
+  - **Nifty 50 Losers:** **TECHM** ₹924.10 (−2.80%), **MAXHEALTH** ₹1,109.00 (−1.86%), **COALINDIA** ₹382.40 (−1.53%), **APOLLOHOSP** ₹9,484.50 (−1.32%), **TCS** ₹2,500.00 (−1.30%).
+  - **Top F&O Gainers / Volume Shockers:** **BOSCHLTD** ₹3,270.00 (+19.48% adj / +19.56% Phoenix, **5.04×** 10d vol / 7.5× 50d vol, ₹1,921 cr turnover, 16% delivery — ex-date today for 5:1 split + 3:1 bonus), **MANAPPURAM** ₹257.65 (+7.80%, *in F&O ban*), **MAHABANK** ₹89.90 (+6.55%, 64.98M sh, 2.5× 50d vol, 21% delivery), **VMM** ₹85.81 (+4.30%), **KAYNES** ₹2,694.00 (+4.10%, *in F&O ban*), **PHOENIXLTD** ₹2,300.00 (+3.28%, 2.7× vol), **INOXWIND** ₹50.86 (+2.62%, 1.85× 10d vol).
+  - **Top F&O Losers:** **BLUESTARCO** ₹1,637.20 (−3.58%, thin 0.22M 10d avg vol), **TECHM** ₹924.10 (−2.80%), **ADANIENSOL** ₹1,230.40 (−2.77%), **CROMPTON** ₹219.19 (−2.39%, near F&O ban at 85.8% MWPL), **MAXHEALTH** ₹1,109.00 (−1.86%).
+
+- **After-Hours News, Corporate Actions & Macro Events (verified ~19:00 IST):**
+  - **Crude Oil Plunge (Key Macro Catalyst):** **Brent crude (`BZ=F`) fell −5.24% to $88.98/bbl** (day range $88.24–$91.48 vs Tue close $93.90; Mar futures $88.39, −3.23% per RTTNews) after President Trump stated there is no immediate plan for military action against Iran and US crude inventories built. Directly puts oil-sensitive Indian F&O stocks in play tomorrow: **INDIGO** (traded **2.75×** 10d avg vol today at ₹5,412.50, −1.11%), **BPCL** (₹293.55, −0.84%), **HINDPETRO** (₹391.25, −0.41%), and upstream **ONGC** (₹217.89, +0.39%).
+  - **BPCL:** Clarified it will contest the Tamil Nadu Commercial Taxes Department's proposed **₹3,306 cr VAT penalty** across 5 SCNs, stating the entire tax amount was already deposited (Moneycontrol / Hindu BusinessLine / Strota).
+  - **RVNL (Thu 24 Dec Event):** Board meets tomorrow (**Thu 24 Dec 2026**) to consider an **interim dividend** (ET Now / NSE filing; closed ₹184.08, +1.37%, 1.53× 10d vol).
+  - **HYUNDAI:** CFO Wangdo Hur resigned effective 31 Dec 2026; company appointed Ilsun Yoon as new CFO from 1 Jan 2027 (Reuters / CNBC-TV18, 23 Dec; thin 0.62M 10d avg vol).
+  - **SYRMA (follow-through):** Held above ₹1,614 SBI MF ₹711 cr block-deal price (closed ₹1,698.00, +0.46%, 1.49× 10d vol).
+  - **Results & Ex-Dates on Thu 24 Dec (Strota / ArihantPlus, 18:59 IST):** No Nifty 50 / F&O quarterly results or ex-dates tomorrow (only smallcaps: Matangi Rubber results; Exim Routes ₹0.27 interim dividend ex-date; Shivalik Bimetal bonus).
+  - **Global Macro & Currency (~19:00 IST):** **USD/INR 92.845** (Yahoo `INR=X`, +0.51% vs 92.38), **US 10Y yield 5.01–5.02%**. **US Core PCE (Nov 2026, consensus 3.4% YoY / 0.2% MoM) & Q3 GDP (3rd estimate)** scheduled at **19:00 IST (8:30 AM EST) tonight** — capture actual prints and US close in tomorrow morning's pre-market pass (especially relevant for Nifty IT / TECHM).
+
+- **NSE F&O Ban List (DalalOS 23 Dec list; Tapetide MWPL as of 22 Dec EOD — recheck 23 Dec EOD update pre-market):**
+  - **In Ban (5 — SKIP):** **AMBUJACEM**, **BANDHANBNK**, **KAYNES**, **MANAPPURAM**, **SAIL**.
+  - **Near Ban (≥80% MWPL — verify tomorrow morning):** **APLAPOLLO** (91.6%), **LICHSGFIN** (89.9%), **CROMPTON** (85.8%), **IDEA** (85.4%), **PATANJALI** (84.1%).
+
+- **Ledger & Lessons Check (`ledger.csv` / `research/lessons.md`):**
+  - Equity stands at **₹2,97,005.48** (latest logged closes through 4 Dec); Setup B on probation (18 trades, +₹39.66, decision at 20); slots 3–4 dragged P&L (−₹1,874.66 vs −₹1,119.86 in slots 1–2); longs 0/4 in the latest logged week while clean 2× RV shorts carried winners. Enforce strict ≥2× opening-range relative volume, skip all F&O-ban names, and avoid chasing gap-stretched opens (especially BOSCHLTD, INDIGO, BPCL).
+
+## 2026-12-24 (Thu) overnight cues update (routine run ~07:40–07:45 IST)
+Thu 24 Dec 2026 is a normal NSE trading session (last session of the shortened holiday week; **NSE is closed Fri 25 Dec for Christmas**; US equity markets close early today at 1:00 PM ET / 23:30 IST — expect thinner holiday-week participation).
+
+**US close (Wed 23 Dec; Yahoo Finance + LiveMint / CNBC):** Extended the Santa rally despite hotter-than-expected US inflation, led by a sharp rebound in AI/tech (Nvidia +4.5%, Anthropic +11%). **S&P 500 7,378.44 (+0.82%)** (3-week high), **Nasdaq Composite 25,028.96 (+1.14%)**, **Dow Jones 50,106.46 (+0.65%)** (crossed 50,000). **CBOE VIX 15.68 (−9.63%)**.
+- **US Macro Prints (Wed 23 Dec, 19:00 IST / 8:30 AM EST; BEA / CNBC):** **Nov Headline PCE 3.8% YoY** (vs 3.7% est; Oct revised up to 3.9%; +0.1% MoM); **Nov Core PCE 3.4% YoY** (3-year high, vs 3.3% est; +0.2% MoM); **Q3 2026 GDP (3rd/final est) 4.3% annualized** (in line). Sticky inflation keeps expectations alive for another Fed hike in Jan 2027.
+- **US Futures (Thu ~07:44 IST; Yahoo Finance):** S&P 500 futures `ES=F` **7,446.50 (+0.07%)**, Nasdaq 100 futures `NQ=F` **28,115.00 (-0.10%)**, Dow futures `YM=F` **50,572.00 (+0.17%)**.
+- **Indian ADRs (Wed 23 Dec close; Yahoo Finance):** **INFY $11.97 (-1.16%)**, **WIT $2.08 (-1.42%)**, **HDB $28.23 (-0.14%)**, **IBN $36.82 (+0.03%)**.
+
+**Europe close (Wed 23 Dec; Yahoo Finance):** Strong broad-based rally across European benchmarks. **FTSE 100 10,907.42 (+0.97%)**, **DAX 40 26,305.62 (+1.41%)**, **CAC 40 8,355.68 (+1.07%)**, **Euro Stoxx 50 6,241.50 (+1.32%)**.
+
+**GIFT Nifty (Thu 24 Dec morning):** **25,469.00 (−53.00 / −0.21% vs prev close 25,522.00; open 25,583.00, high 25,599.00, low 25,464.50; giftniftytoday.com / NSE IX Live @ 07:41 IST)** — implying a Nifty 50 open near **25,472 (−54 pts)** (also **25,485** at 06:40 IST per LiveMint and **25,480.50** per NDTV Profit) — pointing to a **muted / slightly negative open** (~40–45 pts below Wed Nifty 50 spot close 25,526.00; note Wed's spot close spiked +70 pts in the closing auction session from 25,455.90 at 15:30 IST per NDTV Profit).
+
+**Asia open (Thu 24 Dec ~07:22–07:44 IST; Yahoo Finance):** Mixed in thin Christmas Eve trading as investors weigh the 6-month US-China trade truce extension and Wall Street gains against sticky US PCE. **Hang Seng 22,547.57 (+1.43%)**, **KOSPI 5,280.49 (+2.07%)**, **Nikkei 225 60,542.35 (-0.77%)**, **Taiwan Weighted 37,954.96 (-1.84%)**.
+
+**Crude, Rupee, US Bond Yields (Thu 24 Dec ~07:31–07:44 IST; Yahoo Finance):**
+- **Crude:** Extended pullback below $89/bbl after Wed's sharp drop on easing Iran-strike fears & US inventory build — **Brent `BZ=F` $88.35 (-2.54% vs prev $90.65)**; **WTI `CL=F` $81.27 (-0.02%)**. Tailwind for aviation (INDIGO) and OMCs (BPCL, HINDPETRO); mild drag on upstream (ONGC).
+- **Rupee (USD/INR):** Slightly softer at **92.83 (+0.09% vs prev 92.75)**. **DXY 106.21 (+0.09%)**.
+- **US 10Y Treasury Yield:** Ticked up to **5.03% (+0.34% vs prev 5.01%; intraday high 5.04%)** after hot Nov Core PCE.
+
+**NSE F&O Ban List (Thu 24 Dec; NSE via DalalOS, verified ~07:42 IST):** Unchanged (5 stocks — **SKIP**): **AMBUJACEM**, **BANDHANBNK**, **KAYNES**, **MANAPPURAM**, **SAIL**.
+
+**Overnight India News, Corporate Announcements & Block Deals (checked 2026-12-24 ~07:40–07:45 IST; LiveMint 07:21 IST, Strota 07:41 IST, NDTV Profit, BSE/NSE):**
+- **BEL (fresh positive — order win):** Received additional orders worth **₹1,035 crore** since its Dec 10 disclosure (LiveMint 07:21 IST). Wed close ₹423.95 (−0.48%, 0.91× 10d vol).
+- **IIFL Finance (IIFL — regulatory relief):** Exchange filing confirmed **Bombay High Court stayed proceedings** relating to a proposed penalty (Strota 23 Dec filing). Surged +5.66% Wed to ₹469.25 on 1.95× 10d vol (13.54M sh).
+- **RVNL (today's event):** Board meets **today (Thu 24 Dec)** to consider an **interim dividend** (Strota / NSE). Wed close ₹184.08 (+1.37%, 1.53× 10d vol).
+- **TCS (routine dividend/results calendar):** Set **Jan 16, 2027** as record date for 3rd interim dividend FY27; Q3 FY27 results board meeting on **Jan 12** (LiveMint). Wed close ₹2,500.00 (−1.30%).
+- **NHPC (operational milestone):** Commercial operation date (CoD) for first **50 MW** of its 600 MW Khavda Solar PV station (Gujarat) effective Dec 25 midnight (LiveMint). Wed close ₹77.07 (−0.04%).
+- **Eicher Motors / TVS Motor / Canara Bank (smaller catalysts):** **EICHERMOT** plans to invest up to ₹43 cr for up to 4.8% stake in Bounce (WickedRide); **TVSMOTOR** subsidiary Norton Motorcycles named Jason Chinnock CEO effective Jan 18, 2027; **CANBK** conducted Basel III Tier II bond bidding on NSE EBP on Dec 23 (LiveMint).
+- **Other Corporate News & Broker Calls:** **COFORGE** announced enterprise identity security partnership with Vobis ARC; **Chalet Hotels** board cleared Six Senses Vana (86-room Dehradun wellness retreat) acquisition; **Keystone Realtors** signed non-binding MoU with Japan's Marubeni Corp; **Tamilnad Mercantile Bank** got Madras HC relief setting aside DGGI GST SCN; **Great Eastern Shipping** contracting 2 new-build MR tankers + 1 Suezmax + 1 second-hand MR tanker; **Anant Raj** received exchange NOCs for Anant Raj Cloud demerger scheme; **Swara Baby Products** H1 FY27 rev +37.2% / PAT +8.6%; **Nomura** raised target on **ITCHOTELS**; **Motilal Oswal** initiated Buy on **POLYMED** (LiveMint / Strota / NDTV Profit).
+- **Bulk & Block Deals (Wed 23 Dec; Strota / BSE):** ₹11,536 cr combined turnover (188 deals). Largest: **NETWORK18** ₹1,779 cr **inter-se promoter purchase** by Reliance Industries from its own holding entities (RB Mediasoft, Adventure Marketing, Colorful Media, RB Media Holdings, Watermark Infratech, RRB Mediasoft); **DALMIASUG** ₹175 cr inter-group transfer (Dalmia Power bought from Dalmia Bharat); **BLUESTONE** ₹139.4 cr block (Steadview Capital Mauritius sold 18.94L shares at ₹736 to Franklin Templeton MF); **RPEL** ₹120 cr bought by Tata AIA Life.
