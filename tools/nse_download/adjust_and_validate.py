@@ -23,6 +23,12 @@ from datetime import date, timedelta
 from pathlib import Path
 from typing import Dict, List, Optional, Set, Tuple
 
+from rights_exclusion import (
+    build_rights_exclusions,
+    load_current_face_values,
+    write_rights_exclusion,
+    write_signal_exclusion,
+)
 from common import (
     MANUAL_ACTIONS,
     build_symbol_maps,
@@ -726,6 +732,20 @@ def main() -> int:
         demergers, dates_loaded, rep_dir / "demerger_exclusion_stock_days.csv"
     )
 
+    rights_events, rights_rows, rights_excl_stats = build_rights_exclusions(
+        actions_by_sym,
+        raw_bars,
+        dates_loaded,
+        stints,
+        load_current_face_values(in_dir / "corp_actions"),
+    )
+    write_rights_exclusion(rights_events, rights_rows, rep_dir)
+    rights_excl_stats["combined_exclusion_rows"] = write_signal_exclusion(
+        rep_dir / "demerger_exclusion_stock_days.csv",
+        rights_rows,
+        rep_dir / "signal_exclusion_stock_days.csv",
+    )
+
     nifty_stats = build_nifty50_series(in_dir, adj_dir)
     surv_stats = audit_survivorship(dates_loaded, raw_bars, stints, delisted_syms, rep_dir / "missing_member_days.csv")
 
@@ -746,6 +766,7 @@ def main() -> int:
         "demergers_flagged_unadjusted": sum(1 for d in demergers if d.status != "applied"),
         "action_rows": action_row_stats,
         "demerger_exclusion": demerger_excl_stats,
+        "rights_exclusion": rights_excl_stats,
         "nifty50_index": nifty_stats,
         "survivorship": surv_stats,
         "yahoo_crosscheck": xc_stats,

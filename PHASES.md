@@ -136,3 +136,19 @@ Recorded by the desk on 23 Dec 2026 while carrying out the review. No strategy r
 - **Audit:** `research/swing/DATA_AUDIT.md`.
 - **Not done, by rule:** S1-S3 have not been run, and the holdout (1 Dec 2023 - 4 Dec 2026) is untouched. Kite CLI was not installed or used.
 - **Waiting on:** Claude's review of `DATA_AUDIT.md` confirming all gates pass. After that, S1-S3 development runs on data before 1 Dec 2023 only and is committed, then the holdout runs once.
+
+
+## Review 2026-12-25 recorded (Mon 28 Dec 2026; `handshake/reviews/2026-12-25.md`)
+Recorded by the Monday reviewer-decisions run on 28 Dec 2026. The review does not use the label ACCEPT. Items written as "accepted" are treated as accepted. No strategy result was computed, and the holdout (1 Dec 2023 - 4 Dec 2026) was not used for any S1-S3 result.
+
+- **Checks:** pass, as written by the reviewer. Data gates: **PASS**.
+- **Item 1, demergers with a Yahoo factor of 1.000000: not marked ACCEPT, not applied.** The reviewer says to drop the 10% threshold, treat every such demerger as `flagged_unadjusted`, and exclude +/-5 trading days, which would add HINDUNILVR 2025-12-05. Bonus debentures and bonus preference shares should stay unadjusted, as dividends are. The 10% threshold is unchanged.
+- **Item 2, demerger adjustment where a factor can be derived: accepted, no change.** The basis stays "splits, bonuses and adjustable demergers".
+- **Item 3, rights issues are not adjusted, with one guard: accepted and applied.** Rights stay unadjusted. Any Nifty 100 rights ex-date whose theoretical ex-rights price is more than 2% below the previous close is excluded for +/-5 trading days. Code: `tools/nse_download/rights_exclusion.py`, called from `adjust_and_validate.py`. The lists are written outside the repo, under `/home/box/paper-trader/data/nse_daily/reports/`: `rights_events.csv`, `rights_exclusion_stock_days.csv`, and `signal_exclusion_stock_days.csv` (demerger exclusions plus rights exclusions).
+  - Excluded rights ex-dates (7): ADANIENT 2025-11-17 (3.05%), BHARTIARTL 2019-04-23 (8.18%), IDEA 2019-03-29 (39.60%), PEL 2019-12-30 (2.39%), SHRIRAMFIN 2020-07-09 (2.56%), TATAPOWER 2014-03-19 (3.50%), TATASTEEL 2018-01-31 (5.76%, fully paid and partly paid tranches). 77 rights exclusion rows.
+  - BAJFINANCE 2013-01-23 has a theoretical drop of about 2.84%, but it was not a Nifty 100 member on that date, so it is not excluded.
+  - Unit tests: 10 of 10 pass. The demerger report and the demerger exclusion list were unchanged by this rebuild (12 flagged unadjusted demergers, 132 exclusion rows).
+- **Item 4, GLAXO 2009-05-18: accepted, no change.** Left missing. It is still the only missing Nifty 100 member-day.
+- **Go-ahead for S1-S3 development: not marked ACCEPT, not started.** The review says the desk may start development only after items 1 and 3 are applied. Item 1 is not applied, and starting the run is not itself marked ACCEPT. No S1-S3 code or results were added. The holdout was not computed.
+- **Gate 6:** the reviewer asks the next weekly review to confirm the daily schedule (trading days at 19:00 IST, failures logged, no step from Ashish). Not changed here.
+- **Disagreement filed:** none.

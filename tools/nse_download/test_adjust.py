@@ -12,6 +12,11 @@ sys.path.insert(0, str(Path(__file__).parent))
 from datetime import date
 
 from adjust_and_validate import ParsedAction, compute_adj_factor, parse_action_subject
+from rights_exclusion import (
+    historical_face_value,
+    parse_rights_terms,
+    rights_theoretical_drop,
+)
 from common import (
     MANUAL_ACTIONS,
     RENAME_MAP,
@@ -149,6 +154,39 @@ class TestNSEPipeline(unittest.TestCase):
         sess = nse_download.NSESession(delay=0.1)
         self.assertEqual(sess.delay, 0.3)  # minimum polite pacing
         self.assertEqual(sess.sess.headers["User-Agent"], "paper-trader-nse-download/1.0")
+
+
+    def test_rights_theoretical_drop_guard(self):
+        """Review 2026-12-25 item 3: exclude a Nifty 100 rights ex-date when TERP is >2% below the previous close."""
+        # BHARTIARTL 2019-04-23: 19 new for 67 held, premium Rs 215, face value Rs 5, previous close 349.40.
+        terms = parse_rights_terms("Rights 19:67 @ Premium Rs 215 Per Share")
+        self.assertEqual(terms, [(19, 67, 215.0)])
+        drop = rights_theoretical_drop(349.40, 5.0, terms)
+        self.assertGreater(drop, 0.02)
+        self.assertAlmostEqual(drop, 0.0818, places=3)
+
+        # RELIANCE 2020-05-13: 1 new for 15 held, premium Rs 1247, face value Rs 10, previous close 1479.25.
+        terms = parse_rights_terms("Rights 1:15 @ Premium Rs 1247")
+        drop = rights_theoretical_drop(1479.25, 10.0, terms)
+        self.assertLess(drop, 0.02)
+        self.assertAlmostEqual(drop, 0.0094, places=3)
+
+        # TATASTEEL 2018-01-31 has a fully paid tranche and a partly paid tranche, both on 25 held.
+        terms = parse_rights_terms(
+            "Rights - 4:25 Fully Paid Up Shares @ Premium Rs 500/- Per Share / 2:25 Partly Paid Up Shares @ Premium Rs 605/- Per Share"
+        )
+        self.assertEqual(terms, [(4, 25, 500.0), (2, 25, 605.0)])
+        drop = rights_theoretical_drop(775.85, 10.0, terms)
+        self.assertGreater(drop, 0.02)
+
+    def test_historical_face_value_reverses_later_split(self):
+        acts = [
+            ParsedAction("TATASTEEL", date(2022, 7, 28), "split", 0.1, "Face Value Split", "nse_api", "applied"),
+        ]
+        self.assertAlmostEqual(historical_face_value(acts, date(2018, 1, 31), 1.0), 10.0)
+        self.assertAlmostEqual(historical_face_value(acts, date(2022, 7, 28), 1.0), 10.0)
+        self.assertAlmostEqual(historical_face_value(acts, date(2023, 1, 1), 1.0), 1.0)
+
 
 
 if __name__ == "__main__":
