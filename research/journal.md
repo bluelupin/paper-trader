@@ -2022,3 +2022,367 @@ Thu 24 Dec 2026 is a normal NSE trading session (last session of the shortened h
 - **Eicher Motors / TVS Motor / Canara Bank (smaller catalysts):** **EICHERMOT** plans to invest up to ₹43 cr for up to 4.8% stake in Bounce (WickedRide); **TVSMOTOR** subsidiary Norton Motorcycles named Jason Chinnock CEO effective Jan 18, 2027; **CANBK** conducted Basel III Tier II bond bidding on NSE EBP on Dec 23 (LiveMint).
 - **Other Corporate News & Broker Calls:** **COFORGE** announced enterprise identity security partnership with Vobis ARC; **Chalet Hotels** board cleared Six Senses Vana (86-room Dehradun wellness retreat) acquisition; **Keystone Realtors** signed non-binding MoU with Japan's Marubeni Corp; **Tamilnad Mercantile Bank** got Madras HC relief setting aside DGGI GST SCN; **Great Eastern Shipping** contracting 2 new-build MR tankers + 1 Suezmax + 1 second-hand MR tanker; **Anant Raj** received exchange NOCs for Anant Raj Cloud demerger scheme; **Swara Baby Products** H1 FY27 rev +37.2% / PAT +8.6%; **Nomura** raised target on **ITCHOTELS**; **Motilal Oswal** initiated Buy on **POLYMED** (LiveMint / Strota / NDTV Profit).
 - **Bulk & Block Deals (Wed 23 Dec; Strota / BSE):** ₹11,536 cr combined turnover (188 deals). Largest: **NETWORK18** ₹1,779 cr **inter-se promoter purchase** by Reliance Industries from its own holding entities (RB Mediasoft, Adventure Marketing, Colorful Media, RB Media Holdings, Watermark Infratech, RRB Mediasoft); **DALMIASUG** ₹175 cr inter-group transfer (Dalmia Power bought from Dalmia Bharat); **BLUESTONE** ₹139.4 cr block (Steadview Capital Mauritius sold 18.94L shares at ₹736 to Franklin Templeton MF); **RPEL** ₹120 cr bought by Tata AIA Life.
+
+
+## 2026-12-27 (Sun) evening market research — preparing for Mon 28 Dec 2026 (routine run ~19:03–19:20 IST)
+Mon 28 Dec 2026 is a normal NSE trading session (NSE 2026 holiday list, circular NSE/CMTR/71775 via potoosresearch.in: last 2026 holiday was Fri 25 Dec, Christmas). Last session was **Thu 24 Dec 2026**; no NSE trading Fri 25 Dec or the weekend, so "today's close" below = Thu 24 Dec.
+
+- **Market Close (Thu 24 Dec 2026, weekly expiry; HinduBusinessLine 24 Dec 17:12 IST + Yahoo Finance daily bars pulled ~19:05 IST 27 Dec):**
+  - **Nifty 50:** **25,280.40 (−245.60 / −0.96%)**; open 25,490.45, high 25,496.25, low 25,253.00 — closed near the low. Week: −1.74%.
+  - **Sensex:** **82,179.20 (−786.13 / −0.95%)**; week −1,513 pts.
+  - **Nifty Bank:** **62,977.10 (−0.02%)**, range 62,666.00–63,235.45 — banks resilient.
+  - **India VIX:** **12.66 (−3.14%)**.
+  - **Breadth (HBL):** Nifty 500 — 135 advanced / 358 declined. Midcap 100 −0.94%, Smallcap 100 −0.45%.
+  - **Sectors (Yahoo):** IT −2.38% (31,582.50), FMCG −2.09%, Realty −1.94%, Auto −1.63%, Pharma −0.55%, Energy −0.42%, PSU Bank −0.22%, Metal −0.20%.
+- **FII / DII cash (24 Dec, Jivani Markets from NSE):** FII **−₹1,855.15 cr**, DII **+₹2,211.20 cr**. FII index futures net short 1,11,257 contracts (−4,671 on the day). 20-session totals: FII +₹3,274.99 cr, DII +₹35,301.69 cr.
+- **Nifty 50 movers (Yahoo, 24 Dec):** Losers TECHM ₹890.70 (−3.61%), HINDUNILVR ₹2,125.00 (−2.92%), BEL ₹412.40 (−2.72%, 1.86× 10d vol), WIPRO ₹182.13 (−2.64%), BHARTIARTL ₹1,940.00 (−2.51%), ITC ₹296.50 (−2.44%). Gainers ADANIENT ₹2,286.80 (+1.19%), GRASIM ₹3,123.40 (+0.66%, 1.47× vol).
+- **F&O movers / volume (Yahoo, 24 Dec):** BOSCHLTD ₹2,900.00 (−11.31%, 3.44× vol; HBL: profit-booking after split/bonus ex-date), COFORGE ₹2,180.00 (−4.72%, closed at low), VOLTAS ₹1,125.50 (−4.40%), UNITDSPR ₹1,335.80 (−3.95%, 4.94× vol; cause not found), PAYTM ₹1,611.00 (−3.91%, 2.15× vol; cause not found), INOXWIND ₹52.83 (+3.87%, 2.66× vol), INDUSINDBK ₹1,015.20 (+2.20%, 1.71× vol, closed above prior-day high), ADANIGREEN ₹1,072.20 (+1.68%, 2.14× vol).
+- **Weekend / after-hours news (Livemint 27 Dec 14:05 IST; CNBC-TV18 27 Dec 12:29 IST):**
+  - **Bharat Forge-led consortium (with BEML, Data Patterns) is L1 bidder for India's AMCA fifth-gen fighter programme**; ADA communicated selection, purchase order to go to a new consortium company. Biggest stock-specific weekend news for F&O names.
+  - **Cyber incidents:** Bank of India suspended fund transfer / beneficiary addition on net and mobile banking after an attempted cyber incident; **SBI Life** flagged a suspected security event on an internet-facing app; CSB Bank found unauthorised transactions (services restored).
+  - RVNL: interim dividend ₹1/share, record date Thu 31 Dec 2026. IREDA outstanding loans crossed ₹1 lakh cr. Sterlite Tech: ~₹970 cr ($108M) hyperscaler orders. Cyient DLM cut FY27 revenue/margin outlook (raw material shortages). JK Cement preferred bidder, Assam limestone block. PG Electroplast trial production at two new plants. SpiceJet denies fund-diversion claims, plans up to ₹5,500 cr raise.
+  - No Nifty 50 / F&O quarterly results found for Mon 28 Dec.
+- **Global / macro (Yahoo, last prints):** S&P 500 7,430.93 (+0.71% Thu, +1.78% week; half-day session), Nasdaq 25,187.15 (+0.63%), Dow 50,539.15 (+0.86%); Philly chip index −4.43% for the week after Congress passed tighter AI-chip export limits to China (Swingfolio 26 Dec). Nikkei 60,245.04 (−0.61%, 25 Dec). **Brent BZ=F $87.94 (−2.99%, 24 Dec)**. USD/INR 92.93 (27 Dec). US 10Y 5.03%. Rupee on its longest losing streak since May 2026 (HBL).
+  - **This week (Moneycontrol/PTI 27 Dec 11:16 IST):** India IIP data, FOMC minutes, monthly derivatives expiry, crude and FII flows are the triggers. Exact release times not verified — check pre-market.
+- **F&O ban for Mon 28 Dec (Quantplay, NSE data):** AMBUJACEM, BANDHANBNK, KAYNES, MANAPPURAM, SAIL — skip.
+- **Ledger & lessons:** ledger.csv last trade row is 4 Dec 2026 (equity_after 297,005.48 on that row). Lessons unchanged: Setup B (VWAP) still on probation (+₹39.66 over 18 trades); news-window rule and 4-trade cap in force; only take moves that confirm with ≥2× relative volume after the open.
+
+
+## 2026-12-28 (Mon) overnight cues update (routine run ~07:41–07:55 IST)
+Mon 28 Dec 2026 is a normal NSE trading session (first session after the Fri 25 Dec Christmas holiday; last trading week of 2026). US markets last traded Thu 24 Dec (half day); Germany was shut 24 Dec, so DAX's last print is Wed 23 Dec.
+
+**US close (Thu 24 Dec, half day; Yahoo Finance chart API, pulled ~07:45 IST):** **S&P 500 7,430.93 (+0.71%)**, **Nasdaq Composite 25,187.15 (+0.63%)**, **Dow 50,539.15 (+0.86%)**, **VIX 14.82** (from 15.68). Thin holiday volume (CNBC-TV18: Dow up ~2% on the week).
+- **Big overnight headline (CNBC-TV18, 28 Dec 07:07 IST):** On Sunday, Trump said he would neither sign nor veto the chip-export legislation, so the tighter US curbs on chip exports to China become law. This is the main reason for weak Asia and US futures this morning. Negative for tech sentiment (IT already the weakest Indian sector on Thu).
+- **US futures (Mon ~07:32 IST; Yahoo):** S&P `ES=F` **7,470.00 (−0.32%)**, Nasdaq 100 `NQ=F` **28,063.75 (−0.74%)**, Dow `YM=F` **50,844 (−0.07%)**.
+- **Indian ADRs (Thu 24 Dec close; Yahoo):** INFY **$11.93 (−0.33%)**, WIT **$2.05 (−1.44%)**, HDB **$28.16 (−0.25%)**, IBN **$37.10 (+0.76%)**.
+
+**Europe close (Thu 24 Dec, shortened session; Yahoo):** **FTSE 100 10,938.00 (+0.28%)**, **CAC 40 8,382.20 (+0.32%)**, **Euro Stoxx 50 6,257.19 (+0.25%)**. **DAX** closed on 24 Dec; last close **26,305.62** (Wed 23 Dec).
+
+**GIFT Nifty (Mon morning):** **25,525.50 (−0.03%) at 07:41 IST** (giftniftytoday.com), implying a **flat open near 25,273** vs Thu Nifty close 25,280.40. Moneycontrol's live blog had **25,427.50 (−19.5 pts / −0.08%) at 07:15 IST** and Livemint had ~25,427 at 06:40 IST. The two sources quote different absolute levels (likely different contract references), but **both point to a flat-to-slightly-negative start**. CNBC-TV18 (07:07 IST) called it "positive". Net read: **no clear gap signal for the index**.
+
+**Asia open (Mon ~07:22–07:27 IST; Yahoo):** Lower on the chip-curb news. **Nikkei 225 60,007.54 (−0.39%)**, **Hang Seng 22,493.76 (−0.90%)**, **KOSPI 5,175.30 (−1.36%)**, **Taiwan Weighted 37,447.01 (−1.56%)**, **Shanghai 3,551.19 (−0.18%)**. ASX 200 +0.65% (giftniftytoday).
+
+**Crude, rupee, US yields (Mon ~07:32 IST):**
+- **Brent:** Yahoo `BZ=F` **$87.96**, in line with Thu's ~$87.94 settle noted in the 27 Dec evening research. ⚠️ giftniftytoday.com shows Brent **$90.50 (−0.33%)**, probably a different contract month. Treat crude as **roughly unchanged since Thu**. WTI `CL=F` **$80.73 (−0.25%)**.
+- **USD/INR:** **92.93** (Yahoo, last quote 27 Dec 09:00 IST) / **92.84** (giftniftytoday). Rupee steady near record-weak levels. **DXY 106.24**.
+- **US 10Y yield:** **5.03%** (Thu 24 Dec close, Yahoo `^TNX`); giftniftytoday shows 5.007%. Still above 5%, which keeps pressure on IT.
+
+**NSE F&O ban list (Mon 28 Dec; Quantplay from NSE data, checked ~07:50 IST):** Unchanged, 5 stocks (**skip**): **AMBUJACEM, BANDHANBNK, KAYNES, MANAPPURAM, SAIL**.
+
+**Overnight India news and company announcements (checked ~07:45–07:55 IST; Livemint 27 Dec 14:05 and 28 Dec 07:21 IST, Moneycontrol 28 Dec 07:40 IST, Reuters 27 Dec, Business Standard 25 Dec, India Today 25 Dec, Business Upturn 25 Dec):**
+- **YESBANK (biggest fresh catalyst):** Reuters (27 Dec) reports Japan's SMFG plans to buy Yes Bank. Moneycontrol says SMBC is likely to lift its stake to 60–62% at **₹18–19.50/share**, with an announcement expected **30 Dec**. The board also meets on fundraising (Livemint). The stock already ran **+6.61% to ₹19.69 on Thu on 4.65× volume (490M sh)**. Note that the reported deal price is *below* Thu's close, so **gap risk runs both ways**.
+- **BHARATFORG / BEML / DATAPATTNS (AMCA):** The consortium was formally told by ADA that it is the L1 bidder, and the order goes to a new consortium company (Livemint 27 Dec). L1 reports had circulated earlier in Dec (Univest blog dated 21 Dec, PL Capital "Data Patterns jumps 12.34%"), so **part of this may already be priced in**.
+- **OLECTRA:** ₹800 cr Letter of Award from BMTC (Livemint 28 Dec). The stock fell −5.83% Thu to ₹969.35 (1.04× vol).
+- **CYIENTDLM:** Cut FY27 revenue-growth and margin guidance on raw-material and supply-chain problems (filed after market on 24 Dec; Livemint 24 Dec 19:45 IST). This is the first session since. The stock fell −3.28% to ₹931.20 on Thu. Thin volume (~0.19M sh).
+- **Cyber incidents, update:** BOI's digital fund transfers, beneficiary additions and QR payments were **still suspended as of 25 Dec 15:28 IST** (India Today); the bank says some customer credentials may have been exposed. SBI Life blocked suspicious IPs after unusually high traffic (Business Standard 25 Dec). Punjab & Sind Bank and Bank of Maharashtra have also reported incidents. No newer update found this morning.
+- **Smaller catalysts:** **STLTECH** ~₹970 cr ($108M) hyperscaler orders; **RAILTEL** ₹40.5 cr court-digitisation order; **PGEL** began trial production at its Sri City fridge and Supa compressor plants on 26 Dec; **JKCEMENT** preferred bidder for an Assam limestone block; **WEWORK** ₹464.2 cr, 31-month Amgen Hyderabad contract starting after Feb 2027; **IOLCP** Form 483 with one observation at its Barnala API plant (21–25 Dec inspection); **SpiceJet** denied fund-diversion claims and plans to raise up to ₹5,500 cr (shares not trading); **CIAN Agro** board cleared a ₹3,842 cr, 350 MW thermal expansion; **RVNL** ₹1 interim dividend; **IREDA** loan book above ₹1 lakh cr; **InCred** put ₹350 cr into its subsidiary. Dr Reddy's and Infosys are on Moneycontrol's watch list. Infosys was named among 10 firms in govt GST-irregularity data (Business Standard 22 Dec, not fresh); for Dr Reddy's, ET reports a possible new CEO within six months (date not confirmed).
+- **Bulk and block deals (Thu 24 Dec; Strota):** 185 deals. Largest: **WESTLIFE ₹394 cr** (SBI MF on both sides, an internal transfer); **TVSSCS ₹186 cr sold by Mahogany Singapore**; GMDCLTD / JUBLINGREA / UJINPHARMA prop-desk round trips; **Valiant Capital** moved holdings between its own entities (DIVISLAB ₹88 cr, ZOTA, TITAN, RELIANCE, M&MFIN, DMART). Only **TVSSCS** is a real one-way supply overhang.
+
+**Data notes:** All index, futures, FX and stock figures come from Yahoo Finance's chart API unless another source is named. No figure was estimated. GIFT Nifty and Brent levels differ between sources, as noted above.
+
+
+## 2026-12-28 (Mon) evening market research — preparing for Tue 29 Dec 2026 NSE session (routine run ~18:58–19:00 IST)
+
+**Holiday check:** Tue 29 Dec 2026 is a normal NSE trading day (only Christmas, Fri 25 Dec, was a holiday this month).
+
+**Close (Yahoo daily bars, 28 Dec; PTI/Deccan Herald 18:00 IST):** Nifty 50 **25,390.65 (+110.25, +0.44%)**, day range 25,163.55–25,390.65, so it closed at the high after recovering from an early fall. Sensex **82,519.08 (+339.88, +0.41%)**, recovering 706 pts from its intraday low of 81,864.40. Bank Nifty 63,391.75 (+0.66%). India VIX 12.94 (+2.25%).
+- Sectors (Yahoo): IT +0.92% (bounce after Thu's −2.38%), Realty +0.91%, Bank +0.66%, Energy +0.42%, PSU Bank +0.37%, FMCG +0.29%, Auto +0.22%, Pharma +0.17%, Metal −0.22%.
+- Breadth: in our ~130-stock liquid universe, 87 rose and 43 fell (Yahoo). Motilal Oswal's Siddhartha Khemka (PTI) said broad-market breadth "remained weak through the session", calling it a value-buying recovery led by banks and realty.
+- Sensex leaders (PTI): Adani Ports, Bajaj Finance, Tech Mahindra, Eternal, HCL Tech, NTPC, ICICI Bank, HUL. Laggards: Shriram Finance, IndiGo, Maruti, HDFC Bank.
+
+**FII/DII (cash, 28 Dec; Jivani Markets from NSE data):** FII **+₹1,297.94 cr**, DII **−₹441.85 cr**. Thu 24 Dec: FII −₹1,855.15 cr, DII +₹2,211.20 cr. Index futures (24 Dec): FIIs net short 1,11,257 contracts. Last week FIIs sold ₹13,805 cr (Livemint).
+
+**Unusual moves, liquid / F&O names (Yahoo daily; RV = today's volume ÷ prior 10-session average):**
+- Gainers: YESBANK ₹21.20 +7.67% (RV 6.18×); OLECTRA ₹1,015.30 +4.74% (6.55×); SUZLON ₹32.20 +3.87% (2.67×); IIFL +2.48%; MAXHEALTH +2.30%; DRREDDY ₹1,358.50 +2.18% (2.40×); ADANIPORTS +2.14% (1.42×); INOXWIND ₹53.90 +2.03% (4.82×); COFORGE +1.93%; TECHM +1.52%.
+- Losers: CYIENTDLM ₹745.00 −20% (lower circuit; not F&O, thin); BOSCHLTD ₹2,765 −4.66% (1.28×); MCX −2.85%; LAURUSLABS −2.61%; TVSSCS −2.52%; SAIL −2.25% (in F&O ban); BANKINDIA ₹159.21 −1.84% (1.27×).
+- Volume with no clear news: ITC 2.24× (+0.24%), PFC 1.94× (+1.31%).
+
+**News and catalysts (sources and times as noted):**
+- **US strike on Cuba (big global event, mostly during our session):** Trump said on Truth Social that the US carried out a "precision strike" on military facilities and a naval shipyard in Havana. Reuters says the strikes began at 07:00 GMT (12:30 IST), so this was during Indian market hours, and Nifty still closed at its high. The National (28 Dec): the dollar rose, gold fell >1%, Bitcoin fell 3.7%, and oil rose only modestly because Cuba is a net energy importer. Bloomberg (4:31 AM PST): Nasdaq 100 futures −1.1%, S&P futures −0.6% on the strike plus Trump saying he won't block the China AI-chip curbs law. **Yahoo at ~18:49 IST:** NQ=F 28,008.75 (−0.93%), ES=F 7,450.50 (−0.58%), Brent BZ=F $88.52 (+0.34%), DXY 106.31, gold $3,603 (−1.2%). USD/INR 93.495 (Yahoo, 15:34 IST quote), weaker than 92.93. **Read: risk-off overnight. IT is most exposed to a weak Nasdaq. Oil impact so far is small.**
+- **Strait of Hormuz (Livemint 27 Dec):** IRGC claimed more tankers hit mines west of the strait. Brent is near $88.5 on Yahoo; other sources quote ~$90.8, probably a different contract month.
+- **YESBANK:** Reuters/Livemint: SMFG plans to raise its stake, possibly to a majority; an open offer and fresh equity issue are likely. The board meets on **30 Dec** to consider fundraising (ET, Strota). The stock is up ~18% in December (Livemint). Moneycontrol earlier reported ₹18–19.50/sh as a possible price, below today's ₹21.20.
+- **DRREDDY:** CEO Erez Israeli is stepping down (last day 31 Mar 2027); G V Prasad oversees until a successor is named. Nomura keeps Buy, TP ₹1,730 (Business Standard 28 Dec 12:21 IST). The stock opened ₹1,302 (down), then reversed up to ₹1,366.
+- **OLECTRA:** ₹800 cr BMTC order; shares rose over 8% intraday (Strota/filing) and closed +4.74% at ₹1,015.30, off the ₹1,049 high.
+- **SUZLON / INOXWIND:** MNRE started assessing 25 GW of legacy wind projects for repowering (ET 28 Dec 13:12 IST). Both bounced off last week's 52-week lows.
+- **CYIENTDLM:** Lower circuit −20% to ₹745 after it cut its Q3 FY27 and full-year guidance to 20–25% growth from 25–30% (BusinessLine 28 Dec 15:28 IST). Not F&O and thin, so not for our desk.
+- **BHARATFORG:** "Acquisition" filing on 28 Dec (Strota). Details not read. AMCA L1 news is from the weekend.
+- **Other filings 28 Dec (Strota 18:57 IST):** AUROPHARMA acquisition filing; SHRIRAMFIN preferential allotment; INDIAMART board approved an acquisition; LLOYDSME update on its Thriveni stake; HCC ₹375 cr Adani order; Vedanta Aluminium buyback record date 29 Dec; CANFINHOME ex-dividend ₹8.50 on 29 Dec.
+- **No results** of note from liquid names are due tomorrow (none found on Strota's list).
+- **F&O ban (Quantplay, list for 28 Dec; the 29 Dec list was not yet published when checked):** AMBUJACEM, BANDHANBNK, KAYNES, MANAPPURAM, SAIL. Re-check in the morning.
+
+**Macro this week:**
+- India IIP for November came out today (~16:00 IST): **+2.8% y/y**, down from a revised 14.2% in Oct (Reuters/BS/Mint). Manufacturing and mining slowed. This is mildly negative for capital goods sentiment.
+- US Fed December minutes: **00:30 IST Thu 31 Dec** (Livemint). US weekly jobless claims are due later this week. Monthly auto sales come out 1 Jan.
+- US 10Y yield 5.03% (Thu close; US markets closed Fri).
+
+**Desk notes:** ledger.csv has no fills after 4 Dec 2026, so there is no new trade evidence. From lessons.md: on low-participation days (≤4 names passing 2× RV), signals behaved like coin flips. A very wide 9:15–9:45 range (KAYNES, 4 Dec) swallowed the move, so be wary of gap names like YESBANK and OLECTRA whose opening range may be wide. The 1-candle Nifty-VWAP flip is not a trend change. Watch for an IT gap-down after the weak Nasdaq futures.
+
+**Data notes:** Prices come from Yahoo Finance daily bars (script research/eve_1228.py, output eve_1228.out) unless another source is named. Strota's 15:40 IST "live" prices differ slightly from Yahoo's closes (e.g. YESBANK ₹21.20 both; OLECTRA ₹1,004 on Strota vs ₹1,015.30 on Yahoo). Yahoo is used throughout. Reuters pages could not be fetched (401), so Reuters points are taken from search snippets. No figure was estimated.
+
+
+## 2026-12-29 (Tue) overnight cues update (routine run ~07:43–07:55 IST)
+Tue 29 Dec 2026 is a normal NSE trading session (not on the NSE holiday list). **It is also the year's last monthly Nifty derivatives expiry** (CNBC-TV18), so expect expiry-day swings and thin year-end volume.
+
+**US close (Mon 28 Dec; Yahoo Finance chart API, pulled ~07:45 IST):** **S&P 500 7,418.97 (−0.16%)**, **Nasdaq Composite 25,090.63 (−0.38%)**, **Dow 50,481.92 (−0.11%)**, **VIX 15.43** (from 14.82). Same % changes quoted by Enrich Money's Ponmudi R in Livemint (Dec 29). CNBC-TV18: the Dow and S&P recovered from the Cuba-strike dip to finish flat; Nasdaq pared losses.
+- **US futures (Tue ~07:34 IST; Yahoo):** S&P `ES=F` **7,474.00 (−0.08%)**, Nasdaq 100 `NQ=F` **28,189.50 (+0.02%)**, Dow `YM=F` **50,788 (−0.10%)**. The −0.9% Nasdaq futures drop seen last evening has fully recovered. **The IT gap-down risk flagged last night has largely faded.**
+- **Indian ADRs (Mon 28 Dec close; Yahoo):** INFY **$11.82 (−0.92%)**, WIT **$2.05 (0.00%)**, HDB **$28.08 (−0.28%)**, IBN **$37.10 (0.00%)**.
+
+**Europe close (Mon 28 Dec; Yahoo):** **DAX 26,454.58 (+0.57% vs Wed 23 Dec close)**, **CAC 40 8,401.16 (+0.23%)**, **Euro Stoxx 50 6,290.64 (+0.53%)**. **FTSE 100 closed** (UK holiday); its last close is 10,938.00 (Thu 24 Dec). Reuters headline: "European stocks start final week of year higher as energy, defensives gain".
+
+**GIFT Nifty (Tue morning):** **25,506.00 (−0.16%) at 07:43 IST** (giftniftytoday.com), which the site reads as an open near **25,350** (−41 pts vs Nifty close 25,390.65). Livemint had **~25,426 (+49.5 pts vs Nifty futures' previous close) at 06:40 IST**; Enrich Money (Livemint) said **~25,413, "largely flat opening"**. CNBC-TV18 called it positive. As on 28 Dec, the sources quote different contract levels and disagree on sign, but all are within ±0.2%. **Net read: flat open, no index gap signal.**
+
+**Asia open (Tue ~07:24–07:29 IST; Yahoo, % vs previous close):** Higher, with tech rebounding. **Nikkei 225 60,316.69 (+0.62%)**, **KOSPI 5,208.16 (+1.34%)**, **Taiwan Weighted 38,652.28 (+2.06%)**, **Hang Seng 22,567.23 (+0.82%)**, **ASX 200 9,071.10 (+0.49%)**, **Shanghai 3,550.69 (−0.08%)**. CNBC-TV18: Asia snapped a two-day losing streak; MSCI Asia-Pacific +0.4%.
+
+**Crude, rupee, US yields, dollar (Tue ~07:33 IST):**
+- **Crude:** Brent Feb **settled $90.15 (−0.72%)** and WTI Feb **$79.89 (−1.29%)** on Mon (Xinhua, 28 Dec). Yahoo `BZ=F` now shows **$88.56 (+0.65%)** and `CL=F` **$80.46**. The Yahoo Brent series appears to have rolled to a later contract month (its previous close is shown as $87.99, not $90.15), so the absolute levels don't match. Reuters (29 Dec): "Oil edges up as Hormuz attacks stoke supply concern". **Read: crude roughly flat to slightly up. No big move, so no oil-led trade for OMCs or paints.**
+- **USD/INR:** **93.48** (Yahoo, last quote 28 Dec 19:30 IST), weaker than 92.84 on Monday morning. Reuters (28 Dec): "Upbeat dollar drags rupee to one-month low". **DXY 106.36** (Yahoo 07:34 IST). CNBC-TV18: the dollar gave back some of Monday's safe-haven gains.
+- **US 10Y yield:** **5.036%** (Mon close, Yahoo `^TNX`), up from 5.028%. Still above 5%.
+- **Gold:** $3,615.1 (Yahoo `GC=F`, +0.2%).
+
+**NSE F&O ban list (Tue 29 Dec; TBTflow from NSE's list, checked ~07:50 IST):** Unchanged, 5 stocks (**skip**): **AMBUJACEM, BANDHANBNK, KAYNES, MANAPPURAM, SAIL**.
+
+**Overnight India news (filings 28 Dec evening; ET Now 22:13 IST, ETMarkets 06:00 IST, CNBC-TV18):**
+- **BHARATFORG:** last night's "acquisition" filing is a **capital infusion into its own subsidiaries**: USD 25 mn (~₹233.84 cr) into Bharat Forge America and EUR 5 mn (~₹49.96 cr) into Bharat Forge Global Holding GmbH. Routine, not a new deal. The only live catalyst is still the AMCA L1 news from the weekend.
+- **YESBANK:** No new overnight development found beyond Reuters/Nikkei Asia (28 Dec): SMFG aims to raise its stake. The board meets on fundraising on **30 Dec**.
+- **NSE F&O inclusion (NSE circular):** Tata Motors, Ola Electric, Meesho, GE Shipping, Himadri Speciality, Thermax and Welspun Corp get F&O contracts from **27 Jan 2027**, subject to eligibility. This can bring interest, but it is not an immediate catalyst.
+- **HCC:** ₹375 cr order from Ambuja Concrete North (Adani group), for a 2.9 MTPA cement grinding unit at Kalyan.
+- **INDIANB:** GIFT City branch raised a $300 mn 5-year facility. **CANBK:** raised ₹4,000 cr through Tier II bonds at 8.18%. Both are routine funding.
+- **CONCOR:** GST demand plus penalty of ₹32.20 cr. **IndiGo:** GST demand of ₹17.90 lakh, to be contested. Both are small relative to the companies.
+- **CREDITACC:** cybersecurity incident detected 28 Dec; the company says there is no financial impact and operations are normal.
+- **IRCTC:** ₹6 interim dividend, record date 1 Jan 2027. **INDIAMART:** internal restructuring (₹124.72 cr acquisition of investee stakes from its subsidiary); ownership doesn't change.
+- **Zaggle:** agreement with Dabur (no details disclosed).
+- **Block/bulk deals (28 Dec; Strota):** the largest were DIVISLAB ₹88 cr, ZOTA ₹67 cr, TITAN ₹52 cr, RELIANCE ₹41 cr, M&MFIN ₹32 cr and DMART ₹31 cr, all **Valiant Mauritius → Valiant Capital Master Fund** (an internal transfer, with no directional signal). INOXWIND ₹65 cr and OLECTRA ~₹160 cr were matched buy/sell churn by Graviton, QE Securities, Jump and Microcurves (high-frequency trading firms, so again no direction, though it confirms heavy activity). Total turnover was ₹2,850 cr across NSE + BSE (block.deal).
+- **No results** from liquid names found for today.
+
+**Desk read for the 8:45 picks:** flat index open on expiry day. Asia is firmer on tech, and US futures are flat, so the IT gap-down risk from last night is now mostly gone (INFY ADR −0.9% is the only drag). Stock-specific: YESBANK (board meeting 30 Dec), OLECTRA, DRREDDY, SUZLON/INOXWIND and BOSCHLTD carry over from Monday. Bharat Forge's filing turned out to be routine. Direction only after the open (Setup A ORB / Setup B VWAP, needing ≥2× RV).
+
+**Sources:** Yahoo Finance chart API (indices, futures, FX, yields, ADRs; ~07:24–07:45 IST), giftniftytoday.com (07:43 IST), Livemint outlook (Dec 29), CNBC-TV18 Asia and oil (Dec 29), Xinhua (crude settle, Dec 28), Reuters headlines (search snippets only), ET Now (22:13 IST 28 Dec), ETMarkets (06:00 IST 29 Dec), TBTflow (F&O ban), Strota and block.deal (bulk/block deals). No figure was estimated.
+
+
+## 2026-12-29 (Tue) evening market research — preparing for Wed 30 Dec 2026 NSE session (routine run ~18:56–19:10 IST)
+
+**Holiday check:** Wed 30 Dec 2026 is a normal NSE trading day (screenercharts market wrap, saved 18:50 IST: "Next trading day: Wednesday, 30 Dec").
+
+**Close (Yahoo daily bars; Jivani Markets; screenercharts wrap 18:50 IST; ET 16:11 IST):** Nifty 50 **25,274.85 (−0.46%)**. Yahoo day range was 25,141.80–25,428.95; screenercharts gives 25,149.40 (at 15:01) to 25,423.05 (at 09:50). Sensex **82,181.98 (−337, −0.41%)**, down as much as 724 pts in the afternoon. Bank Nifty 62,849.75 (−0.86%). India VIX 13.10 (+1.16%). CNBC-TV18 says both indices closed at a more-than-one-month low. **Last monthly expiry of 2026:** in the closing auction session, Nifty jumped ~370 pts in under 2 minutes (briefly above 25,590), then gave most of it back (ET). Nifty PCR 0.66, max pain 25,200 (screenercharts).
+- Sectors (Jivani/Yahoo): Pharma +0.54% (best), Healthcare +0.38%, Auto −0.10%, FMCG −0.35%, IT −0.37%, Metal −0.63%, Bank −0.86%, Realty −0.86%, Media −1.12%, PSU Bank −1.49% (worst). Only 2 of 17 sector indices rose.
+- Breadth: NSE all listed 2,007 up / 2,875 down (Jivani); screenercharts gives 1,233 / 1,926, with 66 at 52-week highs and 324 at lows. In our ~130-stock liquid universe, 52 rose and 80 fell (Yahoo).
+- Reasons given (ET, Geojit's Vinod Nair): higher crude on Hormuz tanker attacks, a weaker rupee (one-month low), US 10Y above 5%, year-end thin volumes plus expiry, and the weak IIP. PSU banks, IT and realty led the losses; autos and pharma held up. SBI Securities' Sudeep Shah: a first-hour bounce failed, then steady selling ("weak buying").
+
+**FII/DII:** 29 Dec provisional figures **not yet published** when checked (~19:05 IST; screenercharts says "after 19:00"). 28 Dec: FII +₹1,297.94 cr, DII −₹441.85 cr. December to 28 Dec: FII −₹3,367 cr, DII +₹37,722 cr (tietiy, from NSE). FII index futures net short 1,16,003 contracts (28 Dec, Jivani).
+
+**Unusual moves, liquid / F&O names (Yahoo daily, 29 Dec; RV = today's volume ÷ prior 10-session average):**
+- Losers: INOXWIND ₹49.50 −8.16% (RV 2.42×, closed at the low); KAYNES −5.11% (in ban); HAL ₹5,452 −3.42% (1.65×); ASHOKLEY −3.35%; BEL ₹400.00 −3.33% (1.68×); BDL −2.74%; TATACONSUM ₹1,095.80 −2.58% (**5.10×**); UPL −2.51%; CANBK −2.47%; MANAPPURAM −2.23% (ban). CYIENTDLM −16.7% again (not F&O).
+- Gainers: WELCORP +2.56%; KEI +2.31%; DIVISLAB ₹13,253 +2.31% (1.86×, closed at the high); ANGELONE +2.11% (Motilal Oswal upgrade, per Strota); TRENT +1.65%; MUTHOOTFIN +1.46%; TVSMOTOR +1.36%; BOSCHLTD +1.27%.
+- High volume, small move: HDFCBANK 2.26× (−0.79%); IOC 2.50× (flat; goes ex-dividend ₹3 on 30 Dec); DABUR 2.24× (−0.87%); HCC 3.17×.
+- Yesterday's watchlist names went quiet: YESBANK ₹21.21 (+0.05%, 1.34×), OLECTRA −1.57% (0.29×), SUZLON −0.62% (0.66×), DRREDDY −0.04%, TECHM +0.12% (0.51×).
+
+**News and catalysts:**
+- **YESBANK:** the board meets **tomorrow (30 Dec)** to consider raising funds through equity or equity-linked instruments by preferential allotment or another route. This comes amid reports that SMFG wants a controlling stake. The bank sent the exchanges a clarification on 28 Dec (Financial Express, 29 Dec 17:03 IST). The stock is up 13% in 5 sessions (FE).
+- **TATACONSUM:** fell more than 5% intraday. Experts found no company-specific trigger and suggest year-end fund rejigs. SBI Securities calls it a gap-down breakdown from a month-long consolidation on high volume, with next support around ₹1,050 (Livemint, 29 Dec 11:09 IST). It closed ₹1,095.80, well off the ₹1,063 low.
+- **Defence (HAL, BEL, BDL):** down for a 4th straight session on profit-taking. Nifty India Defence fell up to 2.1% intraday. Experts say AMCA production orders are years away (Upstox, 29 Dec 18:32 IST). BEL was the biggest Sensex drag (ET 13:40 IST).
+- **INOXWIND:** fell 7%+ ahead of its **exclusion from NSE F&O on 30 Dec** (BusinessToday, 29 Dec 14:30 IST). From tomorrow it is no longer an F&O stock, so it is off the desk's list.
+- **DIVISLAB:** new 52-week high, up 51% from its October low, in a weak market (Business Standard, 29 Dec; Livemint).
+- **JIOFIN:** NSE sought clarification on a news item about a Jio Payments Bank cyber fraud (Strota filing, 29 Dec). Reports say ₹3.63 cr was siphoned off in 17 minutes (Outlook Money, Mint). The stock closed −1.07%.
+- **BANDHANBNK:** −3% on a reported cyber-security incident (BusinessToday, 29 Dec). In the F&O ban, so skip.
+- **ASIANPAINT:** ₹10.06 cr GST demand, which it plans to appeal (StockWatch, 29 Dec). Small for the company. −1.13%.
+- **BOSCHLTD:** filed a Bombay High Court order (Strota). Details not read. +1.27%.
+- **IOC:** ex-dividend ₹3 on 30 Dec (Strota). This is a mechanical price adjustment, not a trade catalyst.
+- **VEDL:** the record date for Vedanta Aluminium's ₹3,400 cr buyback was today, and its CFO has quit (Strota headline).
+- **Results tomorrow:** only small companies (Milestone Gears, Monomark Engineering, Ujin Pharma; Strota/screenercharts). None are liquid names.
+- **F&O ban (29 Dec list; re-check AM):** AMBUJACEM, BANDHANBNK, KAYNES, MANAPPURAM, SAIL.
+
+**Global cues (Yahoo, ~18:57 IST):** NQ=F 28,124 (−0.31%), ES=F 7,476.5 (−0.06%), Brent BZ=F $87.84 (−1.3%), USD/INR 93.57 (+0.1%, rupee weaker), DXY 106.49, US 10Y 5.036%, gold $3,603 (−0.4%). Nikkei +1.24%, Hang Seng +0.5%. Reuters/CNBC (29 Dec): fresh Hormuz tanker attacks revived supply worries, but oil is steady.
+
+**Macro ahead:** US Fed December minutes at **00:30 IST Thu 31 Dec**. Monthly auto sales on 1 Jan. ET (Geojit) says the GDP estimates and Q3 earnings are the next domestic triggers. No RBI or Budget event during tomorrow's session, so the news-window rule does not apply.
+
+**Desk notes:** ledger.csv still has no fills after 4 Dec 2026, so there is no new evidence. lessons.md says signals were coin flips on low-participation days, and a very wide opening range swallows the move. Year-end volumes are thin (Nair), so expect few names to clear 2× RV. Tata Consumer's 5× volume day is the clearest "in play" name. YESBANK's board outcome could land during market hours, which means headline risk in both directions.
+
+**Data notes:** Prices are Yahoo Finance daily bars (yfinance, pulled ~18:56 IST). Index level and breadth were cross-checked with Jivani Markets and screenercharts. ^CNXFIN failed to download. Not verified: the exact time of YESBANK's board outcome.
+
+
+
+## 2026-12-30 (Wed) overnight cues update (routine run ~07:42–07:44 IST)
+Wed 30 Dec 2026 is a normal NSE trading session (not an NSE holiday). It is the first session of the January F&O series and the second-last session of the year, so expect thin year-end volume.
+
+**US close (Tue 29 Dec; Yahoo Finance chart API, pulled ~07:45 IST):** **S&P 500 7,393.40 (−0.35%)**, **Nasdaq Composite 24,936.33 (−0.61%)**, **Dow 50,455.94 (−0.05%)**, **VIX 15.55** (from 15.43). AP: "Stocks closed lower on Wall Street after another pullback in shares of Big Tech companies"; S&P −0.3%, Dow −0.1%.
+- **US futures (Wed ~07:32 IST; Yahoo, vs Tue settle):** `ES=F` **7,463.50 (+0.11%)**, `NQ=F` **28,097.00 (+0.27%)**, `YM=F` **50,868 (+0.11%)**. Small rebound.
+- **Indian ADRs (Tue 29 Dec close; Yahoo):** INFY **$11.85 (+0.25%)**, WIT **$2.05 (0.00%)**, HDB **$27.92 (−0.57%)**, IBN **$37.18 (+0.22%)**.
+
+**Europe close (Tue 29 Dec; Yahoo):** **DAX 26,493.64 (+0.15%)**, **CAC 40 8,396.09 (−0.06%)**, **FTSE 100 10,945.47 (+0.07%)**, **Euro Stoxx 50 6,296.88 (+0.10%)**. Flat.
+
+**GIFT Nifty:** Livemint: **~25,477 at 06:40 IST, up 45+ pts vs Nifty futures' previous close**; Enrich Money (Ponmudi R, in Livemint 06:48 IST): **~25,463, "signalling a positive start"**. giftniftytoday.com did not render a live number this morning (not used). Nifty spot closed 25,274.85 (−0.46%) on Tue. **Net read: mildly positive / flat open (~+0.2% on futures), no large index gap.**
+
+**Asia open (Wed ~07:22–07:27 IST; Yahoo, % vs previous close):** Mixed. **Nikkei 225 60,999.80 (+0.40%)**, **KOSPI 5,164.67 (−1.41%)**, **Taiwan 38,659.84 (−0.30%)**, **Hang Seng 22,583.83 (+0.39%)**, **ASX 200 9,055.50 (−0.25%)**, **Shanghai 3,564.11 (+0.05%)**, **STI −0.29%**. Livemint (06:48 IST) described Asia as lower on tech weakness and US–Cuba strike tensions, quoting Nikkei −0.3% and KOSPI −1.5% at that time; Nikkei has since turned positive on Yahoo.
+
+**Crude, rupee, US yields, dollar, gold (Wed ~07:26–07:32 IST):**
+- **Crude:** CNBC-TV18 (06:44 IST): **Brent $88.90, WTI near $79** in early Asia, steady after four straight losing sessions for WTI (−6%+); API showed US crude stocks **+8.5 mn barrels** (official EIA data due later Wed). Hormuz shipping attacks continue. Yahoo `CL=F` **$78.25 (vs $78.93 prior)**; Yahoo `BZ=F` shows $86.33, but that series has rolled to a later month (doesn't match CNBC's front-month quote), so it is not used for the level. **Read: crude soft/steady, mild tailwind for OMCs, paints, aviation; no big oil-led move.**
+- **USD/INR:** **93.567** (Yahoo `INR=X`, 07:26 IST), vs 93.50 on Tue. Rupee still near a one-month low. **DXY 106.79** (Yahoo, 07:32 IST), firmer.
+- **US 10Y yield:** **5.064%** (Tue close, Yahoo `^TNX`), up from 5.036%. Above 5%, a headwind for FII flows.
+- **Gold:** $3,561.6 (Yahoo `GC=F`), down from $3,603.1 on Mon.
+
+**FII/DII (Tue 29 Dec, provisional):** CNBC-TV18 headline: **FIIs bought ₹4,731 cr, DIIs sold ₹2,094 cr** (headline only; detail page not read).
+
+**NSE F&O ban list (Wed 30 Dec; chartmine.ai from NSE's list, checked ~07:50 IST):** **only SAIL** (13th session). AMBUJACEM, BANDHANBNK, KAYNES and MANAPPURAM are out of the ban with the new series. LIC Housing Finance is near the ban (86.4% of MWPL).
+
+**Overnight India news (filings after Tue close; ET Now, Livemint, Moneycontrol 07:29 IST, NDTV Profit, CNBC-TV18):**
+- **YESBANK:** **Board meets today (30 Dec) on fundraising** (equity / preferential allotment or other routes). SMFG has confirmed it is "considering options such as the additional acquisition of shares" (CNBC-TV18). Q3 business update likely first week of January. No outcome yet. **Biggest event risk on the list; result could land mid-session.**
+- **JIOFIN:** Jio Allianz General Insurance (50:50 JV with Allianz) got its **IRDAI registration** to start general insurance. Positive, and replaces last night's cyber-fraud clarification headline.
+- **IRFC:** GST demand cut from **₹396.91 cr to ₹50,000** (state tax order). Positive relief headline.
+- **RBLBANK:** Entire **₹173.08 cr** GST demand (FY23) dropped. Positive relief.
+- **LICI:** GST demand **₹505.9 cr** (FY25); company says no material impact.
+- **WAAREEENER:** Reports conflict. Livemint says it approved a JV with Vishakha Renewables for a 900 TPD solar glass plant; NDTV Profit says it **cancelled a ₹3,900 cr greenfield project with Vishakha Renewables**, added ₹400 cr capex for Waaree Green and will sell 49% of Waasang Solar. Check the exchange filing before relying on either.
+- **DIXON:** Terminated its share subscription/JV agreement with HKC Overseas; the display-module business will be done in-house via subsidiary DDTPL, whose facility is already set up.
+- **NAUKRI (Info Edge):** Cybersecurity incidents (unauthorised access) at Jeevansathi and Zwayam; company says no material impact.
+- **KOTAKBANK:** RBI approved two Joint MDs from 1 Jan 2027 (minor). **SBIN:** raised ₹10,000 cr long-term bonds (routine). **MAZDOCK:** launched two Fast Patrol Vessels for the Coast Guard (minor). **GESHIP:** subsidiary to buy two newbuild offshore vessels. **INDIGO:** Navi Mumbai international flights from 15 Feb 2027 (minor). **ZYDUSLIFE:** settlement in a US generic-drug pricing antitrust case (terms not given). **MOTHERSON:** Paraguay acquisition pushed to 28 Feb 2027. **RVNL:** L1 for ₹144.01 cr NER contract (small). **JKCEMENT:** preferred bidder for an Assam limestone block (small). **ICICIPRULI:** ₹138.83 cr GST demand upheld; will appeal.
+- **Non-F&O / off-universe:** Ashoka Buildcon (JV L1 for Jaipur Metro, ₹2,758 cr, large vs its size), Premier Explosives (₹374.84 cr MoD orders), HCC (₹375 cr Adani order, repeated), Blue Dart (₹136 cr income tax show-cause notice), PC Jeweller (QIP open, floor ₹13.41), Vedanta group CFO exits at unlisted/subsidiary entities.
+- **Bulk/block deals (Tue 29 Dec; chartmine.ai):** 205 bulk deals, 0 block deals; ₹1,742 cr bought / ₹1,787 cr sold. Largest was **DALBHARAT ₹263.9 cr, SBI MF matched buy and sell at ₹1,353.2** (internal transfer, no direction). 170 rows were prop/HFT round-trips. No directional deal in a liquid F&O name.
+- **No results** from liquid names found for today.
+
+**Desk read for the 8:45 picks:** mildly positive / flat open; US tech fell but NQ futures are +0.3% and INFY ADR is up, so **IT gap risk is low**. Crude is soft, the rupee weak, US yields above 5%. FIIs were large buyers on Tue (provisional). Stock-specific: YESBANK (board meeting today, event risk) is the main catalyst; fresh relief/positive headlines in JIOFIN, IRFC, RBLBANK; yesterday's movers TATACONSUM, BEL/HAL and DIVISLAB carry over. Direction only after the open (Setup A ORB / Setup B VWAP, ≥2× RV).
+
+**Sources:** Yahoo Finance chart API (indices, futures, FX, yields, ADRs, NSE closes; ~07:22–07:45 IST), Livemint outlook (06:48 IST 30 Dec) and stocks-to-watch, AP (Wall Street close 29 Dec), CNBC-TV18 (oil 06:44 IST; Yes Bank; FII/DII headline), ET Now, Moneycontrol (07:29 IST), NDTV Profit stocks-to-watch (30 Dec), chartmine.ai (F&O ban, bulk deals 29 Dec). No figure was estimated.
+
+
+## 2026-12-30 (Wed) evening market research — preparing for Thu 31 Dec 2026 NSE session (routine run ~18:58–19:10 IST)
+
+**Holiday check:** Thu 31 Dec 2026 is a normal NSE trading day. The NSE 2026 holiday circular (NSE/CMTR/71775, 12 Dec 2025) lists 25 Dec (Christmas) as the last holiday of 2026.
+
+**Close (Yahoo daily bars; Marketcalls post-market report 30 Dec; ET 16:06 IST):** Nifty 50 **25,078.65 (−196.20, −0.78%)**. It opened 25,322.30, hit 25,496.30 in the morning, slipped below Tuesday's close after ~11:00 and made a low of 25,027.25 in the last half hour. Sensex **81,546.42 (−635.56, −0.77%)**, 1,364 pts off its high (ET). Bank Nifty 62,653.45 (−0.31%). India VIX 13.39 (+2.19%). Midcap 150 −0.89%, Smallcap 250 −1.53%.
+- Sectors (Marketcalls): Oil & Gas +0.26% (best), Realty +0.04%, IT −0.01%, PSU Bank −0.07%, Infra −0.16%, Pharma −0.25%, Auto −0.83%, Defence −0.85%, Pvt Bank −0.87%, Energy −1.15%, Fin Services −1.46%, FMCG −1.81%, Metal −2.24% (worst). 14 of 16 down.
+- Breadth: NSE 899 up / 2,779 down / 118 unchanged (ET). In our ~132-stock liquid universe, 49 rose and 83 fell (Yahoo).
+- Reasons (ET): bets on another Fed hike (CME FedWatch ~85% for January) ahead of Fed minutes tonight, US 10Y 5.06%, rupee weaker at 93.62–93.67/$, drought worries, thin year-end trade. RBI let state oil refiners buy ~70% of their dollars in the open market (Marketcalls), which could add rupee pressure. Brent fell 4.24% to $85.58 on a large US inventory build, despite fresh Hormuz tanker mine reports.
+- Nifty 50 gainers: POWERGRID +2.62%, ULTRACEMCO +2.39%, BAJFINANCE +2.30%, GRASIM +2.14%, SUNPHARMA +1.79%. Losers: BSE −6.30%, SHRIRAMFIN −4.06% (report that gold-loan and CV-loan delinquencies rose in Nov), TATACONSUM −3.52% (day 2 after margin warning), HINDALCO −2.96%, DRREDDY −2.44%. HDFCBANK −2.23% and ICICIBANK −1.83% were the biggest index drags (Marketcalls).
+- Nifty options (Marketcalls): 5 Jan weekly call wall 25,500, put base 24,000, PCR 0.53 (down from 0.71 in the morning).
+
+**FII/DII (BSE categorywise turnover, provisional, 30 Dec):** FII/FPI **−₹369.08 cr** (buy 13,379.39 / sell 13,748.47); DII **+₹2,479.38 cr** (buy 43,576.54 / sell 41,097.16).
+
+**Unusual moves, liquid / F&O names (Yahoo daily, 30 Dec; RV = today's volume ÷ prior 10-session average):**
+- Down hard on volume: KAYNES −9.94% (RV 5.68; 3-year low on margin concerns, day 2 after leaving the F&O ban; Moneycontrol/BS), LAURUSLABS −8.37% (RV 3.37; NSE long-term ASM Stage I plus index-rebalancing passive outflows estimated ~₹694 cr; ET/Moneycontrol), POLYCAB −5.10% (RV 4.35; near 52-week low ₹6,663; no company news found), BHARATFORG −3.93% (RV 4.29; no news found), NMDC −3.53% (RV 4.56; new 52-week low ₹61.80), TATACONSUM −3.52% (RV 2.90), SAIL −6.71% (RV 2.95; was in F&O ban 30 Dec), HINDALCO −2.96% (RV 2.18).
+- Down hard, lighter volume: IIFL −9.50% (Yahoo RV 0.73 but FT shows 6.87m shares; tax-demand overhang, JPMorgan downgrade 22 Dec), BSE −6.30% (RV 1.60; capital-market profit-taking), MANAPPURAM −6.05%, IDEA −5.41% (RV 3.34).
+- Up on volume: PAYTM +4.63% (RV 2.23), LENSKART +4.12% (RV 3.91; joined F&O today, ET), GROWW +3.49% (RV 1.54; joined F&O today), YESBANK +3.82% (RV 1.35), WOCKPHARMA +3.40% (RV 4.25), NYKAA +2.62% (RV 4.87), POWERGRID +2.62% (RV 2.08), BAJFINANCE +2.30% (RV 3.05), GRASIM +2.14% (RV 3.01), AUBANK +1.92% (RV 2.76), ITCHOTELS +1.19% (RV 3.97).
+
+**After-hours / late news:**
+- **YESBANK (3:18 PM filing; Marketcalls, Bloomberg, BS):** board approved a composite scheme with SMBC: up to ₹53,179.95 cr equity infusion, 757.84 cr new shares at **₹22.10**, SMBC stake from 24.89% to ~62% and becomes promoter; triggers a mandatory **open offer for up to 26%**; YES Bank becomes 5th-largest private bank by assets (pro forma). Needs regulatory and shareholder approvals. Stock closed ₹22.02, just under the ₹22.10 issue price.
+- **IRFC (6:37 PM, ALFA News):** signed ₹8,000 cr loan agreements with NTPC Mining (₹3,000 cr) and Sinnar Thermal (₹5,000 cr); ₹6,430 cr disbursed 30 Dec. Closed ₹74.60 (−1.09%).
+- Tejas Networks ₹716 cr 4G order (6:32 PM; not in desk universe). Heavy Industries Ministry notified an ₹11,000 cr construction-equipment scheme (Marketcalls; possibly relevant to BEML/ACE-type names). SEBI tightened SME IPO rules.
+- **Corporate actions tomorrow (31 Dec):** RVNL ex-dividend ₹1 (record date 31 Dec), IRCON ex-dividend ₹2 — mechanical drops, not signals.
+- **F&O ban for 31 Dec:** not published when checked; 30 Dec list had only SAIL. Re-check in the morning.
+- **No results** from liquid names found for tomorrow.
+
+**Macro ahead:** Fed December minutes tonight (IST night; desk sees ~85% odds of a January hike), China official PMIs tonight, US weekly jobless claims Thu 31 Dec. 1 Jan brings monthly auto sales and GST data (Fri; India markets open). Year-end thin volumes.
+
+**Ledger / lessons check:** ledger.csv last row is 4 Dec 2026 (no new paper trades since). Lessons still say: Setup A (30-min breakout) has priority, Setup B (VWAP) on probation; VWAP-cross exits were the main drag in Phase 3; require ≥2× RV after the open.
+
+**Desk read for the 8:45 picks:** risk-off tape: a failed morning rally, weak breadth, FIIs mild sellers. US yields and the Fed minutes are the overnight swing factor. Stock-specific: YESBANK (SMBC deal, open offer) is the main catalyst; KAYNES / LAURUSLABS / POLYCAB / NMDC / TATACONSUM had big moves on heavy volume; BAJFINANCE and GRASIM closed at the day's high on 3× volume.
+
+**Sources:** Yahoo Finance via yfinance (~19:00 IST), Marketcalls post-market report 30 Dec, Economic Times (16:06 IST), BSE categorywise turnover (30 Dec), ALFA News filings feed, Moneycontrol/Business Standard/ET stock stories (30 Dec), NSE holiday circular NSE/CMTR/71775. No figure was estimated.
+
+
+## 2026-12-31 (Thu) overnight cues update (routine run ~07:40–07:55 IST)
+Thu 31 Dec 2026 is a normal NSE trading session (NSE holiday circular NSE/CMTR/71775; last 2026 holiday was 25 Dec). Last session of the year: expect thin volume. US markets are closed Fri 1 Jan; India is open.
+
+**US close (Wed 30 Dec; Yahoo Finance chart API, pulled ~07:45 IST):** **S&P 500 7,331.44 (−0.84%)**, **Nasdaq Composite 24,729.82 (−0.83%)**, **Dow 49,962.51 (−0.98%)**, **VIX 16.82** (from 15.55). Third straight losing session. **Fed minutes (CNBC, 30 Dec 2:12 PM EST):** "almost all participants" see further hikes as likely; a couple saw merit in a 50 bp hike in December; neutral-rate estimate raised to 3.4%; dot plot shows at least two more hikes in 2027. AP: about 86% of S&P stocks fell; Nvidia −2.5%, Meta −2.3%; chip stocks weak ahead of a US law restricting China chip access that takes effect Fri; cybersecurity stocks rallied.
+- **US futures:** Financial Express (07:33 IST): S&P futures −0.08%, Nasdaq-100 futures −0.1%, Dow futures −89 pts (−0.18%) to 49,875 — "little changed". (Yahoo shows ES=F 7,386.50, NQ=F 27,825.50, YM=F 50,252 at a 06:34 IST timestamp, but its comparison base looks like Tuesday's settle, so the FE % is used.)
+- **Indian ADRs (Wed 30 Dec close; Yahoo, vs Tue):** INFY **$11.84 (−0.08%)**, WIT **$2.04 (−0.49%)**, **HDB $27.27 (−2.33%)**, IBN **$36.91 (−0.73%)**. HDB weakness follows HDFCBANK's −2.23% on Wed.
+
+**Europe close (Wed 30 Dec; Yahoo):** **DAX 26,585.06 (+0.35%)**, **CAC 40 8,405.01 (+0.11%)**, **FTSE 100 10,948.63 (+0.03%)**, **Euro Stoxx 50 6,311.32 (+0.23%)**. Closed before the Fed minutes.
+
+**GIFT Nifty:** Financial Express (07:33 IST): **25,208, +3.5 pts (+0.01%)**, "muted opening". Livemint (06:40 IST): ~25,193.50, down ~11 pts vs Nifty futures' previous close. Nifty spot closed 25,078.65 (−0.78%) on Wed. **Net read: flat open vs futures; no large index gap signalled despite the weak US close.**
+
+**Asia (Thu; Yahoo ~07:21–07:26 IST, % vs previous close):** **Japan and South Korea closed** (year-end holiday). Their Wed closes: Nikkei 225 61,060.46 (+0.50%), KOSPI 5,177.80 (−1.16%). Open markets lower: **Hang Seng 22,626 (−0.43%)**, **Taiwan 38,726 (−0.89%)**, **ASX 200 8,989 (−0.95%)**, **STI 4,839 (−0.39%)**, Shanghai 3,582 (−0.04%). (FE's 07:19 IST Asia note contradicts itself on Hang Seng/Taiwan direction; not used.)
+
+**Crude, rupee, US yields, dollar, gold (Thu ~06:34–07:45 IST):**
+- **Crude:** FE headline: **Brent ~$87/bbl**. Yahoo `BZ=F` $85.87 and `CL=F` (WTI) $77.74 (06:34 IST). Brent fell ~4% on Wed on a large US inventory build (evening entry). **Read: crude soft — tailwind for OMCs, paints, aviation.**
+- **USD/INR:** rupee closed **93.68 (provisional), −5 paise** on Wed (PTI via The Hindu, 4:52 PM); Yahoo `INR=X` 93.675. **DXY 107.02** (Yahoo, 07:30 IST), up from 106.81 — dollar firmer after the hawkish minutes.
+- **US 10Y yield:** **5.056%** (Wed close, Yahoo `^TNX`) vs 5.064% Tue. Still above 5%.
+- **Gold:** $3,521.6 (Yahoo `GC=F`, 06:34 IST), down from $3,564.2.
+
+**FII/DII (Wed 30 Dec, provisional; from last evening's entry):** FII −₹369.08 cr, DII +₹2,479.38 cr.
+
+**NSE F&O ban list (Thu 31 Dec; chartmine.ai from NSE EOD files, updated 30 Dec 10:15 PM IST):** **no stock in ban.** SAIL is out. None above 80% of MWPL.
+
+**Overnight India news (Livemint 07:22 IST, ET Now 19:57 IST 30 Dec, Moneycontrol 06:58 IST, CNBC-TV18):**
+- **YESBANK:** SMBC scheme (board approved Wed 3:18 PM): up to ₹53,180 cr fresh equity at ₹22.10, SMBC's four India branches merge into Yes Bank, SMBC to ~62% and promoter, open offer for up to 26%. ET Now puts the deal value at ₹69,928 cr (~$7.5 bn). First full session after the news. **Main catalyst today.**
+- **BHEL:** Limited Notice to Proceed from OPGCL for the main plant (BTG) package of IB Thermal Stage-III (2×660 MW). LNTP itself is ₹100–150 cr (ET Now); the full package, **₹8,000–10,000 cr, is awarded after the LNTP period** (Moneycontrol). Stock fell 6.17% on Wed to ₹426.00 (closed at the day's low; H ₹456.20; RV 2.51; Yahoo). Big positive headline right after a heavy-volume fall.
+- **DIXON:** (missed in last night's list) terminated the HKC display-module JV (Chinese approvals unlikely in time); going solo via its subsidiary, says no financial impact. Wed: **₹11,400 (−5.94%)**, low ₹10,457, **RV 14.85** (Yahoo); seventh straight losing session (CNBC-TV18). Graviton round-tripped ~₹589 cr in bulk deals at ~₹11,405 (prop/HFT, no direction).
+- **DIVISLAB:** block deal 75,000 shares at ₹12,655.97 (~₹95 cr), Morgan Stanley Asia sold, Societe Generale bought. Stock closed ₹13,290 at the day's high (H ₹13,298 = 52-week high), RV 4.64 (Yahoo).
+- **JSWENERGY:** JV agreement with KPCL (74:26) for a 1,600 MW thermal plant in Chhattisgarh. Wed ₹477.80 (−0.92%), RV 4.09.
+- **IRFC:** ₹8,000 cr loan agreements with NTPC Mining and Sinnar Thermal; ₹6,430 cr disbursed Wed (routine for a lender).
+- **ICICIBANK:** GST demand ₹229.14 cr upheld plus penalty ₹22.91 cr (small vs size). **ASIANPAINT:** Karnataka GST demand ₹109.57 cr + ₹10.96 cr penalty (small). **SBILIFE:** FY24 tax demand cut to ₹129.42 cr from ₹537.75 cr (relief). **RBLBANK:** Delhi also dropped a ₹164.13 cr GST demand (second relief). **ZYDUSLIFE:** Formycon licensing deal for a Keytruda biosimilar in 21 European markets. **WAAREEENER:** dropped the ₹3,900 cr solar-glass greenfield project, ₹400 cr extra data-centre capex, solar-glass JV instead (ET Now; resolves yesterday's conflicting reports). **JIOFIN:** Jio Payments Bank vendor-system cyber incident (19 Dec), shut in 32 min. **Adani group:** denied a Congress land-transfer allegation.
+- **Off-universe / non-F&O:** Tejas Networks ($77 mn 4G order), Saatvik Green (2.4 GW cell plant online), Edelweiss (promoter bought 4.5 lakh shares), Honasa (to raise Couch Commerce stake to 51% for ₹85 cr), GSFC MoUs, Stove Kraft, Utkarsh SFB, VRL Logistics CFO exit, Hexaware.
+- **Bulk/block deals (Wed 30 Dec; flashfinance.news):** 251 deals, ₹6,724 cr. Largest directional block: GMRAIRPORT 3.4 cr shares at ₹90.90 (₹309 cr, Varalakshmi Enterprises → GVL Investments, looks like promoter-group transfer). HAPPYFORGE: SBI MF sold ₹411 cr / HDFC MF bought ₹325 cr at ₹1,735. DIXON, KAYNES, PATANJALI, PCJEWELLER rows were prop/HFT round-trips.
+- **No results** from liquid names found for today.
+
+**Desk read for the 8:45 picks:** flat open signalled by GIFT Nifty despite a −0.8% US close and hawkish Fed minutes; Asia (ex-Japan/Korea, closed) is down 0.4–1%; the dollar is firmer, US 10Y still above 5%, crude soft. **HDB ADR −2.3% is a mild negative for HDFCBANK.** Stock-specific: YESBANK (SMBC deal, first full session) and BHEL (big potential order right after a −6% day) carry the main gap risk; DIXON day 2 after 15× volume; DIVISLAB at a 52-week high after a block. Direction only after the open (Setup A 30-min ORB priority / Setup B VWAP on probation, ≥2× RV).
+
+**Sources:** Yahoo Finance chart API (indices, futures, FX, yields, gold, crude, ADRs, NSE closes; ~07:21–07:45 IST), CNBC (Fed minutes, 30 Dec), AP via The Business Journal (Wall Street close), Financial Express live blog (07:33 IST), Livemint stocks to watch (07:22 IST), ET Now (19:57 IST 30 Dec), Moneycontrol (06:58 IST), CNBC-TV18 (Dixon, 30 Dec), The Hindu/PTI (rupee), chartmine.ai (F&O ban), flashfinance.news (bulk/block deals 30 Dec). No figure was estimated.
+
+
+## 2026-12-31 (Thu) evening market research — preparing for Fri 1 Jan 2027 NSE session (routine run ~18:58–19:15 IST)
+
+**Holiday check:** Fri 1 Jan 2027 is a normal NSE trading day. The NSE 2027 holiday circular (NSE/CMTR/78111, 22 Dec 2026) lists 26 Jan (Republic Day) as the first holiday. US markets are closed 1 Jan.
+
+**Close (Yahoo daily bars; Moneycontrol 16:23 IST; Kotak Neo 17:18 IST; screenercharts 18:50 IST):** Nifty 50 **25,309.90 (+231.25, +0.92%)**, closing at the day's high after a flat-to-negative first half; intraday low 25,045.10 (Yahoo). Sensex **82,249.19 (+702.77, +0.86%)**. Bank Nifty 62,959.55 (+0.49%). India VIX ~13.37–13.39 (flat). December: Nifty and Sensex both −3.2% (Moneycontrol); 2026: Nifty −3%, first annual fall in 11 years (The Hindu).
+- Sectors (Yahoo indices): Metal +2.15% (best), Realty +1.98%, Auto +1.46%, Energy +1.17%, FMCG +1.12%, IT +1.09%, Bank +0.49%, PSU Bank +0.06%, Pharma −1.05% (worst). Moneycontrol: Consumer Durables −0.5%; Capital Market index +2%+.
+- Breadth: NSE 1,948 advancing / 1,212 declining; 52-week highs/lows 45 / 393 (screenercharts). In our ~132-stock liquid universe, 90 rose and 42 fell (Yahoo).
+- Rupee 93.46/$ (+22 paise, snapped a 10-day losing streak; Moneycontrol).
+- Drivers: buying in Metal and Realty offset rising crude and the hawkish Fed outlook; banks supported by the RBI Financial Stability Report (asset quality seen manageable through Mar 2028) (Bajaj Broking via The Hindu).
+- Nifty 50 gainers (Yahoo): BAJAJ-AUTO +4.23%, HINDALCO +3.87%, TCS +3.56%, KOTAKBANK +3.04%, SHRIRAMFIN +2.91%, HCLTECH +2.68%. Losers: ULTRACEMCO −3.38%, SUNPHARMA −3.18%, GRASIM −1.76%, TITAN −1.55%, WIPRO −1.43%, TMPV −1.22%.
+- Nifty options (screenercharts): PCR 0.76, max pain 25,250.
+
+**FII/DII:** 31 Dec provisional figures **not yet published** when checked at ~19:10 IST (NSE fiidiiTradeReact and BSE categorywise turnover still show 30 Dec: FII −₹369.08 cr, DII +₹2,479.38 cr). BSE shows FII/FPI December net −₹14,103.15 cr (to 30 Dec). Re-check in the morning run.
+
+**Unusual moves, liquid / F&O names (Yahoo daily, 31 Dec; RV = volume ÷ prior 10-session average):**
+- Up on volume: **POLYCAB +8.16% (RV 8.92)** and **KEI +7.63% (RV 4.99)**: US to impose a 15% tariff on refined copper imports from 1 Jan; New York copper up as much as 18% (Bloomberg via swissinfo; BS 10:56 IST). **VEDL +5.34% (RV 3.04)**: Vedanta Group targets $50 bn revenue / $20 bn profit in two years (Livemint); Vedanta Aluminium ₹3,400 cr buyback opens 1 Jan (Strota). BAJAJ-AUTO +4.23% (RV 1.97). HINDALCO +3.87% (RV 1.45). HEROMOTOCO +2.34% (RV 1.52).
+- Down on volume: **YESBANK −4.54% (RV 1.93)**: dilution worries after the SMBC deal; fell >9% early; Nomura Neutral; fresh capital could be as low as ₹16,000 cr if ~39% tender in the ₹22.10 open offer (BS 9:51 IST; Moneycontrol). **ULTRACEMCO −3.38% (RV 2.03)**: company filed a Reg 30(11) clarification that the move had no corporate or media cause (Kalkine 16:49 IST). VOLTAS −3.19% (RV 1.49), WOCKPHARMA −2.99% (RV 1.41), PAGEIND −1.73% (RV 1.65), AUBANK −1.36% (RV 1.60).
+- Bounce-backs on light volume after Wednesday's falls: BSE +4.64% (RV 0.73), IIFL +4.96% (RV 0.53), KAYNES −0.73% (RV 1.08).
+- About 420 stocks hit 52-week lows (Moneycontrol), incl. PI Industries, Waaree Energies, Manappuram, RVNL, Inox Wind, Suzlon, SBI Cards.
+
+**Global / after-hours:**
+- **Crude:** Brent +5.5–6.2% to ~$89–89.5 after a New York Times report that President Trump is weighing renewed major military strikes on Iran; no final decision, and he has backed off several times this year (The Hindu; Bloomberg via swissinfo, published 12:52). Kotak Neo (17:18 IST): Brent Mar $89.31 (+5.92%), WTI Feb $80.93 (+5.98%). Indian OMCs barely moved (BPCL −0.34%, IOC +0.50%, HINDPETRO +0.27%) — possible delayed reaction 1 Jan.
+- **US:** S&P 500 futures −0.4%, Nasdaq 100 −0.5% earlier in the day, set for a 4th straight decline; US 10Y +7 bp to 5.15%. Fed December minutes: unanimous for the quarter-point hike, most expecting more tightening (Bloomberg via swissinfo). US close not yet available at time of writing.
+- **Filings (ALFA Finder / Strota, 31 Dec evening):** ADANIGREEN unit signed 600 MW + 900 MW pumped-storage agreements with Powerpulse (18:09 IST). AMBUJACEM project commissioning. WIPRO step-down subsidiary merger (routine). SHREECEM GST demand orders. Tejas Networks $77 mn order (not in universe).
+- **Corporate actions 1 Jan:** IRCTC ex-dividend ₹6 (mechanical drop, not a signal). Results: only HEG Advanced Materials (not in universe).
+- **F&O ban 1 Jan:** SAIL only (85.3% MWPL; phoenixscreener from NSE file 18:18 IST). Near ban: KAYNES 90.3%, LICHSGFIN 88.8%, MANAPPURAM 87.9%.
+
+**Macro ahead (Fri 1 Jan):** December monthly auto sales (Bajaj Auto, M&M, Maruti, Hero, TVS, Eicher, Ashok Leyland) through the day; December GST collections. US closed. Crude/Iran headlines are the main overnight risk.
+
+**Ledger / lessons check:** ledger.csv last row is still 4 Dec 2026 (no new paper trades since). Lessons last entry 4 Dec: Setup A (30-min breakout) has priority, Setup B (VWAP) on probation (18 trades, barely positive); require ≥2× RV after the open; VWAP-cross exits were the main drag.
+
+**Desk read for the 8:45 picks:** a late-session rally closed Nifty at the high, but crude's ~6% jump on Iran risk came mostly after Indian hours and US futures were weak, so a softer open is possible. Stock-specific: copper-tariff names (POLYCAB, KEI, HINDALCO, VEDL) day 2; auto names on sales data (BAJAJ-AUTO, M&M, HEROMOTOCO); YESBANK day 2 after the deal; ULTRACEMCO after an unexplained 2× volume fall. New-year session may be thin.
+
+**Sources:** Yahoo Finance via yfinance (~19:00 IST), Moneycontrol Taking Stock (16:23 IST), Kotak Neo closing bell (17:18 IST), The Hindu year-end wrap, screenercharts market wrap (18:50 IST), Business Standard (YESBANK 9:51 IST; Polycab/KEI 10:56 IST), Livemint (Vedanta 10:07 IST), Kalkine (UltraTech Reg 30(11), 16:49 IST), Bloomberg via swissinfo (markets wrap), Strota stocks-to-watch (18:58 IST), ALFA Finder new-order filings, phoenixscreener F&O ban (NSE file 18:18 IST), NSE fiidiiTradeReact / BSE categorywise turnover (checked ~19:10 IST), NSE holiday circular NSE/CMTR/78111. No figure was estimated.
+
+
+
+## 2027-01-01 (Fri) overnight — pre-open cues for the 1 Jan 2027 NSE session (routine run ~07:36–07:38 IST)
+
+**Holiday check:** normal NSE trading day (NSE/CMTR/78111; first 2027 holiday is 26 Jan). US, Japan, Korea, Taiwan and most Asian markets are closed today for New Year's Day. US stock futures are not trading.
+
+**US close (Thu 31 Dec; Yahoo Finance chart API ~07:37 IST; matches Reuters via Moneycontrol 07:33 IST):** Dow 49,520.78 (−441.73, −0.88%), S&P 500 7,265.61 (−65.83, −0.90%), Nasdaq 24,493.17 (−236.65, −0.96%). Fourth straight losing session to end 2026. (ET Now 06:57 IST quoted −0.4/−0.5/−0.5%, which does not match the exchange closes; not used.) Last ES futures print 7,306 and NQ 27,471 at 03:29 IST (Yahoo).
+**Europe (31 Dec, shortened/holiday session; Yahoo):** FTSE 100 10,960.29 (+0.11%), CAC 40 8,377.92 (−0.32%), Euro Stoxx 50 6,300.81 (−0.17%). DAX was closed 31 Dec (last 26,585.06 on 30 Dec).
+**GIFT Nifty:** 25,220.0, −97 pts (−0.38%) at 07:15 IST (Moneycontrol live blog); 25,221 (−96) at 06:50 IST (ET Now); ~25,232 at 06:40 IST (Livemint). Signals a soft open versus Nifty's 25,309.90 close.
+**Asia open:** no live sessions today — Japan, Korea, Taiwan closed (Livemint); "most Asian indices closed for New Year" (ET Now). Last prints on Yahoo are 30–31 Dec (Nikkei 61,060.46 on 30 Dec; Hang Seng 22,773.48 half-day 31 Dec).
+**Crude:** Brent front-month closed +7% at $90.33, WTI +5.9% at $80.87 on 31 Dec after the NYT report that the US is weighing major new strikes on Iran; no final decision; Iran's foreign minister: "Do not threaten us" (CNBC, updated ~6 h before 07:37 IST). Yahoo last prints 03:29 IST: Brent $90.26, WTI $80.64. Brent +48% for 2026 (CNBC).
+**Copper:** COMEX copper $6.026/lb at 03:29 IST vs $5.432 on 30 Dec (+~10.9%, Yahoo HG=F), as the US 15% refined-copper tariff starts 1 Jan.
+**Gold:** $3,588.9 (+1.6% vs 30 Dec, Yahoo GC=F).
+**Rupee:** closed 93.45 provisional (+26 paise) on 31 Dec; −3.9% for 2026, ninth straight annual fall (The Hindu/PTI). DXY 107.45 (+0.42%, Yahoo 04:30 IST).
+**US yields:** 10-year 5.20% on 31 Dec, up ~14 bp from 5.056% (Yahoo ^TNX 01:29 IST). Dollar firmer.
+**India ADRs (31 Dec close vs 30 Dec, Yahoo):** HDB $27.70 (+1.6%), IBN $36.95 (+0.1%), INFY $11.92 (+0.7%), WIT $2.04 (flat).
+**Flows 31 Dec (NSE provisional via ET Now 06:57 IST):** FIIs net sold ₹1,492.62 cr, DIIs net bought ₹1,282.50 cr. (The same article's summary line says FIIs "bought"; the detailed line says sold; treat as net sell.)
+**F&O ban 1 Jan:** SAIL only (NSE fo_secban.csv, checked ~07:38 IST). ET Now listed Ambuja, Bandhan, Kaynes, Manappuram, SAIL, which does not match the NSE file; not used.
+
+**Overnight India news (Moneycontrol 07:29 IST, ET Now 06:23 IST, Livemint 07:20 IST):**
+- **Auto sales (Dec):** due through the day. Only Force Motors so far: 3,866 units, +26.84% YoY (Moneycontrol 07:30 IST). Bajaj Auto, M&M, Maruti, Hero, TVS, Eicher, Ashok Leyland not yet out.
+- **PETRONET:** declared and renewed force majeure to GAIL, IOC and BPCL on 31 Dec, citing continued hostilities and the Strait of Hormuz blockage; says no word yet from QatarEnergy on January LNG supply (ET Now; Reuters and BusinessLine headlines). Stock 31 Dec ₹336.95 (+0.55%) after −2.35% on 3.2× volume on 30 Dec (Yahoo).
+- **LUPIN:** launched generic Vortioxetine (Trintellix) in the US in four strengths; eligible for 180 days of shared generic exclusivity. 31 Dec ₹2,114.20 (−1.99%) in a weak pharma tape (Yahoo; BS: Nifty Pharma −3%).
+- **DIVISLAB:** second straight block — Morgan Stanley Asia sold, Societe Generale bought 65,000 shares at ₹12,575.47 (₹81.74 cr) on 31 Dec (arthneeti / MarketFriction from NSE). Stock ₹13,080 (−1.6%) after a 52-week high on 30 Dec.
+- **ADANIENSOL:** subsidiary Powerpulse signed 600 MW + 900 MW pumped-storage service agreements at ₹75.5 lakh/MW/year (Moneycontrol). Already out at 18:09 IST 31 Dec; 31 Dec ₹1,231.30.
+- **NCC:** nine December orders worth ₹1,762.73 cr. **RVNL:** L1 for a ₹152.90 cr ECR traction job. **L&T:** completed data-centre/cloud transfer to Vyoma (₹1,290.71 cr in Vyoma shares). **AXISBANK:** Axis Max Life arrangements with Max Financial extended one year; IPO/exit trigger if no listing by 5 Apr 2028. **HDFCLIFE:** GST demand ₹255 cr (FY23; small vs size). **AMBUJACEM:** 1.2 MTPA Bathinda grinding + 2.0 MTPA greenfield commissioned. **Berger Paints:** Roeland acquisition done (₹20.94 cr, small). **Wipro:** step-down merger (routine). **SpiceJet:** June-quarter results deadline pushed to 30 Jan.
+- **Off-universe:** Cupid (record Q3 revenue guidance >₹281 cr), Bajel Projects (₹350 cr+ PGCIL order), Ion Exchange (₹162 cr BPCL O&M), Data Patterns (₹148 cr radar), Viviana Power (₹1,077 cr Gujarat MoU), Enviro Infra, RailTel, Kilburn (Carnelian bought ₹62 cr in a bulk deal).
+- **Bulk/block deals 31 Dec (MarketFriction from NSE):** 5 block deals (DIVISLAB, SHADOWFAX), 161 bulk deals, mostly prop/HFT round-trips. Nothing directional in liquid names besides DIVISLAB.
+- **Results:** none from liquid names today.
+
+**Desk read for the 8:45 picks:** GIFT Nifty points to a ~0.4% softer open after a −0.9% US close, the US 10Y at 5.20%, and Brent's 7% jump to ~$90. Most of Asia is shut, and US futures aren't trading, so the session may be thin with fewer global cues intraday. Sector themes: **copper names** (COMEX +~11% overnight on the tariff start: POLYCAB, KEI, HINDALCO, VEDL, HINDCOPPER); **oil marketing companies** (BPCL, HINDPETRO, IOC) face gap-down risk from crude, with ONGC on the other side; **PETRONET** force majeure; **auto** on December sales during the day. HDB ADR +1.6% is a mild plus for HDFCBANK. Direction only after the open (Setup A 30-min ORB priority / Setup B VWAP on probation, ≥2× RV).
+
+**Sources:** Yahoo Finance chart API (US/EU indices, futures, FX, yields, gold, copper, crude, ADRs, NSE closes; ~07:37 IST), Moneycontrol live blog (07:15–07:33 IST) and stocks to watch (07:29 IST), ET Now pre-market (06:57 IST) and stocks to watch (06:23 IST), Livemint outlook (06:50 IST) and stocks to watch (07:20 IST), CNBC oil (31 Dec), The Hindu/PTI (rupee), NSE fo_secban.csv, arthneeti and MarketFriction (NSE block/bulk deals 31 Dec), Business Standard (pharma index headline). Where sources disagreed, the note says so. No figure was estimated.
